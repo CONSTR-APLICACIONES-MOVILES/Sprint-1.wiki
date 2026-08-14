@@ -31,4 +31,5 @@ This section contains the research and analysis performed during the project.
 
 * Member 1 (Jhon Vega):
 Hypothesis: Plans with friends fall through not because of a lack of interest, but because of the cost and difficulty of coordinating everyone's schedules.
-Interview: https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv
+Interview: Interview: [Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
+
