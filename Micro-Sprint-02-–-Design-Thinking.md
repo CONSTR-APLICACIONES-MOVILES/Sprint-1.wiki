@@ -6,9 +6,37 @@ The objective of this micro sprint was to validate the selected problems through
 
 # Selected Problems
 
+The following problems were selected by the team after reviewing the list of proposed ideas. These problems were considered the most relevant based on their potential impact on university students and their suitability for further validation through user interviews.
+
 ---
 
-> **University students experience difficulties organizing group activities because identifying mutually available time slots is often time-consuming and inefficient.**
+## Problem 1 — Coordinating Group Activities
+
+**Problem Statement**
+
+> University students experience difficulties organizing group activities because identifying mutually available time slots is often time-consuming and inefficient.
+
+
+---
+
+## Problem 2 — *Title*
+
+**Problem Statement**
+
+> *Problem statement...*
+
+
+---
+
+## Problem 3 — *Title*
+
+...
+
+---
+
+## Problem 4 — *Title*
+
+...
 
 
 # Initial Hypothesis
