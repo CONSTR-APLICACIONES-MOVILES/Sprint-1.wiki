@@ -35,7 +35,7 @@ The interview guide explored six dimensions:
 - Reflection
 
 
-# Interview Summary
+# Interview by Gabriel Polania
 
 | Participant | Profile | Main Finding |
 |-------------|---------|--------------|
