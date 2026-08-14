@@ -67,7 +67,7 @@ Before conducting the interviews, our team identified the following assumptions:
 - Scheduling conflicts are the main reason students cannot participate in activities.
 
 # Interview by Gabriel Polania
-
+[Interview Evidence](../blob/main/micro-sprints/MS2/evidences/Interview%20evidence%20Gabriel%20Polania.ogg)
 | Participant | Profile | Main Finding |
 |-------------|---------|--------------|
 | Mariana Polania | 4th Semester Medicine Student | Organizing activities depends on much more than finding a common free time. Transportation, fatigue, motivation, academic workload, and personal circumstances strongly influence participation. |
