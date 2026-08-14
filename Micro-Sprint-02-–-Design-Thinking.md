@@ -2,17 +2,14 @@
 ## Objective
 
 The objective of this micro sprint was to validate the selected problems through user interviews using a Human-Centered Design approach. The goal was to better understand students' experiences, behaviors, challenges, and motivations.
+
 ---
 
 # Selected Problems
 
 The following problems were selected by the team after reviewing the list of proposed ideas. These problems were considered the most relevant based on their potential impact on university students and their suitability for further validation through user interviews.
 
----
-
 ## Problem 1 — Coordinating Group Activities
-
-**Problem Statement**
 
 > University students experience difficulties organizing group activities because identifying mutually available time slots is often time-consuming and inefficient.
 
@@ -21,25 +18,17 @@ The following problems were selected by the team after reviewing the list of pro
 
 ## Problem 2 — Second-hand Clothing
 
-**Problem Statement**
-
 > People have clothes in good condition that they no longer use, but they have difficulties finding suitable people or places to sell or donate them.
-
-
 
 ---
 
 ## Problem 3 — Recycling Points in the City
-
-**Problem Statement**
 
 > There are a lot of different residues that can be recycled when properly disposed. In Bogota there are several points for recycling from cables and technology wastes, to tetrapack®, or even light bulbs, yet people rarely know about them. An application that shows these locations and finds the closest one to the current location could be interesting for addressing this issue.
 
 --- 
 
 ## Problem 4 — Content Centralization
-
-**Problem Statement**
 
 > University students save valuable digital content across social media, messaging apps, browsers, cloud services, and local storage. However, this content often becomes fragmented, poorly named, and difficult to retrieve or reuse later.
 
@@ -49,14 +38,16 @@ The following problems were selected by the team after reviewing the list of pro
 
 To validate our assumptions, we conducted interviews following the Human-Centered Design methodology.
 
-The interview guide explored six dimensions:
+To ensure consistency across all interviews while allowing participants to freely describe their experiences, the interview guide was organized into six key dimensions. Each dimension was designed to explore a different aspect of the user's experience and progressively build a comprehensive understanding of the problem.
 
-- Participant Background
-- Current Experience
-- Challenges and Pain Points
-- Current Solutions
-- Needs and Opportunities
-- Reflection
+| Dimension | Purpose |
+|-----------|---------|
+| **Participant Background** | To understand the participant's profile and daily routine. This information provides context for interpreting their experiences and determining how the problem affects different types of users. |
+| **Current Experience** | To explore how the participant currently performs the activity, understand their typical workflow, and identify the tools and processes they already use. |
+| **Challenges and Pain Points** | To identify the main obstacles, frustrations, and recurring difficulties the participant encounters. This section helps uncover the root causes of the problem rather than its symptoms. |
+| **Current Solutions** | To understand how participants currently cope with the problem, what strategies or tools they rely on, and what aspects of existing solutions work well or fail to meet their needs. |
+| **Needs and Opportunities** | To identify unmet needs and gather ideas directly from users about what would improve their experience. This section helps transform pain points into potential design opportunities. |
+| **Reflection** | To give participants the opportunity to share additional thoughts, memorable experiences, or suggestions that may not have emerged during the structured interview. This often reveals unexpected insights and validates previous findings. |
  
 
 ## Interviews for Problem 1 — Coordinating Group Activities
@@ -143,37 +134,6 @@ Students are more likely to join activities that are scheduled in advance than s
 [Inter.Guzman.pdf](https://github.com/user-attachments/files/31077832/Inter.Guzman.pdf)
 
 ---
-#Interview Structure & Question Purposes
-
-Question | Purpose
--- | --
-What program and semester are you currently in? | To confirm the participant's academic background, demographic profile, and current academic stage.
-On a scale from 1 to 10, how busy would you describe your weekly schedule? | To gauge time availability, academic workload stress, and general schedule constraints that directly impact social availability.
-What kind of group activities do you usually do with your friends when you manage to meet up? | To identify common recreational activities, interest areas, and the typical social contexts where group planning takes place.
-How often do you actually need to coordinate those kinds of group outings with other people? | To determine the frequency and necessity of group coordination in the interviewee's routine.
-Tell me in detail about the last time you tried to organize a group plan. | To prompt a concrete narrative of a recent experience and observe real user behavior rather than relying on hypothetical assumptions.
-What was the main purpose of the plan? | To understand the initial intent, expected outcome, and structural complexity level of the social gathering.
-Who was involved in that initiative? | To determine group size, interpersonal dynamics, and the communication scope required for consensus.
-How did you all decide on the date, time, and location for the outing? | To analyze the decision-making workflow, consensus-building friction, and time delays involved in reaching an agreement.
-Which digital tools or apps did you use to coordinate all of that? | To identify the current software ecosystem and evaluate its adequacy for group planning.
-What was the most difficult or frustrating part of organizing that outing? | To isolate the primary operational pain point in the organizer's workflow.
-Have you ever ended up not attending a plan because schedules simply didn't align in time? | To evaluate the impact of scheduling conflicts on individual user participation and overall engagement loss.
-What exactly do you think causes so much delay when trying to find a common free slot? | To explore root causes of delay, such as message noise, asynchronous replies, or key details getting buried in active chat feeds.
-Have entire activities actually been cancelled because of these logistical issues? | To measure the severity of critical failure modes in group planning.
-Honestly, how do these situations make you feel? | To uncover deep emotional responses, friction, resentment, and organizer burnout.
-How do you normally resolve disagreements about the location, time, or budget when nobody gives in? | To evaluate conflict-resolution strategies and observe the tendency to settle for sub-optimal plans out of sheer exhaustion.
-Do you use any specialized apps or tools for this besides WhatsApp? | To verify market adoption of specialized scheduling tools vs. heavy reliance on standard messaging applications.
-From what you do today to plan, what would you say works well? | To identify positive aspects of current workflows that should be preserved in future software solutions.
-And what definitely does NOT work in that process? | To explicitly list structural deficiencies in current tools.
-Have you developed any personal strategies or tricks to survive this chaos? | To discover user-invented workarounds and proactive behaviors.
-If you could improve or solve ONE single thing about this whole process, what would it be? | To prioritize the single most critical pain point from the user's perspective.
-What centralized information would help you coordinate much more efficiently? | To identify key data requirements for the solution.
-What specific feature would make the experience perfect for you? | To gather feature concepts directly from the target user.
-How would you describe your ideal planning experience in a single sentence? | To define the core value proposition and desired outcome state.
-Is there anything important about this problem that we haven't touched on yet? | To give the interviewee space to highlight overlooked aspects.
-Any final advice or suggestions before we officially wrap up the recording? | To capture final user remarks and close the session on a natural, collaborative note.
-
----
 
 ## Detailed Interview Context & Findings
 The interview was conducted with Laura, a 5th-semester Environmental Engineering student at Universidad de los Andes who frequently participates in and organizes weekend group plans.
@@ -244,45 +204,86 @@ Asymmetric travel burdens for non-drivers and reactive, last-minute parking sear
 
 
 ---
+
 # Interview by **Jhon Vega**:
+# Interview — Jhon Vega
 
-- Hypothesis: Plans with friends fall through not because of a lack of interest, but because of the cost and difficulty of coordinating everyone's schedules.
+## Participant Information
 
+| Field | Information |
+|--------|-------------|
+| **Interviewer** | Jhon Vega |
+| **Interviewee** | Felipe Rojas |
+| **Age** | 23 years old |
+| **Program** | Industrial Engineering |
+| **Semester** | 8th Semester |
 
-- Interview: [Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
+---
 
+# Initial Hypothesis
 
-- Interviewee: Felipe Rojas, 23 years old, Industrial Engineering, 8th semester.
+> Plans with friends often fail not because people are unwilling to participate, but because coordinating everyone's schedules is difficult, time-consuming, and requires excessive back-and-forth communication.
 
-His week is very busy and he has no free time. He coordinates activities with other people every day.
+---
 
+# Interview Objective
 
+The objective of this interview was to understand how university students currently organize group activities, identify the main challenges they encounter during the coordination process, and validate whether scheduling conflicts are the primary obstacle preventing successful plans.
 
-| # | What? | How? | Why? | Who? |
+---
 
-|---|-------|------|------|------|
+# Interview
 
-| 1 | He wants to go to the gym with two friends. He tries to find an hour that works for all three. | He writes in the WhatsApp group and waits. Each friend answers with his own classes and work. It takes many messages. He says this is the hardest part of the plan. | Nobody has a fixed schedule, so they start the search from zero every time. WhatsApp does not show who is free and when. He does not like to go to the gym alone, so the plan needs the three of them. | Busy student. He is usually the one who organizes. He gets impatient with long chats. |
+**Interview File**
 
-| 2 | A friend cancels five minutes before the activity. | He talks about this with frustration. There is no new plan. He does the activity alone or he leaves it for another day. His whole day gets disorganized. | His day is planned block by block. Each activity depends on the one before. A cancellation does not free time, it breaks the chain. He cannot use that empty block for something else. | Organized student. For him, following the schedule is self-discipline. A broken plan feels like his own failure. |
+[Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
 
-| 3 | He uses a calendar with reminders, but only for himself. | He blocks his own activities. Without the reminder he forgets the hour. He does not share the calendar with the group. He does not use any app to coordinate. | He trusts his own system more than the group. A shared tool needs everybody to use it, and everybody is already on WhatsApp. So he only improves the part he controls. | Student organized by himself. Practical with tools. He uses only what is easy to use. |
+---
 
-| 4 | He writes only the hour of the activity. He does not count transport or preparation. | He asks for a tool that also shows the "dead times". In real life the activity takes more time than the block in his calendar, so he arrives late or he touches the next activity. | He plans with start times, not with real duration. His calendar is more optimistic than his day. He thinks the problem is his own discipline, not the way he measures the time. | Student who moves between campus, gym and group work. His day has more travel time than his calendar shows. |
+# Participant Context
 
+Felipe is an eighth-semester Industrial Engineering student with a very demanding academic schedule. He coordinates activities with classmates and friends almost every day and is usually the person responsible for organizing group plans.
 
+He already manages his personal schedule using a digital calendar, but all group coordination still depends on WhatsApp conversations, making the process slow and repetitive.
 
-- Insights
+---
 
+# What • How • Why • Who
 
+| # | **What?** | **How?** | **Why?** | **Who?** |
+|---|-----------|----------|-----------|-----------|
+| **1** | He wants to go to the gym with two friends and needs to find a time that works for everyone. | He creates a WhatsApp conversation and waits for each friend to reply with their availability. The conversation becomes long and difficult to follow. | Every coordination process starts from scratch because nobody shares their availability beforehand. WhatsApp provides communication but not scheduling support. | A busy university student who frequently organizes activities and becomes frustrated with long coordination processes. |
+| **2** | One of his friends cancels only a few minutes before the activity begins. | He feels frustrated because the entire plan falls apart. Sometimes he goes alone; other times he postpones the activity completely. | His daily routine is carefully planned, so a last-minute cancellation disrupts the rest of his schedule rather than simply creating free time. | A highly organized student who values planning and discipline. |
+| **3** | He uses a personal calendar to organize his own responsibilities. | He blocks classes, meetings, and reminders for himself, but he does not share this information with anyone else. | He trusts his own organization system, while group coordination still depends entirely on WhatsApp because everyone already uses it. | A practical student who only adopts tools that simplify his daily routine. |
+| **4** | He schedules only the activity itself without considering transportation or preparation time. | He believes current planning tools ignore the "dead time" required before and after each activity. | His calendar represents the activity's start time instead of the complete time investment, which frequently causes delays and overlaps with other commitments. | A student constantly moving between campus, the gym, and collaborative work sessions. |
 
-1. The problem is not interest, it is visibility. They have to rebuild everybody's free time in a chat every time.
+---
 
-2. A cancellation is expensive because of the effect on the rest of the day, not because of the lost activity.
+# Key Insights
 
-3. The individual part of the problem is solved, the group part is not. His calendar does not talk to other calendars.
+### Insight 1
 
-4. Plans are made with start times, not with real durations. Transport and preparation are invisible.
+The main challenge is not the lack of interest in participating but the lack of visibility into everyone's availability. Every activity requires reconstructing schedules through lengthy conversations.
+
+### Insight 2
+
+Last-minute cancellations have consequences beyond the canceled activity itself. They disrupt the rest of the participant's carefully planned day and reduce confidence in organizing future activities.
+
+### Insight 3
+
+Students have effective personal scheduling systems, but there is no efficient mechanism for coordinating schedules across multiple people. Individual organization is solved; collaborative organization is not.
+
+### Insight 4
+
+Current planning practices focus only on activity start times while ignoring transportation, preparation, and transition periods, resulting in unrealistic schedules and frequent delays.
+
+---
+
+# Main Findings
+
+The interview validated that students experience significant difficulties coordinating group activities despite being individually organized. Existing communication tools successfully support conversation but fail to simplify the scheduling process. Furthermore, effective coordination requires considering contextual factors such as transportation and preparation time, rather than comparing availability alone.
+
+These findings reinforce the opportunity to design a solution capable of comparing schedules, identifying common availability, and supporting more realistic activity planning.
 
 --
 ## Interviews for Problem 2 — Second-hand Clothing
@@ -568,24 +569,6 @@ The participant does not know where to take materials that the scrap dealer reje
 The workshop's location in Danubio, far from the city center, makes accessing any known recycling facility impractical. A location-based application that shows the nearest recycling points would be especially valuable for users in peripheral areas who lack convenient access to disposal infrastructure.
 
 ## Interviews for Problem 4
-# Initial Hypothesis
-Before conducting the interview, we identified the following assumptions:
-
-* University students save useful content across multiple platforms and devices.
-* Saved content becomes difficult to retrieve because users forget where it was stored.
-* Existing folders, search tools, and platform-specific saved sections do not provide a unified retrieval experience.
-* Students would benefit from centralizing content in one searchable location.
-* Features such as automatic filenames, semantic search, tags, notes, summaries, and transcription could make saved content easier to reuse.
-* Privacy and trust could be significant adoption barriers because the solution would require access to content from multiple sources.
-
-# Interview by Gabriel Pinto
-[Interview Evidence](../blob/main/micro-sprints/MS2/evidences/Interview%20evidence%20Gabriel%20Pinto.mp3)
-
-| Participant | Profile | Main Finding |
-|-------------|---------|--------------|
-| Leonardo Ramírez | 21 yo / 8th-semester Psychology student and research assistant | Content is easy to save but difficult to retrieve when filenames and locations are inconsistent. Automatic filenames and semantic search could reduce repeated searches and unnecessary downloads, but privacy and trust are essential for adoption. |
-
-
 
 # Journey Maps
 
