@@ -577,7 +577,134 @@ The Journey Map also highlights several opportunities for improvement. Rather th
 
 # Brainstorming Process
 
+## 1. Brainstorming Methodology & Derivation Procedure
+
 After completing the user interviews and analyzing the results using the **What • How • Why • Who** method and the **Journey Maps**, our team conducted a brainstorming session to generate potential solutions to the identified problem. The objective of this activity was not to immediately define a final solution, but rather to explore a broad range of ideas that could address the users' needs and pain points identified during the research phase.
 
 The brainstorming session began with a review of all the information gathered throughout the empathy stage. We revisited the interview responses, the situations identified through the **What • How • Why • Who** analysis, and the Journey Maps to identify recurring patterns in users' behaviors, frustrations, and expectations. This review allowed us to focus our discussion on real user needs instead of making assumptions about possible solutions.
 
+<img width="1496" height="1043" alt="How Now Wow Matrix" src="https://github.com/user-attachments/assets/dd0e75b0-6696-4ef7-90f3-0e13047d6895" />
+
+
+To bridge the gap between user research findings and potential product solutions, our team executed a structured Human-Centered Design (HCD) brainstorming session. The ideation process specifically targeted the key pain points, friction areas, and user needs identified during the qualitative research phase (interview findings, user journey maps, and *What, How, Why, Who* situational analyses).
+
+### Procedure Followed:
+
+1. **Problem Framing & Root Cause Mapping:**
+   We grounded our brainstorming around the core breakdown points identified in user interviews:
+   * **Communication Noise & Decision Paralysis:** Asynchronous WhatsApp feeds burying critical details and stretching simple decisions over 48 hours.
+   * **Organizer Burnout & Administrative Burden:** The heavy load placed on a single organizer to manually research schedules, venues, food, and parking options.
+   * **Asymmetric Travel Visibility:** Last-minute plan collapse due to unexpected 1+ hour public transit commutes or driver anxiety searching for parking near venues (e.g., commuting from Chía to UniAndes).
+   * **Workload & Availability Factors:** Academic fatigue, exams, and short notice significantly reducing participation.
+
+2. **Divergent Ideation Phase:**
+   Using a digital collaborative board (Miro/FigJam), team members generated a wide array of solution concepts without immediate evaluation. We intentionally pushed for both practical/conventional solutions and high-tech/futuristic ideas to explore the full solution space.
+
+3. **Categorization & Matrix Mapping (Innovation vs. Difficulty):**
+   All generated post-it ideas were mapped onto a 2-axis prioritization matrix (**Difficulty** on the vertical axis, **Innovation** on the horizontal axis), dividing the solutions into four distinct strategic quadrants:
+   * **The Rational Choice** (Low Difficulty, Low Innovation): Standard, highly feasible, conventional workarounds.
+   * **The Most Likely to Delight** (Low Difficulty, High Innovation): Highly valuable, user-centric features that directly solve key user pain points with moderate implementation complexity.
+   * **The Long Shot** (High Difficulty, High Innovation): Advanced AI or automation systems with high technical complexity and ambitious impact.
+   * **Imposible / Unfeasible** (High Difficulty, Low Innovation): Inefficient, highly restrictive, or hardware-intensive approaches that offer low user value relative to their effort.
+
+---
+
+## 2. Solution Ideas by Matrix Quadrant
+
+Below is the detailed breakdown of all solution ideas generated during the brainstorming session, categorized by their position on the innovation/difficulty matrix.
+
+---
+
+### Quadrant 1: The Most Likely to Delight
+*(High Innovation, Low/Moderate Difficulty - Core Target Features)*
+
+These solutions represent high-value opportunities that directly alleviate organizer cognitive load, solve transit/parking visibility, and streamline group consensus:
+
+* **Dedicated Mobile Availability Solution:** A specialized mobile app that helps groups coordinate availability visually, replacing noisy, long-form messaging conversations.
+* **Overlapping Free-Block Calendar Sync:** Integration with personal calendar apps to automatically highlight overlapping free windows without exposing private event details.
+* **Embedded Route & Parking Estimator:** Real-time visibility into estimated parking availability, pricing, and optimal travel routes (e.g., driving routes from Chía to UniAndes) embedded directly inside event proposals.
+* **Smart Carpool / Group Commute Matcher:** Automatic grouping of members commuting from similar external locations (such as Chía to UniAndes) to encourage shared rides and reduce travel burden.
+* **Transparent Cost & Budget Preview:** Pre-calculated event cost breakdowns (tickets, food, parking) divided transparently per individual before committing to the plan.
+* **Instant Attendance & Transit Status Tracker:** Live status updates displaying who is attending, driving, or in need of a ride without generating chat noise.
+* **Quick Voting & Auto-Lock Widgets:** In-app voting widgets that automatically finalize and lock in the date, time, and location as soon as the majority reaches agreement.
+* **Agent-Assisted Activity Creation:** An intelligent assistant that auto-generates activity templates and issues personalized invitations to friends asking for simple binary acceptance (join / skip).
+
+---
+
+### Quadrant 2: The Rational Choice
+*(Low Innovation, Low Difficulty - Conventional / Baseline Methods)*
+
+Practical, low-friction, but conventional methods that rely on existing tools or manual processes:
+
+* **WhatsApp Coordination:** Utilizing standard group chats, manual messaging, or basic built-in WhatsApp polls.
+* **Shared Google Calendar:** Creating a central shared calendar where members manually log their schedules.
+* **Shared Weekly Availability Spreadsheet:** Using a shared spreadsheet (e.g., Excel/Google Sheets) where members mark their weekly free periods.
+* **Users Vote on Proposed Options:** Manual poll creation for voting on predefined dates and times.
+* **Communal Availability List:** A live, shared text document where members manually write down their free time slots and activity preferences.
+* **Fixed Weekly "Open Hour":** Agreeing on a recurring, fixed time slot every week that all group members keep free in advance.
+* **Designated Campus Meeting Spot:** Establishing a fixed daily physical location on campus where friends naturally meet up.
+* **Public Board Event Postings & Flyers:** Posting detailed event information or flyers across public university bulletin boards to promote weekly activities.
+* **New Campus Course / Club for Meeting People:** Creating an official university course or extracurricular group focused on social gatherings.
+
+---
+
+### Quadrant 3: The Long Shot
+*(High Innovation, High Difficulty - AI & Advanced Automation)*
+
+Ambitious, high-tech concepts that leverage artificial intelligence, predictive modeling, or complex system integrations:
+
+* **Autonomous AI Negotiation Agents:** Each student has an AI agent that negotiates directly with other students' AI agents to find optimal shared activity slots on their behalf.
+* **Predictive Meeting Time Model:** Machine learning models that analyze historical activity patterns and academic workloads to predict the highest-probability meeting times.
+* **Step-by-Step AI Event Planner Engine:** An AI engine that auto-suggests complete step-by-step itineraries (movie + dinner + parking) customized to group locations and budget preferences.
+* **Real-Time Predictive Parking Sensor Integration:** Systems using real-time traffic and parking data to predict available parking spots 30 minutes before arrival at a venue.
+* **Unplanned Free-Gap Proximity Notifications:** Automatic notification triggers when 3 or more group members are simultaneously on campus during an unscheduled free gap.
+* **University-Wide Activity Dynamization:** University-driven dynamic system that creates real-time activities based on live student availability and interests on campus.
+* **Direct University Schedule API Integration:** System connecting directly to the university's academic portal/schedule database to automatically extract shared free windows.
+* **Digital Assistant Coordination:** A conversational digital assistant that interacts with group members to coordinate activity details on their behalf.
+* **Interactive Physical Campus Bulletin Boards:** Setting up digital interactive bulletin boards in each building for students to post and discover real-time free hours.
+* **Art Initiatives for Engagement:** University-wide artistic campaigns designed to foster spontaneous student engagement across different activities.
+
+---
+
+### Quadrant 4: Imposible / Unfeasible
+*(Low Innovation, High Difficulty - Impractical / Restrictive Concepts)*
+
+Solutions deemed unviable due to high hardware costs, operational friction, or lack of adaptability to dynamic student schedules:
+
+* **Physical Campus Hardware Touchscreens:** Deploying physical hardware touchscreens across all campus buildings solely for students to check schedule availability.
+* **Manual Physical Check-in Requirements:** Requiring students to physically check in at physical campus locations every hour to log their location and availability.
+* **Handwritten Physical Schedule Templates:** Printing and distributing weekly physical paper schedule templates for students to fill out by hand.
+* **Strict Standing Recurring Time Slot:** Enforcing a rigid standing time slot (e.g., every Friday at 4 PM) regardless of changing exam schedules, academic deadlines, or weekly commitments.
+* **Instant Unilateral Choice Engine:** A system that automatically picks the activity, time, and location without allowing any group discussion or user feedback.
+
+## 3. Solution election for the wireframes (BluePrints)
+
+<img width="940" height="666" alt="Captura de pantalla 2026-08-14 182718" src="https://github.com/user-attachments/assets/f37a5537-3dd6-46e6-be88-819ff879b4b5" />
+
+To transition from ideation to actionable system design, our team conducted a structured **Dot Voting** session directly on the prioritization matrix board. Each team member was assigned colored voting dots to evaluate and prioritize ideas based on implementation feasibility, user impact, and direct alignment with our empathy stage findings.
+
+During this session, team consensus heavily concentrated on specific post-it notes within the **"The Most Likely to Delight"** quadrant, which received key **pink dot votes** (designating our primary solution selections).
+
+---
+
+### Selected Solution Features (Pink Dot Selections)
+
+1. **Dedicated Mobile Availability Solution**
+   * **Selection Rationale:** Selected as the primary container for our system. Moving away from cluttered WhatsApp threads into a dedicated mobile experience creates a centralized hub for group activity coordination.
+2. **Connect Personal Calendar Apps to Automatically Highlight Overlapping Free Blocks (Without Revealing Private Event Details)**
+   * **Selection Rationale:** Strongly endorsed to eliminate manual schedule cross-referencing. Automatically detecting overlapping free slots while preserving individual calendar privacy directly addresses the core friction of group scheduling.
+3. **Quick Voting Widgets in a Mobile App that Automatically Lock in Date/Time/Place as Soon as the Majority Agrees**
+   * **Selection Rationale:** Chosen to eliminate decision paralysis and long-winded back-and-forth messaging. Embedded widgets auto-finalize event parameters once consensus is reached.
+4. **An Agent Will Create Activities and Ask to Each Friend if They Can Join It or Not**
+   * **Selection Rationale:** Highlighted to drastically reduce organizer burnout. An intelligent creation workflow auto-generates activity invitations and prompts group members for simple binary choices (join vs. skip).
+
+---
+
+### Mapping to Wireframes & Service Blueprints
+
+The features selected through dot voting serve as the foundational specification for our wireframes and downstream service blueprints:
+
+* **Core User Onboarding & Integration Flow:** Wireframing calendar permission prompts, privacy preference configurations, and account setup.
+* **Smart Schedule & Availability View:** Designing visual interfaces that render overlapping free time blocks across group members clearly and intuitively.
+* **Activity Creation & Agent Invite Engine:** Blueprinting the end-to-end user journey where an event draft is created, binary invitations are dispatched, and quick-voting auto-locks event details upon majority consensus.
+* **Status & Notification Hub:** Structuring quiet, status-driven UI elements that display real-time member responses without generating unnecessary chat noise.
