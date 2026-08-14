@@ -387,6 +387,10 @@ When the interviewee cannot find someone interested in the clothes, they can rem
 
 ## Interviews for Problem 4
 
+# Journey Maps
+
+
+
 # Brainstorming Process
 
 After completing the user interviews and analyzing the results using the **What • How • Why • Who** method and the **Journey Maps**, our team conducted a brainstorming session to generate potential solutions to the identified problem. The objective of this activity was not to immediately define a final solution, but rather to explore a broad range of ideas that could address the users' needs and pain points identified during the research phase.
