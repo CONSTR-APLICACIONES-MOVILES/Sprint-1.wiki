@@ -1,4 +1,4 @@
-# 📚 Group 11 Project Wiki
+# 📚 Group 11 Project
 
 
 
