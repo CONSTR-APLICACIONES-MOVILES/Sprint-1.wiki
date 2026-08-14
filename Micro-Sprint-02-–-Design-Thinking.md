@@ -43,6 +43,8 @@ The following problems were selected by the team after reviewing the list of pro
 
 > University students save valuable digital content across social media, messaging apps, browsers, cloud services, and local storage. However, this content often becomes fragmented, poorly named, and difficult to retrieve or reuse later.
 
+--- 
+
 # Research Methodology
 
 To validate our assumptions, we conducted interviews following the Human-Centered Design methodology.
