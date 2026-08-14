@@ -26,7 +26,7 @@ This section contains the research and analysis performed during the project.
 * Carpooling
 * Green Campus
 
-# Interviews
+# Interviews - What • How • Why • Who Analysis
 2. Each member of the team elaborated an interview to know how people feel about the selected problem. We decided to choose 'Making a plan with friends' to conduct the interview.
 
 ## Member 1 (**Jhon Vega**):
