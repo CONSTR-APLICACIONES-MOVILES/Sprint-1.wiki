@@ -29,7 +29,7 @@ This section contains the research and analysis performed during the project.
 # Interviews
 2. Each member of the team elaborated an interview to know how people feel about the selected problem. We decided to choose 'Making a plan with friends' to conduct the interview.
 
-### Member 1 (Jhon Vega):
+## Member 1 (**Jhon Vega**):
 - Hypothesis: Plans with friends fall through not because of a lack of interest, but because of the cost and difficulty of coordinating everyone's schedules.
 
 - Interview: [Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
@@ -51,23 +51,23 @@ His week is very busy and he has no free time. He coordinates activities with ot
 3. The individual part of the problem is solved, the group part is not. His calendar does not talk to other calendars.
 4. Plans are made with start times, not with real durations. Transport and preparation are invisible.
 
-### Member 2 ():
+## Member 2 ():
 - Hypothesis:
 - Interview:
 
-### Member 3 ():
+## Member 3 ():
 - Hypothesis:
 - Interview:
 
-### Member 4 ():
+## Member 4 ():
 - Hypothesis:
 - Interview:
 
-### Member 5 ():
+## Member 5 ():
 - Hypothesis:
 - Interview:
 
-### Member 6 ():
+## Member 6 ():
 - Hypothesis:
 - Interview:
 
