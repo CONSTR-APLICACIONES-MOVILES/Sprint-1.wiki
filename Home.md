@@ -29,7 +29,7 @@ This section contains the research and analysis performed during the project.
 # Interviews
 2. Each member of the team elaborated an interview to know how people feel about the selected problem. We decided to choose 'Making a plan with friends' to conduct the interview.
 
-* Member 1 (Jhon Vega):
+### Member 1 (Jhon Vega):
 - Hypothesis: Plans with friends fall through not because of a lack of interest, but because of the cost and difficulty of coordinating everyone's schedules.
 
 - Interview: Interview: [Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
