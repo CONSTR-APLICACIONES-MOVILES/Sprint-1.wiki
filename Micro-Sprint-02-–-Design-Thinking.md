@@ -37,11 +37,11 @@ The following problems were selected by the team after reviewing the list of pro
 
 --- 
 
-## Problem 4 — *Title*
+## Problem 4 — *Content Centralization*
 
-...
+**Problem Statement**
 
-
+> University students save valuable digital content across social media, messaging apps, browsers, cloud services, and local storage. However, this content often becomes fragmented, poorly named, and difficult to retrieve or reuse later.
 
 # Research Methodology
 
