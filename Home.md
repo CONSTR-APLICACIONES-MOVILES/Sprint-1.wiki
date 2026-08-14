@@ -13,8 +13,8 @@ This Wiki documents the process of sprint 1 throughout the semester. The Wiki ca
 This section contains the research and analysis performed during the project.
 
 - Problem Identification
-- Interviews
-- What • How • Why • Who Analysis
+- Interviews - What • How • Why • Who Analysis
+- Podcast-style audio
 - Journey Maps
 - Key Insights
 - Design Decisions
@@ -70,4 +70,6 @@ His week is very busy and he has no free time. He coordinates activities with ot
 ## Member 6 ():
 - Hypothesis:
 - Interview:
+
+# Podcast-style audio
 
