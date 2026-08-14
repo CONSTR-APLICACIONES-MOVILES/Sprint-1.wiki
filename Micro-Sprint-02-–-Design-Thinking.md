@@ -283,7 +283,9 @@ His week is very busy and he has no free time. He coordinates activities with ot
 4. Plans are made with start times, not with real durations. Transport and preparation are invisible.
 
 --
-## Interview by Tatiana Perez - Second-hand Clothing
+## Interviews for Problem 2 — Second-hand Clothing
+
+## Interview by Tatiana Perez 
 
 ### Initial Hypothesis
 
@@ -419,8 +421,6 @@ The interviewee currently depends on friends, friends of friends, recommendation
 
 When the interviewee cannot find someone interested in the clothes, they can remain unused for several months and start accumulating. She would prefer an easier way to connect with people who are interested in buying, receiving, or reusing them.
 
-
-## Interviews for Problem 2
 
 ## Interviews for Problem 3
 
