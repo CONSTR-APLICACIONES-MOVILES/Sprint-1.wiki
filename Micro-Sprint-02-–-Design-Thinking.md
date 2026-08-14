@@ -206,6 +206,144 @@ Asymmetric travel burdens for non-drivers and reactive, last-minute parking sear
 ---
 # Interview by ...
 
+--
+--
+## Interview by Tatiana Perez - Second-hand Clothing
+
+### Initial Hypothesis
+
+Before conducting the interview, we identified the following assumptions about the problem:
+
+- People may have clothes in good condition that they no longer use.
+- People may have difficulties finding suitable places or people to donate or sell their clothes.
+- Current alternatives such as social media, marketplaces, and physical stores may not make the process easy.
+- Clothes that are still in good condition may remain unused or accumulate when people cannot find someone interested in receiving or buying them.
+
+---
+
+### Interview Structure
+
+| Question | Purpose |
+|---|---|
+| What do you normally do with clothes you no longer use? | To understand the interviewee's current behavior with clothes she no longer uses. |
+| Can you tell me about the last time you got rid of clothes? | To understand a real and recent experience. |
+| Why did you decide to get rid of those clothes? | To understand the motivations behind her decision. |
+| When you stop using a piece of clothing, is it usually damaged or still in good condition? | To understand the condition of the clothes she stops using. |
+| Have you ever tried to sell, donate, or give away clothes? How was the experience? | To identify the alternatives she currently uses and understand her experience with them. |
+| What is the most difficult part of selling or donating clothes? | To identify the main difficulties and pain points in the current process. |
+| How do you find people or places where you can sell or donate your clothes? | To understand how she currently finds buyers, recipients, stores, or donation places. |
+| How important is it for you to know what happens to the clothes after you donate them? Why? | To understand her expectations regarding the reuse of donated clothes. |
+| Have you ever wanted to give clothes away but could not find anyone interested? What happened? | To identify situations where clothes remain unused because she cannot find a suitable recipient. |
+| What do you do when clothes are damaged and cannot be donated or sold? | To understand how she handles clothes that are no longer suitable for reuse. |
+| If you could change something about the process of selling, donating, or reusing clothes, what would you change? | To identify needs and possible opportunities for improvement. |
+| Is there any other situation related to getting rid of clothes that you consider important? | To give the interviewee an opportunity to mention information not covered by the previous questions. |
+
+---
+
+### Detailed Interview Context & Findings
+
+The interviewee explained that when she has clothes that she no longer uses, she first selects them and checks whether they are still in good condition. If she has not worn a piece of clothing for around two or three months, she considers different alternatives such as selling it, donating it, or giving it to someone she knows.
+
+She mentioned that she knows a store in Chapinero where she can sell clothes and sometimes buy other clothes. However, she explained that there is not always much variety. She also uses or considers alternatives such as Facebook Marketplace and Instagram, although finding interested people can be difficult.
+
+The interviewee explained that some clothes are no longer used because she does not like their design anymore or because she likes changing some of her looks from time to time. Many of these clothes are still in good condition.
+
+When clothes are damaged, she prefers to take them somewhere where they can be recycled instead of donating them.
+
+The main difficulty she identified is finding a suitable person or place to sell or donate her clothes. She usually finds these options through friends, friends of friends, recommendations, Instagram, or places she already knows.
+
+She also explained that it is important for her to know what happens to clothes when she donates them because she wants them to have a second life.
+
+She described a situation in which she had clothes for around two to four months because she could not find someone interested in them. During this time, the clothes accumulated. Eventually, she gave them to someone when an opportunity appeared.
+
+The interviewee believes the process could be easier if there were a way to contact people interested in buying or receiving clothes. She would like to be able to include information such as the description and style of each item. For donations, she would also like it to be easier to find donation points and know how the clothes should be delivered.
+
+---
+
+### What - How - Why - Who Analysis
+
+#### Situation 1
+
+**What:**  
+The interviewee has clothes that she has not used for around two or three months.
+
+**How:**  
+She selects the clothes and checks whether they are still in good condition.
+
+**Why:**  
+She no longer uses some clothes because she does not like their design anymore or because she wants to change some of her looks.
+
+**Who:**  
+The interviewee.
+
+---
+
+#### Situation 2
+
+**What:**  
+The interviewee wants to sell, donate, or give away clothes that are still in good condition.
+
+**How:**  
+She looks for stores, donation places, friends, friends of friends, Instagram, or Facebook Marketplace.
+
+**Why:**  
+She wants the clothes to have a second life instead of remaining unused or being thrown away.
+
+**Who:**  
+The interviewee and potential buyers or recipients.
+
+---
+
+#### Situation 3
+
+**What:**  
+The interviewee has difficulty finding a suitable person or place to sell or donate her clothes.
+
+**How:**  
+She searches through recommendations from friends, friends of friends, Instagram, Facebook Marketplace, and places she already knows.
+
+**Why:**  
+She does not know many physical stores or people who are interested in buying or receiving the clothes.
+
+**Who:**  
+The interviewee and potential buyers, recipients, stores, or donation organizations.
+
+---
+
+#### Situation 4
+
+**What:**  
+The interviewee keeps clothes for several months because she cannot find someone to give or sell them to.
+
+**How:**  
+She continues looking for an interested person until an opportunity appears.
+
+**Why:**  
+She wants to avoid throwing away clothes that are still in good condition and would prefer for them to have a second use.
+
+**Who:**  
+The interviewee and potential people interested in receiving or buying the clothes.
+
+---
+
+### Key Insights
+
+#### Insight 1 Clothes are often still usable
+
+The interviewee does not usually stop using clothes because they are damaged. Many of the clothes she no longer uses are still in good condition, but she does not use them anymore or does not like their design.
+
+#### Insight 2 Finding the right person or place is the main difficulty
+
+The main difficulty for the interviewee is not deciding what to do with the clothes, but finding the right person or place where she can sell, donate, or give them away.
+
+#### Insight 3 The current process depends on several different channels
+
+The interviewee currently depends on friends, friends of friends, recommendations, Instagram, Facebook Marketplace, and stores she already knows to find possible buyers or recipients.
+
+#### Insight 4 Clothes can accumulate when there is no suitable recipient
+
+When the interviewee cannot find someone interested in the clothes, they can remain unused for several months and start accumulating. She would prefer an easier way to connect with people who are interested in buying, receiving, or reusing them.
+
 
 ## Interviews for Problem 2
 
