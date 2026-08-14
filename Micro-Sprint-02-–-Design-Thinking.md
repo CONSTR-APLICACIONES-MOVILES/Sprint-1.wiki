@@ -138,7 +138,36 @@ Students are more likely to join activities that are scheduled in advance than s
 ## PDF Transcript
 [Inter.Guzman.pdf](https://github.com/user-attachments/files/31077832/Inter.Guzman.pdf)
 
+---
+#Interview Structure & Question Purposes
 
+Question | Purpose
+-- | --
+What program and semester are you currently in? | To confirm the participant's academic background, demographic profile, and current academic stage.
+On a scale from 1 to 10, how busy would you describe your weekly schedule? | To gauge time availability, academic workload stress, and general schedule constraints that directly impact social availability.
+What kind of group activities do you usually do with your friends when you manage to meet up? | To identify common recreational activities, interest areas, and the typical social contexts where group planning takes place.
+How often do you actually need to coordinate those kinds of group outings with other people? | To determine the frequency and necessity of group coordination in the interviewee's routine.
+Tell me in detail about the last time you tried to organize a group plan. | To prompt a concrete narrative of a recent experience and observe real user behavior rather than relying on hypothetical assumptions.
+What was the main purpose of the plan? | To understand the initial intent, expected outcome, and structural complexity level of the social gathering.
+Who was involved in that initiative? | To determine group size, interpersonal dynamics, and the communication scope required for consensus.
+How did you all decide on the date, time, and location for the outing? | To analyze the decision-making workflow, consensus-building friction, and time delays involved in reaching an agreement.
+Which digital tools or apps did you use to coordinate all of that? | To identify the current software ecosystem and evaluate its adequacy for group planning.
+What was the most difficult or frustrating part of organizing that outing? | To isolate the primary operational pain point in the organizer's workflow.
+Have you ever ended up not attending a plan because schedules simply didn't align in time? | To evaluate the impact of scheduling conflicts on individual user participation and overall engagement loss.
+What exactly do you think causes so much delay when trying to find a common free slot? | To explore root causes of delay, such as message noise, asynchronous replies, or key details getting buried in active chat feeds.
+Have entire activities actually been cancelled because of these logistical issues? | To measure the severity of critical failure modes in group planning.
+Honestly, how do these situations make you feel? | To uncover deep emotional responses, friction, resentment, and organizer burnout.
+How do you normally resolve disagreements about the location, time, or budget when nobody gives in? | To evaluate conflict-resolution strategies and observe the tendency to settle for sub-optimal plans out of sheer exhaustion.
+Do you use any specialized apps or tools for this besides WhatsApp? | To verify market adoption of specialized scheduling tools vs. heavy reliance on standard messaging applications.
+From what you do today to plan, what would you say works well? | To identify positive aspects of current workflows that should be preserved in future software solutions.
+And what definitely does NOT work in that process? | To explicitly list structural deficiencies in current tools.
+Have you developed any personal strategies or tricks to survive this chaos? | To discover user-invented workarounds and proactive behaviors.
+If you could improve or solve ONE single thing about this whole process, what would it be? | To prioritize the single most critical pain point from the user's perspective.
+What centralized information would help you coordinate much more efficiently? | To identify key data requirements for the solution.
+What specific feature would make the experience perfect for you? | To gather feature concepts directly from the target user.
+How would you describe your ideal planning experience in a single sentence? | To define the core value proposition and desired outcome state.
+Is there anything important about this problem that we haven't touched on yet? | To give the interviewee space to highlight overlooked aspects.
+Any final advice or suggestions before we officially wrap up the recording? | To capture final user remarks and close the session on a natural, collaborative note.
 
 ---
 
