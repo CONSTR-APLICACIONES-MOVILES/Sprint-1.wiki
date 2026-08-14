@@ -37,7 +37,7 @@ The following problems were selected by the team after reviewing the list of pro
 
 --- 
 
-## Problem 4 — *Content Centralization*
+## Problem 4 — Content Centralization
 
 **Problem Statement**
 
