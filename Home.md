@@ -19,3 +19,10 @@ This section contains the research and analysis performed during the project.
 - Key Insights
 - Design Decisions
 
+# Problem Definition
+We read all the problems that were in the Padlet and the three most interesting that we considered were the following:
+* Making plan with friends
+* Second hand clothing
+* Carpooling
+* Green Campus
+
