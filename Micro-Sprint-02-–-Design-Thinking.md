@@ -388,6 +388,15 @@ When the interviewee cannot find someone interested in the clothes, they can rem
 ## Interviews for Problem 4
 
 # Journey Maps
+
+## Journey Map Summary
+
+The Journey Map below illustrates the current experience of a university student organizing a group activity with friends. Although the process begins with enthusiasm, the user quickly encounters several coordination challenges that extend beyond simply finding a common available time. 
+
+One of the main insights revealed by the journey is that current communication tools, such as WhatsApp, facilitate conversation but do not effectively support group coordination. As students exchange messages and negotiate schedules, the process becomes increasingly time-consuming, often leading to repeated rescheduling or even cancellation of the activity.
+
+The Journey Map also highlights several opportunities for improvement. Rather than focusing exclusively on calendar availability, future solutions should consider contextual information that affects students' willingness and ability to participate. By reducing coordination effort and supporting better-informed scheduling decisions, the overall experience can become more efficient, collaborative, and enjoyable.
+
 ![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/Journey%20Map.jpg)
 
 
