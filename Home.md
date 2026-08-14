@@ -34,3 +34,23 @@ This section contains the research and analysis performed during the project.
 
 - Interview: [Interview_Jhon_Vega.csv](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/interviews/Interview_Jhon_Vega.csv)
 
+### Member 2 ():
+- Hypothesis:
+- Interview:
+
+### Member 3 ():
+- Hypothesis:
+- Interview:
+
+### Member 4 ():
+- Hypothesis:
+- Interview:
+
+### Member 5 ():
+- Hypothesis:
+- Interview:
+
+### Member 6 ():
+- Hypothesis:
+- Interview:
+
