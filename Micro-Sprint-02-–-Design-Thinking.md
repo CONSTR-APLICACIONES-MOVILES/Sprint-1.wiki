@@ -39,15 +39,6 @@ The following problems were selected by the team after reviewing the list of pro
 ...
 
 
-# Initial Hypothesis
-
-Before conducting the interviews, our team identified the following assumptions:
-
-- Students mainly struggle because their academic schedules do not align.
-- Finding a common available time is the primary challenge when organizing group activities.
-- Existing communication tools are not sufficient for efficient coordination.
-- Scheduling conflicts are the main reason students cannot participate in activities.
-
 
 # Research Methodology
 
@@ -61,7 +52,18 @@ The interview guide explored six dimensions:
 - Current Solutions
 - Needs and Opportunities
 - Reflection
+ 
 
+## Interviews for Problem 1 — Coordinating Group Activities
+
+# Initial Hypothesis
+
+Before conducting the interviews, our team identified the following assumptions:
+
+- Students mainly struggle because their academic schedules do not align.
+- Finding a common available time is the primary challenge when organizing group activities.
+- Existing communication tools are not sufficient for efficient coordination.
+- Scheduling conflicts are the main reason students cannot participate in activities.
 
 # Interview by Gabriel Polania
 
