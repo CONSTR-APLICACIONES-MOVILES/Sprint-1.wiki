@@ -75,6 +75,6 @@ His week is very busy and he has no free time. He coordinates activities with ot
 [Agregar link del audio] ('')
 
 # Journey Maps
-- [Journey Map 1]
+- [Journey Map 1] (https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/Images/Journey%20Map.jpg)
 - [Journey Map 2]
 
