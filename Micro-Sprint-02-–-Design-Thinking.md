@@ -559,6 +559,8 @@ Windows Search, OneDrive, application-specific folders, and repeated downloads a
 
 The participant considers spending approximately ten minutes recovering a personal document tolerable. However, he believes fragmented information could have serious consequences for companies and microbusinesses that manage invoices, payments, human-resources documents, and datasets. A centralization solution may therefore provide greater value in high-impact academic or business contexts, provided that it offers transparent data policies, strong security, and a trustworthy reputation.
 
+# Podcast
+[podcast](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/Podcast/PodcastInterviews.mp3.mpeg)
 
 # Journey Maps
 
