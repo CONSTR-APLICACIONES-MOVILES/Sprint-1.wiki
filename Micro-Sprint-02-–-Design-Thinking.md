@@ -501,6 +501,7 @@ Before conducting the interview, the following assumptions were identified:
 * Privacy and data security could affect users’ willingness to adopt a content-centralization application.
 
 # Interview by Gabriel Pinto
+[Interview Evidence](../blob/main/micro-sprints/MS2/evidences/Interview%20evidence%20Gabriel%20Pinto.mp3)
 
 | Participant      | Profile                                                                                  | Main Finding                                                                                                                                                                                                                                                   |
 | ---------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
