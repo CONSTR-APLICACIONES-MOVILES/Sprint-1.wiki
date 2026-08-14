@@ -568,6 +568,24 @@ The participant does not know where to take materials that the scrap dealer reje
 The workshop's location in Danubio, far from the city center, makes accessing any known recycling facility impractical. A location-based application that shows the nearest recycling points would be especially valuable for users in peripheral areas who lack convenient access to disposal infrastructure.
 
 ## Interviews for Problem 4
+# Initial Hypothesis
+Before conducting the interview, we identified the following assumptions:
+
+* University students save useful content across multiple platforms and devices.
+* Saved content becomes difficult to retrieve because users forget where it was stored.
+* Existing folders, search tools, and platform-specific saved sections do not provide a unified retrieval experience.
+* Students would benefit from centralizing content in one searchable location.
+* Features such as automatic filenames, semantic search, tags, notes, summaries, and transcription could make saved content easier to reuse.
+* Privacy and trust could be significant adoption barriers because the solution would require access to content from multiple sources.
+
+# Interview by Gabriel Pinto
+[Interview Evidence](../blob/main/micro-sprints/MS2/evidences/Interview%20evidence%20Gabriel%20Pinto.mp3)
+
+| Participant | Profile | Main Finding |
+|-------------|---------|--------------|
+| Leonardo Ramírez | 21 yo / 8th-semester Psychology student and research assistant | Content is easy to save but difficult to retrieve when filenames and locations are inconsistent. Automatic filenames and semantic search could reduce repeated searches and unnecessary downloads, but privacy and trust are essential for adoption. |
+
+
 
 # Journey Maps
 
