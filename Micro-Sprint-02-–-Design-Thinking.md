@@ -205,33 +205,6 @@ Asymmetric travel burdens for non-drivers and reactive, last-minute parking sear
 ---
 
 # Interview by **Jhon Vega**:
-# Interview — Jhon Vega
-
-## Participant Information
-
-| Field | Information |
-|--------|-------------|
-| **Interviewer** | Jhon Vega |
-| **Interviewee** | Felipe Rojas |
-| **Age** | 23 years old |
-| **Program** | Industrial Engineering |
-| **Semester** | 8th Semester |
-
----
-
-# Initial Hypothesis
-
-> Plans with friends often fail not because people are unwilling to participate, but because coordinating everyone's schedules is difficult, time-consuming, and requires excessive back-and-forth communication.
-
----
-
-# Interview Objective
-
-The objective of this interview was to understand how university students currently organize group activities, identify the main challenges they encounter during the coordination process, and validate whether scheduling conflicts are the primary obstacle preventing successful plans.
-
----
-
-# Interview
 
 **Interview File**
 
@@ -276,16 +249,9 @@ Students have effective personal scheduling systems, but there is no efficient m
 
 Current planning practices focus only on activity start times while ignoring transportation, preparation, and transition periods, resulting in unrealistic schedules and frequent delays.
 
----
-
-# Main Findings
-
-The interview validated that students experience significant difficulties coordinating group activities despite being individually organized. Existing communication tools successfully support conversation but fail to simplify the scheduling process. Furthermore, effective coordination requires considering contextual factors such as transportation and preparation time, rather than comparing availability alone.
-
-These findings reinforce the opportunity to design a solution capable of comparing schedules, identifying common availability, and supporting more realistic activity planning.
 
 --
-## Interviews for Problem 2 — Second-hand Clothing
+# Interviews for Problem 2 — Second-hand Clothing
 
 ## Interview by Tatiana Perez 
 
@@ -406,7 +372,7 @@ The interviewee currently depends on friends, friends of friends, recommendation
 When the interviewee cannot find someone interested in the clothes, they can remain unused for several months and start accumulating. She would prefer an easier way to connect with people who are interested in buying, receiving, or reusing them.
 
 
-## Interviews for Problem 3
+# Interviews for Problem 3
 
 ## Interview by David Alfonso Perez Rojas
 ---
@@ -521,7 +487,7 @@ The participant does not know where to take materials that the scrap dealer reje
 
 The workshop's location in Danubio, far from the city center, makes accessing any known recycling facility impractical. A location-based application that shows the nearest recycling points would be especially valuable for users in peripheral areas who lack convenient access to disposal infrastructure.
 
-## Interviews for Problem 4
+# Interviews for Problem 4
 
 # Journey Maps
 
