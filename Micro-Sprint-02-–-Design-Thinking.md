@@ -137,7 +137,7 @@ Students are more likely to join activities that are scheduled in advance than s
 # Interview by Juan David Guzmán Casadiego
 
 ## Detailed Interview Context & Findings
-The interview was conducted with Lina Sofía Ramírez Mojica, a 5th-semester Environmental Engineering student at Universidad de los Andes who frequently participates in and organizes weekend group plans.
+The interview was conducted with Laura Guzmán Nuñez, a 7th-semester Environmental Engineering student at Universidad de los Andes who frequently participates in and organizes weekend group plans.
 
 Key insights revealed that group coordination is plagued by severe communication friction and administrative fatigue. Plans are almost exclusively proposed inside WhatsApp group chats, where messages quickly get buried under unrelated conversations, causing basic decisions (such as picking a movie date) to stretch over 48 hours. Furthermore, the logistical responsibility of researching venue times, food options, and nearby parking consistently falls on one or two individuals, causing organizer burnout. Crucially, plans frequently collapse at the execution phase because non-driving members encounter unexpected public transit journeys exceeding an hour, while driving members experience high anxiety spending 15–20 minutes searching for parking near venues upon arrival.
 
