@@ -72,4 +72,9 @@ His week is very busy and he has no free time. He coordinates activities with ot
 - Interview:
 
 # Podcast-style audio
+[Agregar link del audio]
+
+# Journey Maps
+- [Journey Map 1]
+- [Journey Map 2]
 
