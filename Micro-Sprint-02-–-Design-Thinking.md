@@ -132,7 +132,78 @@ Although WhatsApp is commonly used, it does not provide enough contextual inform
 Students are more likely to join activities that are scheduled in advance than spontaneous events.
 
 ---
-# Interview by ....
+---
+
+# Interview by Juan David Guzmán Casadiego
+
+## Detailed Interview Context & Findings
+The interview was conducted with Lina Sofía Ramírez Mojica, a 5th-semester Environmental Engineering student at Universidad de los Andes who frequently participates in and organizes weekend group plans.
+
+Key insights revealed that group coordination is plagued by severe communication friction and administrative fatigue. Plans are almost exclusively proposed inside WhatsApp group chats, where messages quickly get buried under unrelated conversations, causing basic decisions (such as picking a movie date) to stretch over 48 hours. Furthermore, the logistical responsibility of researching venue times, food options, and nearby parking consistently falls on one or two individuals, causing organizer burnout. Crucially, plans frequently collapse at the execution phase because non-driving members encounter unexpected public transit journeys exceeding an hour, while driving members experience high anxiety spending 15–20 minutes searching for parking near venues upon arrival.
+
+
+## What • How • Why • Who Analysis — Juan David Guzmán
+
+### Situation 1: Prolonged consensus & decision paralysis in chat streams
+
+| What? | How? | Why? | Who? |
+|--------|-------|-------|------|
+| A group of university friends attempts to finalize a weekend plan inside an informal WhatsApp chat thread[cite: 2]. | The conversation drags on asynchronously across days; members reply late, re-propose previously rejected ideas, or drop out of the thread entirely out of frustration. | **Decision Anxiety & Message Noise:** Members avoid making unilateral choices to prevent blame if the plan fails, while unstructured chat feeds cause critical planning details to get buried. | University students (ages 19–22) balancing heavy class schedules, high chat notification volume, and commuting commitments. |
+
+
+### Situation 2: Last-minute cancellations due to asymmetric travel visibility
+
+| What? | How? | Why? | Who? |
+|--------|-------|-------|------|
+| A group member proposes a recreational activity located in a distant part of the city. | Non-car owners decline the invitation or cancel at the last minute upon realizing public transit travel times exceed an hour each way. | **Asymmetric Transit Visibility:** The plan initiator lacks immediate visibility into the travel burden, transit routing, or ride-share costs incurred by non-driving members. | Budget-conscious university students relying on public transportation (wheels, TransMilenio) or shared rides. |
+
+
+### Situation 3: Administrative burden and context-switching for plan organizers
+
+| What? | How? | Why? | Who? |
+|--------|-------|-------|------|
+| After selecting an activity (All you can eat, attending a movie), one member manually gathers venue, timing, and dining options. | The organizer experiences fatigue while context-switching between 3+ separate apps and manually pasting plain text summaries back into the chat. | **Information Fragmentation:** Existing social apps do not combine activity discovery with contextual logistics (parking rates, food options, budget breakdowns), forcing one person to act as a human aggregator[cite: 2]. | The self-appointed "Group Organizer" who regularly bears the administrative burden of planning group outings. |
+
+
+### Situation 4: Arrival delays and anxiety caused by reactive parking management
+
+| What? | How? | Why? | Who? |
+|--------|-------|-------|------|
+| The group arrives near the venue and delays the start of their activity by 15–20 minutes. | Drivers circle surrounding blocks anxiously searching for available lots while passengers wait passively in traffic[cite: 2]. | **Reactive Planning Culture:** Parking capacity and cost are treated as secondary concerns rather than core criteria embedded into the initial plan creation. | Student drivers serving as designated group chauffeurs who experience real-time stress managing vehicle logistics. |
+
+
+---
+
+# Key Insights
+
+## Insight 1
+
+**Availability is only one part of the decision-making process.**
+
+Students consider fatigue, transportation, motivation, financial budget, and academic priorities before deciding whether to participate in a group activity.
+
+
+## Insight 2
+
+**Academic workload & advance notice have a strong impact on participation.**
+
+Upcoming exams, quizzes, and assignments frequently take priority over recreational activities. Planning ahead significantly increases attendance compared to short-notice events.
+
+
+## Insight 3
+
+**Current communication tools facilitate conversation, not coordination.**
+
+Although WhatsApp is universally used, chat feeds lack structured tools (such as integrated polls, venue maps, and budget calculators) required to make swift decisions, causing information to get buried and decisions to stall.
+
+
+## Insight 4
+
+**Uncoordinated logistics & parking are primary drivers of cancellation and stress.**
+
+Asymmetric travel burdens for non-drivers and reactive, last-minute parking searches near venues create severe friction, leading to late cancellations or stressful delays upon arrival.
+
+---
 # Interview by ...
 
 
