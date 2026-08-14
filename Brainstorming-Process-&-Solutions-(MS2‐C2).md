@@ -33,7 +33,7 @@ Below is the detailed breakdown of all solution ideas generated during the brain
 ---
 
 ### Quadrant 1: The Most Likely to Delight
-*(High Innovation, Low/Moderate Difficulty — Core Target Features)*
+*(High Innovation, Low/Moderate Difficulty: Core Target Features)*
 
 These solutions represent high-value opportunities that directly alleviate organizer cognitive load, solve transit/parking visibility, and streamline group consensus:
 
@@ -49,7 +49,7 @@ These solutions represent high-value opportunities that directly alleviate organ
 ---
 
 ### Quadrant 2: The Rational Choice
-*(Low Innovation, Low Difficulty — Conventional / Baseline Methods)*
+*(Low Innovation, Low Difficulty - Conventional / Baseline Methods)*
 
 Practical, low-friction, but conventional methods that rely on existing tools or manual processes:
 
@@ -66,7 +66,7 @@ Practical, low-friction, but conventional methods that rely on existing tools or
 ---
 
 ### Quadrant 3: The Long Shot
-*(High Innovation, High Difficulty — AI & Advanced Automation)*
+*(High Innovation, High Difficulty - AI & Advanced Automation)*
 
 Ambitious, high-tech concepts that leverage artificial intelligence, predictive modeling, or complex system integrations:
 
@@ -84,7 +84,7 @@ Ambitious, high-tech concepts that leverage artificial intelligence, predictive 
 ---
 
 ### Quadrant 4: Imposible / Unfeasible
-*(Low Innovation, High Difficulty — Impractical / Restrictive Concepts)*
+*(Low Innovation, High Difficulty - Impractical / Restrictive Concepts)*
 
 Solutions deemed unviable due to high hardware costs, operational friction, or lack of adaptability to dynamic student schedules:
 
