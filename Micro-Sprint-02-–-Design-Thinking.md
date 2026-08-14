@@ -388,7 +388,7 @@ When the interviewee cannot find someone interested in the clothes, they can rem
 ## Interviews for Problem 4
 
 # Journey Maps
-
+![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/Journey%20Map.jpg)
 
 
 # Brainstorming Process
