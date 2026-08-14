@@ -29,11 +29,13 @@ The following problems were selected by the team after reviewing the list of pro
 
 ---
 
-## Problem 3 — *Title*
+## Problem 3 — Recycling Points in the City
 
-...
+**Problem Statement**
 
----
+> There are a lot of different residues that can be recycled when properly disposed. In Bogota there are several points for recycling from cables and technology wastes, to tetrapack®, or even light bulbs, yet people rarely know about them. An application that shows these locations and finds the closest one to the current location could be interesting for addressing this issue.
+
+--- 
 
 ## Problem 4 — *Title*
 
