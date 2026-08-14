@@ -19,11 +19,12 @@ The following problems were selected by the team after reviewing the list of pro
 
 ---
 
-## Problem 2 — *Title*
+## Problem 2 — Second-hand Clothing
 
 **Problem Statement**
 
-> *Problem statement...*
+> People have clothes in good condition that they no longer use, but they have difficulties finding suitable people or places to sell or donate them.
+
 
 
 ---
