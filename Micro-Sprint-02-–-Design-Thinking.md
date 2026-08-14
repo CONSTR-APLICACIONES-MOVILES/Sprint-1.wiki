@@ -487,7 +487,77 @@ The participant does not know where to take materials that the scrap dealer reje
 
 The workshop's location in Danubio, far from the city center, makes accessing any known recycling facility impractical. A location-based application that shows the nearest recycling points would be especially valuable for users in peripheral areas who lack convenient access to disposal infrastructure.
 
-# Interviews for Problem 4
+# Interviews for Problem 4 — Content Centralization
+
+## Initial Hypothesis
+
+Before conducting the interview, the following assumptions were identified:
+
+* University students save useful content across multiple platforms and devices.
+* Saved content becomes difficult to retrieve because users forget its location or source.
+* Inconsistent filenames and folder structures make searching inefficient.
+* Existing tools do not provide a unified way to search content from different sources.
+* Automatic organization and semantic search could make saved content easier to retrieve and reuse.
+* Privacy and data security could affect users’ willingness to adopt a content-centralization application.
+
+# Interview by Gabriel Pinto
+
+| Participant      | Profile                                                                                  | Main Finding                                                                                                                                                                                                                                                   |
+| ---------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Leonardo Ramírez | 21-year-old, 8th-semester Psychology student with teaching and research responsibilities | Saving content is easy, but retrieving it becomes difficult when filenames and locations are inconsistent. Automatic filenames and semantic search could reduce repeated searches and unnecessary downloads, but privacy and trust are essential for adoption. |
+
+# What, How, Why, Who Analysis
+
+## Situation 1 – Accumulating content without organizing it
+
+| What?                                                                                                                                            | How?                                                                                                                         | Why?                                                                                                                                       | Who?                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| The participant saves academic articles, administrative documents, screenshots, memes, videos, and WhatsApp files across his phone and computer. | He downloads files or uses each platform’s saving function, but rarely deletes or manually classifies the resulting content. | Both devices have approximately 500 GB of storage, so accumulation does not create an immediate problem. Saving is easier than organizing. | An advanced university student with a demanding academic workload, several devices, and enough storage to postpone organization. |
+
+## Situation 2 – Repeatedly searching for the same document
+
+| What?                                                                                                                  | How?                                                                                                                                                                   | Why?                                                                                                                                  | Who?                                                                                                           |
+| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| The participant needs an administrative certificate that he knows is stored on his computer but cannot locate quickly. | He first checks the folder where he expects it to be and then searches the entire drive. If the file does not appear, he downloads it again from the original website. | The document has an automatic or numeric filename, and the participant does not consistently rename or classify administrative files. | A university student who must repeatedly submit official documents for academic and administrative procedures. |
+
+## Situation 3 – Retrieving academic articles through keywords
+
+| What?                                                                                    | How?                                                                                                                                   | Why?                                                                                                                                               | Who?                                                                                   |
+| ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| The participant needs to retrieve articles for research, classes, or his research group. | When he remembers, he renames articles using keywords or the author’s name. He later uses Windows Search or OneDrive to retrieve them. | His folder structure is inconsistent, so descriptive filenames, keywords, and full-text search are more reliable than manually navigating folders. | A research-oriented student who reads and stores a large number of academic documents. |
+
+## Situation 4 – Deciding whether to trust a centralization application
+
+| What?                                                                                                  | How?                                                                                                                                                                           | Why?                                                                                                                                                           | Who?                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| The participant considers allowing an application to access and organize content from several sources. | He evaluates the organization behind the application, its security measures, Play Store verification, data-handling explanations, and whether it offers end-to-end encryption. | A centralized application could access sensitive photos and documents. The benefit of easier retrieval must outweigh the perceived privacy and security risks. | A digitally experienced user who trusts recognized providers but is cautious about unfamiliar third-party applications. |
+
+# Key Insights
+
+## Insight 1
+
+**The main difficulty is retrieval, not storage.**
+
+The participant has enough storage capacity to save almost everything and rarely deletes files. This makes accumulation easy but increases the difficulty of finding specific content later.
+
+## Insight 2
+
+**Automatic metadata may be more valuable than manual organization.**
+
+The participant relies on keywords, author names, file contents, and source-application folders instead of maintaining a strict folder hierarchy. His request for suggested filenames and his positive experience with Google Photos indicate that automatic metadata and semantic search could provide greater value than requiring users to create folders and tags manually.
+
+## Insight 3
+
+**Existing workarounds solve the problem, but inefficiently.**
+
+Windows Search, OneDrive, application-specific folders, and repeated downloads allow the participant to recover most content eventually. The problem is not a complete inability to retrieve information, but repeated effort, uncertainty, slow searches, and unnecessary duplicate files.
+
+## Insight 4
+
+**Adoption depends on trust and on the consequences of losing information.**
+
+The participant considers spending approximately ten minutes recovering a personal document tolerable. However, he believes fragmented information could have serious consequences for companies and microbusinesses that manage invoices, payments, human-resources documents, and datasets. A centralization solution may therefore provide greater value in high-impact academic or business contexts, provided that it offers transparent data policies, strong security, and a trustworthy reputation.
+
 
 # Journey Maps
 
