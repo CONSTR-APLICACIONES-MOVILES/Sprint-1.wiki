@@ -564,7 +564,7 @@ The participant considers spending approximately ten minutes recovering a person
 
 # Journey Maps
 
-## Journey Map Summary
+## Journey Map 1 Summary
 
 The Journey Map below illustrates the current experience of a university student organizing a group activity with friends. Although the process begins with enthusiasm, the user quickly encounters several coordination challenges that extend beyond simply finding a common available time. 
 
@@ -574,7 +574,15 @@ The Journey Map also highlights several opportunities for improvement. Rather th
 
 ![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/Journey%20Map.jpg)
 
+## Journey Map 2 Summary
 
+The Journey Map below illustrates the experience of Laura, a university student organizing a post-exam plan. Although she starts with excitement, coordinating quickly turns into a stressful two-day debate.
+
+A key insight is that casual tools like WhatsApp cause important details to get lost. Constant back-and-forth over schedules and transportation turns a fun idea into an exhausting burden, causing Laura to lose her initial enthusiasm.
+
+The map highlights several opportunities for improvement. By introducing structured tools—such as asynchronous polling, automated time-finders, and transit suggestions—future solutions can minimize the organizer's workload, making group planning efficient, straightforward, and enjoyable again.
+
+![Journey Map](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/Images/Journey_Map_2.jpg)
 # Brainstorming Process
 
 ## 1. Brainstorming Methodology & Derivation Procedure
