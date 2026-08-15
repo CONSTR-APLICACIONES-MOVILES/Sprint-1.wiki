@@ -718,3 +718,8 @@ The features selected through dot voting serve as the foundational specification
 * **Smart Schedule & Availability View:** Designing visual interfaces that render overlapping free time blocks across group members clearly and intuitively.
 * **Activity Creation & Agent Invite Engine:** Blueprinting the end-to-end user journey where an event draft is created, binary invitations are dispatched, and quick-voting auto-locks event details upon majority consensus.
 * **Status & Notification Hub:** Structuring quiet, status-driven UI elements that display real-time member responses without generating unnecessary chat noise.
+
+
+# Low fidelity prototype (blueprint)
+
+https://stitch.withgoogle.com/preview/13205330131433451771?node-id=a18a8e86fde44be18e7779d664ee672e
