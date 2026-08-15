@@ -218,6 +218,10 @@ Felipe is an eighth-semester Industrial Engineering student with a very demandin
 
 He already manages his personal schedule using a digital calendar, but all group coordination still depends on WhatsApp conversations, making the process slow and repetitive.
 
+Hypothesis: Plans with friends fall through not because of a lack of interest, but because of the cost and difficulty of coordinating everyone's schedules.
+
+The questions move from context to needs, in that order on purpose. We start by asking about the person's background, so we understand how busy their routine really is. Then we ask about one real event, not a hypothetical one, because real memories give more honest answers than opinions about the future. After that, we ask about pain points, since frustration usually points to the strongest insights. Then we ask about current solutions, so we do not suggest something that already exists. Only at the end do we ask about needs, to avoid biasing the answer with our own idea. The last question stays open, so the person can mention something we did not think to ask.
+
 ---
 
 # What • How • Why • Who
