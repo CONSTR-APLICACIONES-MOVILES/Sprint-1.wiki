@@ -679,7 +679,9 @@ Solutions deemed unviable due to high hardware costs, operational friction, or l
 
 ## 3. Solution election for the wireframes (BluePrints)
 
-<img width="940" height="666" alt="Captura de pantalla 2026-08-14 182718" src="https://github.com/user-attachments/assets/f37a5537-3dd6-46e6-be88-819ff879b4b5" />
+
+![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/brainstorming.jpg)
+
 
 To transition from ideation to actionable system design, our team conducted a structured **Dot Voting** session directly on the prioritization matrix board. Each team member was assigned colored voting dots to evaluate and prioritize ideas based on implementation feasibility, user impact, and direct alignment with our empathy stage findings.
 
