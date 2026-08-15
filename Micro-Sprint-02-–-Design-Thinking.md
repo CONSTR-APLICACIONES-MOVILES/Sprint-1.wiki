@@ -727,3 +727,7 @@ The features selected through dot voting serve as the foundational specification
 # Low fidelity prototype (blueprint)
 
 https://stitch.withgoogle.com/preview/13205330131433451771?node-id=a18a8e86fde44be18e7779d664ee672e
+
+# Brainstorming and Prototype Video
+
+https://youtu.be/W4TP1Btl1Cw
