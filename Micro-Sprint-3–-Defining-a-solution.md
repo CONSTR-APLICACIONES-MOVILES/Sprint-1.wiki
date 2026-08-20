@@ -8,7 +8,11 @@ Describe the brainstorming process, the evaluation and selection of the final id
 
 # 1. Brainstorming Process
 
-During the initial phase of the microsprint, the team conducted a structured brainstorming session focused on addressing time-management and coordination challenges faced by university students. The team explored various creative avenues to streamline academic and extracurricular collaboration:
+During the initial phase of the microsprint, the team conducted a structured brainstorming session focused on addressing time-management and coordination challenges faced by university students. The team explored various creative avenues to streamline academic and extracurricular collaboration. Once all ideas had been generated, they were organized according to their level of innovation and implementation difficulty.
+
+The proposed solutions ranged from simple scheduling improvements to advanced intelligent systems. Conventional ideas included shared calendars, availability spreadsheets, recurring meeting slots, and manual voting mechanisms. More innovative concepts focused on dedicated mobile experiences capable of automatically comparing friends' schedules, highlighting common availability, simplifying group decision-making, and integrating transportation or parking information. Finally, several long-term concepts explored the incorporation of smart technologies such as AI-powered scheduling assistants, predictive meeting recommendations, automatic activity generation, intelligent carpool suggestions, and calendar synchronization engines capable of recommending optimal meeting times while preserving user privacy.
+
+Smart features can be included like this:
 
 1. Centralized Calendar Integration Hub: A system that automatically aggregates schedule data from university course portals, personal Google Calendars, and Outlook accounts to highlight overlapping free hours.
 
