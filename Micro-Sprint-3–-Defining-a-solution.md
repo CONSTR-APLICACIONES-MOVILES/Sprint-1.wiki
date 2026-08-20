@@ -56,7 +56,9 @@ Laura’s Empathy Map synthesizes the experience and frustrations of an Environm
 
 ## Empathy Map 2
 
+Mariana's Empathy Map helped us move beyond scheduling conflicts and better understand the person behind the problem. It revealed that students constantly balance academic responsibilities, social commitments, and personal well-being while trying to maintain meaningful relationships with their friends. Although they genuinely enjoy spending time together, the effort required to coordinate plans often leads to frustration, uncertainty, and disappointment. This exercise allowed us to recognize not only what students do, but also how they think and feel throughout the process, reinforcing the importance of designing solutions that reduce stress and make social coordination feel effortless.
 
+![Empathy Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Empathy%20map%20gabriel%20polania.png)
 ---
 
 ## Empathy Map 3
