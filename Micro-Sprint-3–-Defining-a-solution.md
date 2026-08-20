@@ -47,7 +47,7 @@ The proposed solution is TimeSync Campus, an intelligent, student-centric schedu
 
 
 ## Empathy Map 1 (**Juan David Guzmán Casadiego**)
-El Mapa de Empatía de Laura sintetiza la experiencia y frustraciones de una estudiante de Ingeniería Ambiental al intentar coordinar actividades grupales con sus compañeros. A través de sus cuatro cuadrantes, pone de manifiesto el agudo contraste entre su deseo de relajarse en su tiempo libre y la pesada realidad logística de planear una salida: mientras en Thinks y Feels experimenta estrés, migraña y resentimiento por asumir en solitario el agotador rol no reconocido de la "mamá del grupo", en Sees y Does se enfrenta a grupos de WhatsApp caóticos con información sepultada entre stickers, viéndose obligada a investigar manualmente cines, presupuestos y parqueaderos o llamar persona por persona para concretar un plan que muchas veces termina cancelándose a última hora.
+Laura’s Empathy Map synthesizes the experience and frustrations of an Environmental Engineering student attempting to coordinate group activities with her peers. Across its four quadrants, it highlights the stark contrast between her desire to relax during her free time and the heavy logistical reality of planning an outing: while under Thinks and Feels she experiences stress, migraines, and resentment from single-handedly taking on the exhausting, unacknowledged role of the "group mom," under Sees and Does she faces chaotic WhatsApp groups where information gets buried under stickers, forcing her to manually research movies, budgets, and parking options, or call people one by one to finalize a plan that often ends up being canceled at the last minute.
 
 <img width="536" height="687" alt="empathy" src="https://github.com/user-attachments/assets/da6e034d-9a69-444e-80af-1a4e7574de0a" />
 
@@ -85,7 +85,8 @@ El Mapa de Empatía de Laura sintetiza la experiencia y frustraciones de una est
 
 ## Persona 1 LAURA
 
-El PERSONA map de Laura está basado en la investigación de diseño centrado en el usuario con estudiantes universitarios, quien representa el perfil de una estudiante con un ritmo de vida altamente dinámico que enfrenta retos constantes en la gestión de su tiempo y la coordinación de sus actividades diarias.
+Laura’s Persona Map is based on user-centered design research conducted with university students. Laura represents the profile of a student with a highly dynamic lifestyle who faces constant challenges in time management and the coordination of her daily activities.
+
 <img width="5430" height="2050" alt="Persona TemplateGuzmán" src="https://github.com/user-attachments/assets/5e3b3280-1d6b-4310-93ca-cce3b2630286" />
 
 
