@@ -28,13 +28,13 @@ University students experience significant difficulties organizing group activit
 
 **DECISION PROCESS**
 
-To select the core direction for the solution, the team applied an evaluation matrix assessing three key criteria: User Impact, Technical Feasibility, and Value Delivery.
 
-* Ideation Evaluation:
-  * While peer matching for study groups offered high novelty, its technical complexity and cold-start user adoption risks were high. Conversely, simple static task tracking did not address the core friction of finding common availability.
+After completing the ideation phase, our team entered the convergence stage to determine which concepts would be developed into the semester project. During the brainstorming session, a wide variety of ideas were generated without evaluating their feasibility, encouraging creativity and allowing the exploration of both conventional and innovative approaches. These ideas were then organized using an Innovation vs. Difficulty Matrix, which helped visualize the solution space and group concepts according to their implementation complexity and level of innovation.
 
-* Selection: 
-  * The team selected the Smart Integrated Group Scheduler & Availability Engine. This approach directly addresses the primary bottleneck identified in user research eliminating the tedious back and forth communication required to negotiate common meeting times.
+To select the final concept, we applied the Dot Voting technique. Each team member was assigned voting dots to evaluate the proposed ideas based on three main criteria: user impact, implementation feasibility, and alignment with the needs identified during the empathy stage. This collaborative process allowed the team to prioritize the concepts that provided the greatest value while remaining achievable within the scope of the project.
+
+The ideas receiving the highest number of votes were combined to define the initial MVP. The selected concept is a dedicated mobile application for coordinating group activities, centered around four key features: automatic comparison of friends' schedules to identify overlapping availability, privacy-preserving calendar synchronization, quick voting mechanisms to confirm activities, and an intelligent assistant that simplifies the creation and coordination of events. 
+
 ---
 
 # 3. Solution Description
