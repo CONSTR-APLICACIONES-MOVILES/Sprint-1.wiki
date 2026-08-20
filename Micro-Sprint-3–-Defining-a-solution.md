@@ -49,8 +49,7 @@ The proposed solution is TimeSync Campus, an intelligent, student-centric schedu
 ## Empathy Map 1 (**Juan David Guzmán Casadiego**)
 Laura’s Empathy Map synthesizes the experience and frustrations of an Environmental Engineering student attempting to coordinate group activities with her peers. Across its four quadrants, it highlights the stark contrast between her desire to relax during her free time and the heavy logistical reality of planning an outing: while under Thinks and Feels she experiences stress, migraines, and resentment from single-handedly taking on the exhausting, unacknowledged role of the "group mom," under Sees and Does she faces chaotic WhatsApp groups where information gets buried under stickers, forcing her to manually research movies, budgets, and parking options, or call people one by one to finalize a plan that often ends up being canceled at the last minute.
 
-<img width="536" height="687" alt="empathy" src="https://github.com/user-attachments/assets/da6e034d-9a69-444e-80af-1a4e7574de0a" />
-
+![Empathy Map 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapJuanDavid.png)
 
 ---
 
@@ -58,7 +57,7 @@ Laura’s Empathy Map synthesizes the experience and frustrations of an Environm
 
 Mariana's Empathy Map helped us move beyond scheduling conflicts and better understand the person behind the problem. It revealed that students constantly balance academic responsibilities, social commitments, and personal well-being while trying to maintain meaningful relationships with their friends. Although they genuinely enjoy spending time together, the effort required to coordinate plans often leads to frustration, uncertainty, and disappointment. This exercise allowed us to recognize not only what students do, but also how they think and feel throughout the process, reinforcing the importance of designing solutions that reduce stress and make social coordination feel effortless.
 
-![Empathy Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Empathy%20map%20gabriel%20polania.png)
+![Empathy Map 2](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Empathy%20map%20gabriel%20polania.png)
 ---
 
 ## Empathy Map 3
