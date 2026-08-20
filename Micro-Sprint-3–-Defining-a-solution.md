@@ -86,7 +86,7 @@ El Mapa de Empatía de Laura sintetiza la experiencia y frustraciones de una est
 ## Persona 1 LAURA
 
 El PERSONA map de Laura está basado en la investigación de diseño centrado en el usuario con estudiantes universitarios, quien representa el perfil de una estudiante con un ritmo de vida altamente dinámico que enfrenta retos constantes en la gestión de su tiempo y la coordinación de sus actividades diarias.
-<img width="5430" height="3250" alt="Persona TemplateGuzmán" src="https://github.com/user-attachments/assets/5e3b3280-1d6b-4310-93ca-cce3b2630286" />
+<img width="5430" height="2050" alt="Persona TemplateGuzmán" src="https://github.com/user-attachments/assets/5e3b3280-1d6b-4310-93ca-cce3b2630286" />
 
 
 ---
