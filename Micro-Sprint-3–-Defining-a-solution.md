@@ -99,7 +99,7 @@ Laura’s Persona Map is based on user-centered design research conducted with u
 
 ## Persona 2
 
-
+![Persona 2](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/persona2.png)
 
 ---
 
