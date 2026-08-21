@@ -117,12 +117,31 @@ Felipe Rojas persona represents a highly organized university student who manage
 ---
 # 5. Solution Description
 
-The proposed solution is TimeSync Campus, an intelligent and student-centric scheduling platform designed to streamline group coordination and academic collaboration.
+The proposed solution is SyncOp, a mobile application designed to simplify the coordination of group activities among university students by centralizing the entire planning process within a single platform. Instead of relying on fragmented communication across multiple messaging applications and manually comparing individual schedules, SyncOp provides an integrated environment where users can manage availability, organize activities, and coordinate plans more efficiently.
 
-University students often struggle to find common free time because their schedules are fragmented across classes, commutes, and personal obligations. Coordinating plans through WhatsApp groups adds even more friction, leading to canceled activities, decision fatigue, and frustration.
+The platform is composed of several interconnected modules that work together to support the complete coordination process. These include friend and group management, schedule synchronization and comparison, automatic common availability detection, activity creation and invitation management, and participant confirmation. In addition, the application incorporates intelligent features that enhance decision-making by automatically recommending the most suitable meeting times based on users' shared availability and contextual information.
 
-TimeSync Campus solves this by automatically comparing the schedules of a group of friends and identifying windows when everyone is available, without requiring users to share the details of their personal events. Once a common time is found, the app allows the group to propose and vote on activities in one place, replacing the usual back-and-forth across multiple chats. An intelligent assistant supports this process by suggesting activities based on the group's availability, location, and preferences, while also taking commute time into account so that no one is left out due to transportation constraints.
+Rather than focusing solely on scheduling, SyncOp is designed to support the entire lifecycle of organizing a group activity—from identifying the best opportunity to meet, to confirming participation and finalizing the event. By integrating these functionalities into a single user experience, the application reduces communication overhead, minimizes organizer effort, and enables students to spend less time coordinating and more time engaging in meaningful social and academic activities.
 
-The goal of the platform is to reduce the cognitive and emotional load that usually falls on one person in the group, making coordination feel effortless and ensuring that everyone's schedule and circumstances are considered from the start.
+The following workflows describe each of these functionalities in detail and explain how they collectively address the challenges identified throughout the user research process.
+
+## Workflow 1: create an activity
+
+This workflow illustrates the primary interaction between the organizer and the application. The process begins by selecting one or more friends whose schedules will be compared. The system automatically analyzes their availability and generates multiple common time slots ranked according to participant availability. The organizer can then review the suggested options, select the most convenient one, and create an activity by adding relevant details such as the title, location, and description. Finally, invitations are sent to all selected participants. This workflow eliminates the need for manually comparing schedules and significantly reduces the time required to organize group activities.
+
+![Flow Chart create an activity](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20create%20an%20activity.jpg)
+
+## Workflow 2: Respond an activity
+
+This workflow represents the experience of invited participants after an activity has been proposed. Users receive a notification containing the activity details, including the proposed date, time, location, and attendees. After reviewing the information, they can quickly respond by accepting or declining the invitation. Their response is automatically communicated to the organizer, allowing the planning process to continue without lengthy conversations or repeated follow-up messages. This interaction streamlines participation while keeping every member informed throughout the decision-making process.
+
+![Flow Chart respond an activity](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20respond%20an%20activity.jpg)
+
+## Workflow 3: Voting and Confirmation
+
+This workflow combines the perspectives of both the organizer and the participants to illustrate the complete coordination cycle. After creating and sending an activity proposal, the organizer waits for participants' responses while the invited users review the proposal and confirm their availability. Once enough participants have accepted the invitation, the activity is automatically confirmed and finalized. If participation is insufficient, the organizer can modify the proposal and initiate another coordination cycle. This collaborative workflow demonstrates how the application transforms a traditionally fragmented and time-consuming process into a structured, transparent, and efficient experience that minimizes communication overhead and improves group decision-making.
+
+![Flow Chart Voting and Confirmation](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20voting.jpg)
+
 ---
 
