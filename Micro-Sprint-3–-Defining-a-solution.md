@@ -83,9 +83,11 @@ Laura's Empathy Map helped us see more than just problems with scheduling. It sh
 ---
 
 
-## Empathy Map 6 
+## Empathy Map 6 (Gabriel R. Pinto)
 
+Here, it is represented a university student whose participation in group activities is strongly affected by transportation and travel time. Even when the student is technically available, distance, traffic, and mobility options may prevent participation. The map highlights the need to consider commuting conditions together with schedule availability when coordinating plans.
 
+![Empathy Map 6](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/EmpathyMapGabrielPinto.png)
 ---
 
 # 4. Personas
@@ -108,6 +110,10 @@ The Persona Diagram helped the team maintain a user-centered perspective through
 ---
 
 ## Persona 3 
+Felipe Rojas persona represents a highly organized university student who manages his personal schedule effectively but struggles when coordinating with other people’s changing availability. He relies on digital calendars and messaging apps and values solutions that reduce repetitive coordination, identify shared free periods, and minimize last-minute cancellations.
+
+![Persona 3](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Persona%20TemplateGabriel%20Pinto.png)
+
 ---
 # 5. Solution Description
 
