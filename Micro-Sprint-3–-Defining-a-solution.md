@@ -73,8 +73,9 @@ This empathy map complements the previous analysis by focusing on the positive a
 
 ## Empathy Map 4 (Jhon Gerardo Vega Medina)
 
+Felipe's Empathy Map shows the experience of an eighth-semester Industrial Engineering student who usually ends up organizing the group plans, like going to the gym or planning a trip. In Thinks and Feels, he blames himself when he does not follow his own schedule, and he gets frustrated and guilty when a plan falls apart at the last minute. He also worries that his friends get disappointed with the plans he proposes, but he feels happy when everyone's time actually matches. In Sees and Does, he notices that his friends' schedules change all the time and that plans get canceled inside the same WhatsApp group. Because of this, he keeps his phone ready for any call, blocks his own calendar with reminders, and even has to think about what he is going to wear. When a friend cancels last minute, he goes to the activity alone or just postpones it.
 
-![Empathy Map 4](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/Emphaty_Map_Jhon_Vega.jpeg)
+![Empathy Map 4](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/Empathy_Map_Jhon_Vega.png)
 
 ---
 
