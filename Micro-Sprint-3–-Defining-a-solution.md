@@ -117,7 +117,12 @@ Felipe Rojas persona represents a highly organized university student who manage
 ---
 # 5. Solution Description
 
-The proposed solution is TimeSync Campus, an intelligent, student-centric scheduling platform designed to streamline group coordination and academic collaboratio
+The proposed solution is TimeSync Campus, an intelligent and student-centric scheduling platform designed to streamline group coordination and academic collaboration.
 
+University students often struggle to find common free time because their schedules are fragmented across classes, commutes, and personal obligations. Coordinating plans through WhatsApp groups adds even more friction, leading to canceled activities, decision fatigue, and frustration.
+
+TimeSync Campus solves this by automatically comparing the schedules of a group of friends and identifying windows when everyone is available, without requiring users to share the details of their personal events. Once a common time is found, the app allows the group to propose and vote on activities in one place, replacing the usual back-and-forth across multiple chats. An intelligent assistant supports this process by suggesting activities based on the group's availability, location, and preferences, while also taking commute time into account so that no one is left out due to transportation constraints.
+
+The goal of the platform is to reduce the cognitive and emotional load that usually falls on one person in the group, making coordination feel effortless and ensuring that everyone's schedule and circumstances are considered from the start.
 ---
 
