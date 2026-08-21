@@ -41,13 +41,7 @@ The ideas receiving the highest number of votes were combined to define the init
 
 ---
 
-# 3. Solution Description
-
-The proposed solution is TimeSync Campus, an intelligent, student-centric scheduling platform designed to streamline group coordination and academic collaboratio
-
----
-
-# 4. Empathy Maps
+# 3. Empathy Maps
 
 
 ## Empathy Map 1 (**Juan David Guzmán Casadiego**)
@@ -94,13 +88,13 @@ Laura's Empathy Map helped us see more than just problems with scheduling. It sh
 
 ---
 
-# 5. Personas
+# 4. Personas
 
 ## Persona 1 LAURA
 
 Laura’s Persona Map is based on user-centered design research conducted with university students. Laura represents the profile of a student with a highly dynamic lifestyle who faces constant challenges in time management and the coordination of her daily activities.
 
-<img width="5430" height="2050" alt="Persona TemplateGuzmán" src="https://github.com/user-attachments/assets/5e3b3280-1d6b-4310-93ca-cce3b2630286" />
+<img width="2220" height="2560" alt="image" src="https://github.com/user-attachments/assets/931db236-ef09-45bc-9cc4-d04f9989f007" />
 
 
 ---
@@ -112,4 +106,10 @@ Laura’s Persona Map is based on user-centered design research conducted with u
 ---
 
 ## Persona 3 
+---
+# 5. Solution Description
+
+The proposed solution is TimeSync Campus, an intelligent, student-centric scheduling platform designed to streamline group coordination and academic collaboratio
+
+---
 
