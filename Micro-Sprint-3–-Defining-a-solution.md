@@ -67,7 +67,7 @@ Mariana's Empathy Map helped us move beyond scheduling conflicts and better unde
 ## Empathy Map 3 (**David Alfonso Perez Rojas**)
 
 This empathy map complements the previous analysis by focusing on the positive aspects of Mariana’s experience when organizing activities with her friends. It shows that planning ahead, having clear information, and considering everyone’s schedules and responsibilities can make coordination easier. As a result, students can feel more motivated, included, and comfortable participating in activities while enjoying meaningful time with their friends.
-
+![Empathy Map 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapDavidPer.png)
 ---
 
 ## Empathy Map 4 
