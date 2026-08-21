@@ -71,8 +71,10 @@ This empathy map complements the previous analysis by focusing on the positive a
 ![Empathy Map 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapDavidPer.png)
 ---
 
-## Empathy Map 4 
+## Empathy Map 4 (Jhon Gerardo Vega Medina)
 
+
+![Empathy Map 4](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapDavidPer.png)
 
 ---
 
