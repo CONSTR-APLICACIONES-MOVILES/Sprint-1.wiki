@@ -94,7 +94,7 @@ Here, it is represented a university student whose participation in group activi
 
 ## Persona 1 LAURA
 
-Mariana’s Persona Map represents the profile of a student with a demanding academic schedule who values spending time with friends but frequently struggles to coordinate group activities due to conflicting schedules, changing commitments, and the effort required to organize everyone.
+Laura’s Persona Map is based on user-centered design research conducted with university students. Laura represents the profile of a student with a highly dynamic lifestyle who faces constant challenges in time management and the coordination of her daily activities.
 
 <img width="2220" height="2560" alt="image" src="https://github.com/user-attachments/assets/931db236-ef09-45bc-9cc4-d04f9989f007" />
 
@@ -103,7 +103,8 @@ Mariana’s Persona Map represents the profile of a student with a demanding aca
 
 ## Persona 2
 
-The Persona Diagram helped the team maintain a user-centered perspective throughout the design process by ensuring that design decisions are guided by real user needs instead of assumptions. By consolidating the findings into a relatable profile, the persona serves as a constant reference during ideation, feature prioritization, and the development of the proposed MVP.
+Mariana’s Persona Map represents the profile of a student with a demanding academic schedule who values spending time with friends but frequently struggles to coordinate group activities due to conflicting schedules, changing commitments, and the effort required to organize everyone.
+
 
 ![Persona 2](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/persona2.png)
 
