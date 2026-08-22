@@ -124,6 +124,20 @@ The platform is composed of several interconnected modules that work together to
 
 Rather than focusing solely on scheduling, SyncOp is designed to support the entire lifecycle of organizing a group activity—from identifying the best opportunity to meet, to confirming participation and finalizing the event. By integrating these functionalities into a single user experience, the application reduces communication overhead, minimizes organizer effort, and enables students to spend less time coordinating and more time engaging in meaningful social and academic activities.
 
+From a technical perspective, SyncOp works across four main layers. 
+The front-end shows a visual calendar where common free slots appear 
+after comparing participants' schedules. When a user selects a time, 
+the app sends an API call to the front interface layer, which registers 
+the vote and forwards it to the backend. The backend then runs an 
+algorithm that calculates the optimal meeting times based on all 
+participants' availability. Finally, the system data layer stores the 
+results by updating the database, which also receives continuous 
+schedule updates through Calendar API integrations like Google Calendar. 
+When viewing an activity, the app additionally queries a Maps API to 
+show estimated travel time and nearby parking availability.
+
+![Draft](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/draftv1.1.jpeg)
+
 The following workflows describe each of these functionalities in detail and explain how they collectively address the challenges identified throughout the user research process.
 
 ## Workflow 1: create an activity
