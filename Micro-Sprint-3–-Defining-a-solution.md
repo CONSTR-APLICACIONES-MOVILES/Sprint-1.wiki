@@ -194,4 +194,5 @@ This workflow illustrates how users can compare their schedule with one or more 
 
 ![Flow Chart Voting and Confirmation](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20compare%20schedule.jpg)
 ---
-
+## STITCH RECREATION:
+[Visual representation of all the process](https://stitch.withgoogle.com/preview/13205330131433451771?node-id=a18a8e86fde44be18e7779d664ee672e)
