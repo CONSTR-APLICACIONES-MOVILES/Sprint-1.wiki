@@ -76,7 +76,7 @@ Felipe's Empathy Map shows the experience of an eighth-semester Industrial Engin
 ## Empathy Map 5 (Tatiana Perez)
 Laura's Empathy Map helped us see more than just problems with scheduling. It showed us the real person behind the problem. Laura usually feels responsible for making group plans work, even when it is difficult. She worries about leaving someone out if they do not have a car, and she spends a lot of time comparing prices and places before choosing one. Although she loves spending time with her friends, all this hard work makes her feel stressed, anxious, and tired of making decisions. This activity helped us understand not only what Laura does, but also what she thinks and feels. It also showed us how important it is to find ways to make group planning easier and less stressful for everyone.
 
-<img width="2236" height="1907" alt="Empathy map Laura_2026-08-21_12-19-56" src="https://github.com/user-attachments/assets/c5895faa-0e4d-4e58-a495-58f408590aa2" />
+![Empathy Map 5](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/EmpathymapTatianaPerez.png)
 
 
 
