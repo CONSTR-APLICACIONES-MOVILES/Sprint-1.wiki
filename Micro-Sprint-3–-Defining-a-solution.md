@@ -144,5 +144,10 @@ This workflow combines the perspectives of both the organizer and the participan
 
 ![Flow Chart Voting and Confirmation](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20voting.jpg)
 
+## Workflow 4: Compare a Friend's Schedule
+
+This workflow illustrates how users can compare their schedule with one or more friends to quickly identify overlapping availability before proposing an activity. After selecting a friend or a group, the application displays a visual comparison of everyone's availability while preserving the privacy of personal calendar details. Users can browse different days or weeks, immediately identify common free time slots, and select one to initiate a new activity. By replacing manual schedule comparison with an intuitive visual interface, this workflow reduces the effort required to coordinate plans and enables users to make faster, more informed decisions when organizing group activities.
+
+![Flow Chart Voting and Confirmation](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Flow%20Chart%20compare%20schedule.jpg)
 ---
 
