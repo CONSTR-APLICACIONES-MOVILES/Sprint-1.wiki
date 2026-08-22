@@ -8,13 +8,24 @@ Describe the brainstorming process, the evaluation and selection of the final id
 
 # 1. Brainstorming Process
 ## Recap & Ideation Methodology
-During MS2, our team conducted a structured Human-Centered Design (HCD) brainstorming session to address the scheduling, coordination, and administrative burden identified during the user research phase. The ideation was grounded in the pain points uncovered across user interviews, What • How • Why • Who analyses, and the User Journey Maps (such as Laura’s experience managing group dynamics, transit friction from Chía to UniAndes, and communication overload).
+During MS2, our team conducted a structured Human-Centered Design (HCD) brainstorming session to address the scheduling, coordination, and administrative burden identified during the user research phase. The ideation was grounded in the pain points uncovered across user interviews, What How Why Who analyses, and the User Journey Maps (such as Laura’s experience managing group dynamics, transit friction from Chía to UniAndes, and communication overload).
 
 To map these concepts systematically, all generated ideas were evaluated on a two-axis matrix comparing Innovation vs. Implementation Difficulty:
 
 The session yielded a wide array of solutions across four strategic quadrants:
-* **The Rational Choice (Low Difficulty, Low Innovation)**: Baseline workarounds like shared Google Calendars, WhatsApp polls, and fixed weekly meeting slots.
-* **The Most Likely to Delight (Low Difficulty, High Innovation)**: User-centric features addressing core friction points directly, including dedicated mobile availability views, carpool matchers, and automated decision lock-in.
+* **The Rational Choice (Low Difficulty, Low Innovation)**:
+  * Baseline workarounds like shared Google Calendars, WhatsApp polls, and fixed weekly meeting slots.
+* **The Most Likely to Delight (Low Difficulty, High Innovation)**:
+  * User-centric features addressing core friction points directly, including dedicated mobile availability views, carpool matchers, and automated decision lock-in.
+* **The Long Shot (High Difficulty, High Innovation)**:
+  * Advanced systems leveraging autonomous AI negotiation, real-time parking predictive sensors, and direct university API schedule syncs.
+
+* **Unfeasible / Impossible (High Difficulty, Low Innovation)**:
+  * High-cost or high-friction approaches like physical campus touchscreens, manual location check-ins, or rigid standing recurring time slots.
+
+To select the features for low-fidelity prototyping (blueprints), the team conducted a Dot Voting session on the prioritization board. Team consensus concentrated heavily on four core post-its in the "Most Likely to Delight" quadrant:
+
+### Selected Core Features from MS2:
 
 ---
 
