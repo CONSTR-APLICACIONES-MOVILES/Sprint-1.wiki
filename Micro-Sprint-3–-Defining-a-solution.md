@@ -8,7 +8,8 @@ Describe the brainstorming process, the evaluation and selection of the final id
 
 # 1. Brainstorming Process
 ## Recap & Ideation Methodology
-During MS2, our team conducted a structured Human-Centered Design (HCD) brainstorming session to address the scheduling, coordination, and administrative burden identified during the user research phase. The ideation was grounded in the pain points uncovered across user interviews, What How Why Who analyses, and the User Journey Maps (such as Laura’s experience managing group dynamics, transit friction from Chía to UniAndes, and communication overload).
+During MS2, our team conducted a structured Human-Centered Design (HCD) brainstorming session to address the scheduling, coordination, and administrative burden identified during the user research phase. The ideation was grounded in the pain points uncovered across user interviews, What How Why Who analyses, and the User Journey Maps (such as [Laura’s](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS2/Images/Journey_Map_2.jpg) experience managing group dynamics, transit friction from Chía to UniAndes, and communication overload).
+
 
 To map these concepts systematically, all generated ideas were evaluated on a two-axis matrix comparing Innovation vs. Implementation Difficulty:
 
