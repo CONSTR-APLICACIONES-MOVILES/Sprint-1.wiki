@@ -31,9 +31,19 @@ Matriz de Priorización (Innovation vs. Difficulty) | Sesión de Dot Voting (Sel
  <img width="1496" height="303" alt="How Now Wow Matrix" src="https://github.com/user-attachments/assets/dd0e75b0-6696-4ef7-90f3-0e13047d6895" /> |  ![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/brainstorming.jpg) 
 
 
-
-
 ### Selected Core Features from MS2:
+Building directly upon the foundational features selected during MS2, the following Smart Features have been derived to enhance automation, reduce cognitive load, and streamline university group dynamics:
+
+1. **Centralized Smart Calendar Integration Hub**
+   * Derivation: Evolved from the Overlapping Free-Block Sync feature.
+   * Functionality: Automatically aggregates schedule data across university course portals (Banner/Sistemas), personal Google Calendars, and Outlook accounts to highlight real-time overlapping free windows without exposing private event details.
+
+2. **Smart Task & Group Scheduler Engine**
+   * Derivation: Evolved from the Agent-Assisted Creation and Quick Voting Widgets.
+   * Functionality: An automated recommendation engine that analyzes member availability to propose optimal meeting times, auto-assigns split workload tasks based on workload intensity, and triggers gentle push notifications for upcoming shared deadlines to avoid communication spam.
+
+3. **AI-Powered Peer Matching & Micro-Study Groups**
+   * Derivation:
 
 ---
 
