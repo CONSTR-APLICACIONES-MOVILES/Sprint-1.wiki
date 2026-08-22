@@ -25,6 +25,14 @@ The session yielded a wide array of solutions across four strategic quadrants:
 
 To select the features for low-fidelity prototyping (blueprints), the team conducted a Dot Voting session on the prioritization board. Team consensus concentrated heavily on four core post-its in the "Most Likely to Delight" quadrant:
 
+
+Matriz de Priorización (Innovation vs. Difficulty) | Sesión de Dot Voting (Selección de Ideas)
+-- | --
+ <img width="1496" height="303" alt="How Now Wow Matrix" src="https://github.com/user-attachments/assets/dd0e75b0-6696-4ef7-90f3-0e13047d6895" /> |  ![Journey Map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS2/Images/brainstorming.jpg) 
+
+
+
+
 ### Selected Core Features from MS2:
 
 ---
