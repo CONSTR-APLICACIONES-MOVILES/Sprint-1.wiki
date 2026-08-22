@@ -96,7 +96,7 @@ Here, it is represented a university student whose participation in group activi
 
 Laura’s Persona Map is based on user-centered design research conducted with university students. Laura represents the profile of a student with a highly dynamic lifestyle who faces constant challenges in time management and the coordination of her daily activities.
 
-<img width="2220" height="2560" alt="image" src="https://github.com/user-attachments/assets/931db236-ef09-45bc-9cc4-d04f9989f007" />
+![Persona 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/persona1.png)
 
 
 ---
