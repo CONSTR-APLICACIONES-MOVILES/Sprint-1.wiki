@@ -43,8 +43,12 @@ Building directly upon the foundational features selected during MS2, the follow
    * Functionality: An automated recommendation engine that analyzes member availability to propose optimal meeting times, auto-assigns split workload tasks based on workload intensity, and triggers gentle push notifications for upcoming shared deadlines to avoid communication spam.
 
 3. **AI-Powered Peer Matching & Micro-Study Groups**
-   * Derivation:
+   * Derivation: Evolved from the Smart Carpool / Group Commute Matcher concept.
+   * Functionality: An intelligent algorithm that matches students enrolled in identical courses based on complementary study habits, shared commute windows (Chía-Bogotá routes), and mutual downtime to form spontaneous study sessions or shared trips.
 
+4. **Interactive Shared Kanban & Live Status Tracker**
+   * Derivation: Evolved from the Instant Attendance & Transit Status Tracker.
+   * Functionality: A lightweight collaborative dashboard integrating live member availability statuses ("In Transit", "On Campus", "Busy") with task assignment boards for team projects, ensuring full transparency without requiring manual check-in messages.
 ---
 
 # 2. Problem Description & Decision Process
