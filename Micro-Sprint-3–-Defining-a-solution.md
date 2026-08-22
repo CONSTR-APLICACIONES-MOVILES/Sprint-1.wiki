@@ -7,20 +7,14 @@ Describe the brainstorming process, the evaluation and selection of the final id
 ---
 
 # 1. Brainstorming Process
+## Recap & Ideation Methodology
+During MS2, our team conducted a structured Human-Centered Design (HCD) brainstorming session to address the scheduling, coordination, and administrative burden identified during the user research phase. The ideation was grounded in the pain points uncovered across user interviews, What • How • Why • Who analyses, and the User Journey Maps (such as Laura’s experience managing group dynamics, transit friction from Chía to UniAndes, and communication overload).
 
-During the initial phase of the microsprint, the team conducted a structured brainstorming session focused on addressing time-management and coordination challenges faced by university students. The team explored various creative avenues to streamline academic and extracurricular collaboration. Once all ideas had been generated, they were organized according to their level of innovation and implementation difficulty.
+To map these concepts systematically, all generated ideas were evaluated on a two-axis matrix comparing Innovation vs. Implementation Difficulty:
 
-The proposed solutions ranged from simple scheduling improvements to advanced intelligent systems. Conventional ideas included shared calendars, availability spreadsheets, recurring meeting slots, and manual voting mechanisms. More innovative concepts focused on dedicated mobile experiences capable of automatically comparing friends' schedules, highlighting common availability, simplifying group decision-making, and integrating transportation or parking information. Finally, several long-term concepts explored the incorporation of smart technologies such as AI-powered scheduling assistants, predictive meeting recommendations, automatic activity generation, intelligent carpool suggestions, and calendar synchronization engines capable of recommending optimal meeting times while preserving user privacy.
-
-Smart features can be included like this:
-
-1. Centralized Calendar Integration Hub: A system that automatically aggregates schedule data from university course portals, personal Google Calendars, and Outlook accounts to highlight overlapping free hours.
-
-2. Smart Task & Group Scheduler: An automated recommendation engine that proposes optimal meeting times, auto-assigns split workload tasks based on individual availability, and sends push notifications for upcoming shared deadlines.
-
-3. AI-Powered Peer Matching & Micro-Study Groups: An algorithm matching students enrolled in identical courses based on complementary study habits, commute windows, and mutual downtime to form spontaneous study sessions.
-
-4. Interactive Shared Kanban & Deadlines Tracker: A lightweight collaborative dashboard integrating real-time availability statuses with task assignment boards for team projects.
+The session yielded a wide array of solutions across four strategic quadrants:
+* **The Rational Choice (Low Difficulty, Low Innovation)**: Baseline workarounds like shared Google Calendars, WhatsApp polls, and fixed weekly meeting slots.
+* **The Most Likely to Delight (Low Difficulty, High Innovation)**: User-centric features addressing core friction points directly, including dedicated mobile availability views, carpool matchers, and automated decision lock-in.
 
 ---
 
