@@ -33,13 +33,13 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 ### Group Event Participant
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| I struggle to find a common free time slot for group activities with my peers. | • I send multiple back-and-forth messages in group chats.<br>• I manually compare everyone's individual static calendars. | An automated scheduling assistant that cross-analyzes member availability and suggests optimal time slots. |
-| I often miss event updates or forget to confirm my attendance on time. | • I rely on manual reminders sent by the organizer.<br>• I scroll through long chat histories to find event details. | An automated notification system with real-time RSVP status tracking and smart push alerts. |
+| I struggle to find a common free time slot for group activities with my peers. | - I send multiple back-and-forth messages in group chats.<br>- I manually compare everyone's individual static calendars. | An automated scheduling assistant that cross-analyzes member availability and suggests optimal time slots. |
+| I often miss event updates or forget to confirm my attendance on time. | - I rely on manual reminders sent by the organizer.<br>- I scroll through long chat histories to find event details. | An automated notification system with real-time RSVP status tracking and smart push alerts. |
 
 ### Group / Event Organizer
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| Organizers waste significant time chasing down members for event confirmations. | • Manually calling or messaging individual participants repeatedly.<br>• Keeping track of responses using personal notes or spreadsheets. | A centralized dashboard displaying real-time response statuses with automated follow-up nudges. |
-| It is difficult to balance group budget preferences when selecting activity venues. | • Debating price limits across long messaging threads.<br>• Polling members manually using third-party survey forms. | An integrated voting feature with price-range filters and automatic total cost estimates during venue selection. |
+| Organizers waste significant time chasing down members for event confirmations. | - Manually calling or messaging individual participants repeatedly.<br>- Keeping track of responses using personal notes or spreadsheets. | A centralized dashboard displaying real-time response statuses with automated follow-up nudges. |
+| It is difficult to balance group budget preferences when selecting activity venues. | - Debating price limits across long messaging threads.<br>- Polling members manually using third-party survey forms. | An integrated voting feature with price-range filters and automatic total cost estimates during venue selection. |
 
 ---
