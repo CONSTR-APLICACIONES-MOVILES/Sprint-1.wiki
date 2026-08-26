@@ -28,7 +28,7 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 
 ---
 
-## PAS Diagrams JUAN DAVID GUZMÁN(Problem | Alternative | Solution)
+## PAS Diagrams JUAN DAVID GUZMÁN
 
 ### Group Event Participant
 | Problem | Alternative | Solution |
@@ -44,19 +44,21 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 
 ---
 
-## PAS Diagrams TATIANA PEREZ(Problem | Alternative | Solution)
+## PAS Diagrams TATIANA PEREZ 
 
-### Option 1: Focus on Budget Management and Venue Selection
+### Option 1: Transportation and Inclusion
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| Finding a venue or restaurant that suits everyone’s budget often leads to lengthy discussions and awkwardness. | - Suggesting options at random in the chat and waiting for everyone to have their say.<br>- Conducting informal polls in group chats without a clear budget. | A built-in voting feature with filters by price range and an automatic estimate of the total cost before confirming the venue. |
+| When a venue is chosen, there is no visibility of who can actually reach it, so members without a car or who commute from outside Bogotá are excluded or drop out at the last minute. | - Asking one by one in the chat who has a car and who needs a ride.<br>- Defaulting to a central location even when it is inconvenient for most of the group. | A location view that estimates travel time and transport options per participant and flags members for whom the proposed venue is unreachable, before the activity is confirmed. |
 
-#### Option 2: Logistic 
+### Option 2: Privacy in Schedule Sharing
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| It is difficult to coordinate who should be responsible for each item or task for an event, leading to duplication of effort or items being overlooked. | - Keeping manual checklists in phone notes or pinned messages.<br>- Assigning tasks verbally and expecting everyone to remember them. | An interactive dashboard for assigning items and tasks in real time, allowing members to sign up and mark items as completed. |
+| Students avoid sharing their calendar because it exposes personal events they do not want the group to see, so availability stays hidden and coordination stalls. | - Sharing only a vague verbal summary of when they are free.<br>- Sending a screenshot of the calendar with parts cropped or hidden. | A comparison view that syncs the calendar but exposes only free/busy blocks, never event titles, locations or participants. |
 
-## PAS Diagrams David PEREZ
+---
+
+## PAS Diagrams DAVID PEREZ
 ### Problem 1: User with Variable Availability
 
 | Problem | Alternative | Solution |
