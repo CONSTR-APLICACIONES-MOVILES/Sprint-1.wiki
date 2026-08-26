@@ -79,4 +79,4 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 ## Context Canvas
  [Ver tablero en Miro](https://miro.com/app/board/uXjVHuQEt7Q=/?share_link_id=433059784090)
 
-![Context](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS4/images/context.png)
+![Context](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS4/context.png)
