@@ -51,7 +51,7 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 | :--- | :--- | :--- |
 | Finding a venue or restaurant that suits everyone’s budget often leads to lengthy discussions and awkwardness. | - Suggesting options at random in the chat and waiting for everyone to have their say.<br>- Conducting informal polls in group chats without a clear budget. | A built-in voting feature with filters by price range and an automatic estimate of the total cost before confirming the venue. |
 
-#### Option 2: Enfoque en Logística y Asignación de Tareas/Insumos
+#### Option 2: Logistic 
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
 | It is difficult to coordinate who should be responsible for each item or task for an event, leading to duplication of effort or items being overlooked. | - Keeping manual checklists in phone notes or pinned messages.<br>- Assigning tasks verbally and expecting everyone to remember them. | An interactive dashboard for assigning items and tasks in real time, allowing members to sign up and mark items as completed. |
