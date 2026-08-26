@@ -67,20 +67,16 @@ The application allows users to discover products through multiple entry points,
 
 ### Business Question
 
-> **Which products or product categories are most frequently missing information, leading users to contribute photos or edit product data?**
+> **Which food product categories show the strongest consumer interest in healthier or more environmentally sustainable alternatives, and how could these insights be valuable to food manufacturers or retailers?**
 
 ### Why this is a Type 4 BQ
 
-This question extracts value from both user behavior and the collaborative nature of Open Food Facts. Identifying categories with frequent contributions allows the organization to detect gaps in the database and prioritize community efforts where data quality is weakest.
+This is a Type 4 Business Question because it explores how Open Food Facts can leverage data generated internally through user interactions to create value beyond the direct user experience. By aggregating patterns such as scanned product categories, comparisons, and interest in nutritional or environmental indicators, the organization can generate insights that may be valuable to third parties, such as food manufacturers, retailers, research institutions, or public-health organizations.
 
 ### Plausible Data Source
 
-- Product edit events
-- Image upload events
-- Missing information flags
-- Product category metadata
-- Contribution logs
+Internal anonymous interaction data from the Smooth App, such as products scanned, product categories explored, product comparisons performed, Nutri-Score and Eco-Score information consulted, and alternative products explored after scanning. This could be combined with the existing Open Food Facts product database containing product categories, nutritional characteristics, Nutri-Score, and environmental indicators.
 
 ### Business Benefit
 
-The results can help Open Food Facts prioritize database improvements, improve contributor guidance, identify product categories requiring additional validation, and increase the overall completeness and reliability of the food database.
+The aggregated results could provide third-party organizations, such as food manufacturers, retailers, researchers, or public-health organizations, with insights into the product categories where consumers demonstrate greater interest in nutritional quality or environmental impact. For example, if users frequently scan and compare breakfast cereals based on Nutri-Score, this aggregated pattern could indicate increased consumer attention to nutritional quality within that category. Open Food Facts could use these insights to establish data partnerships, support research, increase its visibility and impact, or develop aggregated market-insight services while protecting individual user privacy.
