@@ -33,7 +33,7 @@ A plausible data source would be mobile analytics event logs, for example:
 
 After scanning or searching for a product, users can open a detailed product page that presents food information gathered collaboratively by Open Food Facts. Relevant content includes health and environmental criteria such as Nutri-Score, Eco-Score, additives, ultra-processed food indicators
 
-
+![BQ Type 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/app-report/flutter/images/BQType1.png)
 
 ---
 
@@ -60,7 +60,7 @@ This question analyzes how users interact with the different product discovery m
 
 The application allows users to discover products through multiple entry points, including barcode scanning, manual search, and browsing. Measuring how users interact with each option would provide valuable insights into which discovery flow offers the best user experience.
 
-
+![BQ Type 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/app-report/flutter/images/BQType2.png)
 ---
 
 ## BQ3 — Type 4: Benefits from Data
