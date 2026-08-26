@@ -57,14 +57,14 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 | It is difficult to coordinate who should be responsible for each item or task for an event, leading to duplication of effort or items being overlooked. | - Keeping manual checklists in phone notes or pinned messages.<br>- Assigning tasks verbally and expecting everyone to remember them. | An interactive dashboard for assigning items and tasks in real time, allowing members to sign up and mark items as completed. |
 
 ## PAS Diagrams David PEREZ
-### Usuario con disponibilidad variable
+### Problem 1: User with Variable Availability
 
-| Problema | Alternativa | Solución |
+| Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| Mi horario cambia constantemente y me cuesta mantener actualizada mi disponibilidad. | - Avisar manualmente cada cambio en el chat.<br>- Revisar el calendario antes de cada actividad. | Un calendario dinámico que actualice automáticamente la disponibilidad y notifique cambios al grupo. |
+| My schedule changes frequently, making it difficult to keep my availability updated. | - Manually report every change in the group chat.<br>- Check my calendar before each activity. | A dynamic calendar that automatically updates availability and notifies the group about changes. |
 
-### Gestión de tareas grupales
+### Problem 2: Group Task Management
 
-| Problema | Alternativa | Solución |
+| Problem | Alternative | Solution |
 | :--- | :--- | :--- |
-| Las tareas de un proyecto grupal no están claramente distribuidas y algunas pueden quedar olvidadas. | - Asignar responsabilidades por chat.<br>- Usar listas externas o documentos compartidos. | Un panel centralizado para asignar tareas, responsables, fechas límite y estados de avance. |
+| Group tasks are not clearly distributed, causing some responsibilities to be forgotten. | - Assign responsibilities through group chats.<br>- Use external lists or shared documents. | A centralized dashboard for assigning tasks, responsible members, deadlines, and progress status. |
