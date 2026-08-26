@@ -55,3 +55,16 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
 | It is difficult to coordinate who should be responsible for each item or task for an event, leading to duplication of effort or items being overlooked. | - Keeping manual checklists in phone notes or pinned messages.<br>- Assigning tasks verbally and expecting everyone to remember them. | An interactive dashboard for assigning items and tasks in real time, allowing members to sign up and mark items as completed. |
+
+## PAS Diagrams David PEREZ
+### Usuario con disponibilidad variable
+
+| Problema | Alternativa | Solución |
+| :--- | :--- | :--- |
+| Mi horario cambia constantemente y me cuesta mantener actualizada mi disponibilidad. | - Avisar manualmente cada cambio en el chat.<br>- Revisar el calendario antes de cada actividad. | Un calendario dinámico que actualice automáticamente la disponibilidad y notifique cambios al grupo. |
+
+### Gestión de tareas grupales
+
+| Problema | Alternativa | Solución |
+| :--- | :--- | :--- |
+| Las tareas de un proyecto grupal no están claramente distribuidas y algunas pueden quedar olvidadas. | - Asignar responsabilidades por chat.<br>- Usar listas externas o documentos compartidos. | Un panel centralizado para asignar tareas, responsables, fechas límite y estados de avance. |
