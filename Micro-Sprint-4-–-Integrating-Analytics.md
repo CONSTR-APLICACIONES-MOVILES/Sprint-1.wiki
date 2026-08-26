@@ -68,3 +68,11 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
 | Group tasks are not clearly distributed, causing some responsibilities to be forgotten. | - Assign responsibilities through group chats.<br>- Use external lists or shared documents. | A centralized dashboard for assigning tasks, responsible members, deadlines, and progress status. |
+
+
+
+
+------
+
+## Context Canvas
+ [Ver tablero en Miro](https://miro.com/app/live-embed/uXjVHuQEt7Q=/?embedMode=view_only_without_ui
