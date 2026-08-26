@@ -1,7 +1,7 @@
 Description
 [MS4-Activity description.pdf](https://github.com/user-attachments/files/31373991/MS4-Activity.description.pdf)
 
-##1. Problem and Solution
+## 1. Problem and Solution
 
 ### Problem
 Across many academic and social environments, individuals struggle to coordinate group activities, track shared availability, or maintain consistent engagement without overwhelming manual effort. This lack of centralized coordination leads to scheduling conflicts, missed deadlines, and fragmented communication across disconnected chat groups and static tools.
