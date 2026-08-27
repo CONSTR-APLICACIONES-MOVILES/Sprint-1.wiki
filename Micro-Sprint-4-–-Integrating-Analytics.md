@@ -78,14 +78,14 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 
 ### PAS Diagrams JHON VEGA (Problem | Alternative | Solution)
 
-#### Schedule-Bound Organizer
+#### 1. Schedule-Bound Organizer
 
 | Problem | Alternative | Solution |
 |---|---|---|
 | I schedule only the start time of an activity, so transport and preparation time stay invisible until they cause a delay. | - I mentally pad a few extra minutes as a guess.<br>- I just accept arriving late or rushing. | A plan builder that automatically adds estimated travel and prep time around each activity block. |
 | When my own schedule slips, I feel it's entirely my fault, and the group only finds out once I'm already late. | - I message the group apologizing after the fact.<br>- I say nothing and hope no one notices. | An automatic "running behind" status that notifies the group the moment a personal conflict appears. |
 
-#### Stranded Participant
+#### 2. Stranded Participant
 
 | Problem | Alternative | Solution |
 |---|---|---|
