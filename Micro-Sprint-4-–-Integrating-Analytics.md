@@ -103,12 +103,12 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 
 ## Business Questions
 ### Type 1
-* How many times per week does the average user open the app?
+* How many times a week do users open the app?
 
 ### Type 2
-* At which step of the activity-creation flow (time, place, invites) do most users abandon before finishing?
+* At which step do most users stop when creating an activity: time, place, or invites?
 * How long does it typically take a group to get every member's RSVP after an activity is proposed?
-* What share of calendar-overlap suggestions are accepted without manual adjustment?
+* How often do users accept the suggested time without changing it?
 * How many times does a user check the status hub, on average, before an activity's outcome is confirmed?
 
 ### Type 3
