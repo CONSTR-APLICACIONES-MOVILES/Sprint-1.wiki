@@ -102,15 +102,19 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 ------
 
 ## Business Questions
-### Type 1
-* How many times a week do users open the app?
+# Business Questions
 
-### Type 2
-* At which step do most users stop when creating an activity: time, place, or invites?
-* How long does it typically take a group to get every member's RSVP after an activity is proposed?
-* How often do users accept the suggested time without changing it?
-* How many times does a user check the status hub, on average, before an activity's outcome is confirmed?
+The following Business Questions (BQs) define the information and knowledge that can be obtained from the application's data through an analytics engine. Each question was formulated according to its intended purpose, considering technical performance, direct user experience, feature analysis, potential benefits from data, and questions that combine multiple objectives.
 
-### Type 3
-
-### Type 4
+| ID | Type | Business Question | Justification |
+|---|---|---|---|
+| BQ1 | **Type 1 – App Telemetry** | What is the average response time of the availability engine when calculating common time slots for groups of different sizes? | This question evaluates the technical performance of one of the application's core components. The information can help the development team identify performance issues and optimize the availability engine. |
+| BQ2 | **Type 2 – Direct User Experience Improvement** | Which recommended time slots are most likely to be accepted by the selected group based on their previous scheduling decisions? | Historical scheduling behavior can be used to rank the available alternatives and directly present the most relevant recommendations to the organizer. |
+| BQ3 | **Type 2 – Direct User Experience Improvement** | How many of the recommended time slots satisfy the availability of all selected participants? | The analytics engine can evaluate the generated recommendations against the participants' availability and directly inform the organizer which alternatives are conflict-free for the entire group. |
+| BQ4 | **Type 2 – Direct User Experience Improvement** | Which recommended time slots have previously resulted in the highest activity confirmation rate for groups with similar characteristics? | Historical activity outcomes can be used to prioritize current recommendations, helping users identify the alternatives that are more likely to result in a successfully confirmed activity. |
+| BQ5 | **Type 2 – Direct User Experience Improvement** | Which recommended time slot best matches the selected participants' usual availability patterns and the required activity duration? | The system can analyze availability patterns and activity requirements to provide a personalized recommendation directly to the organizer during the scheduling process. |
+| BQ6 | **Type 3 – Features Analysis** | At which step do most users abandon the activity-creation process: time selection, place selection, activity details, or invitations? | This information allows the development team to identify friction in the activity-creation feature and determine which step should be redesigned or simplified. |
+| BQ7 | **Type 3 – Features Analysis** | What percentage of system-suggested time slots are accepted without being manually changed by the organizer? | This question evaluates the effectiveness of the automatic time-suggestion feature and can support decisions about whether its recommendation logic should be maintained or improved. |
+| BQ8 | **Type 3 – Features Analysis** | Which core coordination functionalities are used least frequently during the process of organizing an activity? | Usage information can help the development team identify functionalities that may need to be redesigned, made more visible, improved, or potentially removed. |
+| BQ9 | **Type 4 – Benefits from Data** | Which time periods and campus areas concentrate the highest number of confirmed student activities? | Aggregated activity patterns could provide useful information to third parties such as university organizations or campus services when deciding when and where to offer activities or resources.|
+| BQ10 | **Type * – Multiple Purposes** | Which recommended time slots achieve the highest confirmation rate, and how can these patterns be used to improve future time recommendations for similar groups? | This question combines Type 2 and Type 3 objectives. The resulting knowledge can improve future recommendations presented to users while also helping the development team evaluate and refine the recommendation functionality. |
