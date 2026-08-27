@@ -23,7 +23,8 @@ Our revenue model relies on a freemium structure. Core scheduling, event creatio
 
 To ensure **SyncOp** evolves through objective insights rather than just assumptions, we introduce **Camila Torres** as our *Analytics Persona*. Unlike our prospective end-users, Camila is a Product Manager focused on the platform's performance metrics. Her primary goals are to analyze behavioral data, identify the root causes of last-minute cancellations, and monitor feature engagement. Incorporating Camila's perspective guarantees that future product iterations are guided by data-driven decisions, maximizing user value without compromising data privacy.
 
-![Analytics Persona]()
+<img width="1236" height="1600" alt="WhatsApp Image 2026-08-27 at 10 09 02" src="https://github.com/user-attachments/assets/32f8311d-49f3-4c35-9a8a-5b2a021b2173" />
+
 
 ---
 
