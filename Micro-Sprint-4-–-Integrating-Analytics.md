@@ -76,7 +76,7 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 | Group tasks are not clearly distributed, causing some responsibilities to be forgotten. | - Assign responsibilities through group chats.<br>- Use external lists or shared documents. | A centralized dashboard for assigning tasks, responsible members, deadlines, and progress status. |
 
 
-### PAS Diagrams JHON VEGA (Problem | Alternative | Solution)
+### PAS Diagrams JHON VEGA
 
 #### 1. Schedule-Bound Organizer
 
