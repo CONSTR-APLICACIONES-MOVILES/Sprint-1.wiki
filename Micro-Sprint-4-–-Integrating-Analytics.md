@@ -76,7 +76,21 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 | Group tasks are not clearly distributed, causing some responsibilities to be forgotten. | - Assign responsibilities through group chats.<br>- Use external lists or shared documents. | A centralized dashboard for assigning tasks, responsible members, deadlines, and progress status. |
 
 
+### PAS Diagrams JHON VEGA (Problem | Alternative | Solution)
 
+#### Schedule-Bound Organizer
+
+| Problem | Alternative | Solution |
+|---|---|---|
+| I schedule only the start time of an activity, so transport and preparation time stay invisible until they cause a delay. | - I mentally pad a few extra minutes as a guess.<br>- I just accept arriving late or rushing. | A plan builder that automatically adds estimated travel and prep time around each activity block. |
+| When my own schedule slips, I feel it's entirely my fault, and the group only finds out once I'm already late. | - I message the group apologizing after the fact.<br>- I say nothing and hope no one notices. | An automatic "running behind" status that notifies the group the moment a personal conflict appears. |
+
+#### Stranded Participant
+
+| Problem | Alternative | Solution |
+|---|---|---|
+| When a friend cancels minutes before an activity, I'm left with an empty block I can't use for anything else. | - I accept the lost time.<br>- I text other friends one by one to see who's free. | A one-tap "find a replacement plan" feature that surfaces other available friends within the same freed slot. |
+| My personal calendar keeps me organized, but it doesn't talk to my friends' calendars, so coordination restarts from zero every time. | - I manually re-share my availability in the group chat every time. | A one-time calendar connection that keeps a standing, privacy-safe view of the group's overlapping free time. |
 
 ------
 
