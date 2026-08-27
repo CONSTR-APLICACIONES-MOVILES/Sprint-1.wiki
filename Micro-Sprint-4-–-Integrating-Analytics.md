@@ -84,3 +84,14 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
  [Ver tablero en Miro](https://miro.com/app/board/uXjVHuQEt7Q=/?share_link_id=433059784090)
 
 ![Context](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS4/context.png)
+
+------
+
+## Business Questions
+### Type 1
+
+### Type 2
+
+### Type 3
+
+### Type 4
