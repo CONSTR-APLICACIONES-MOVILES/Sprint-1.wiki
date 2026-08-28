@@ -101,7 +101,7 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 
 ------
 
-## Business Questions
+
 # Business Questions
 
 The following Business Questions (BQs) define the information and knowledge that can be obtained from the application's data through an analytics engine. Each question was formulated according to its intended purpose, considering technical performance, direct user experience, feature analysis, potential benefits from data, and questions that combine multiple objectives.
