@@ -118,7 +118,7 @@ The following Business Questions (BQs) define the information and knowledge that
 | BQ9 | **Type 4. Benefits from Data** | Which time periods and campus areas concentrate the highest number of confirmed student activities? | Aggregated activity patterns could provide useful information to third parties such as university organizations or campus services when deciding when and where to offer activities or resources. |
 | BQ10 | **Type * Multiple Purposes** | Which recommended time slots achieve the highest confirmation rate, and how can these patterns be used to improve future time recommendations for similar groups? | This question combines direct user experience improvement and feature analysis. The resulting information can support better recommendations for users while also helping the development team refine the recommendation functionality. |
 
-# Visualization–Data Map
+# Visualization – Data Map
 
 To define how the application's analytics engine will transform collected data into meaningful information, we will use a Visualization–Data Map.This technique allows us to connect each Business Question with the data required to answer it, the necessary processing or aggregation, and the way the resulting information will be presented.
 
