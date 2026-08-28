@@ -14,9 +14,6 @@ The application consists of three main parts:
 2. **Event & Task Hub:** Enables users to create, search, and manage shared events or tasks, specifying details such as locations, deadlines, required roles, and participant limits.
 3. **Automated Coordination & Matching Service:** Analyzes participant availability and preferences to propose optimal activity time slots and automatically notify relevant members.
 
-### Revenue Model
-Our revenue model relies on a freemium structure. Core scheduling, event creation, and basic notifications are free for individual users. Premium tiers are available for organizations, offering advanced team analytics, custom branding, unlimited integrations, and priority automated scheduling.
-
 ---
 
 ## 2. Analytics Persona
