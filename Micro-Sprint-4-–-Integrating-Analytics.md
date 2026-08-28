@@ -49,7 +49,7 @@ To ensure **ParchApp** evolves through objective insights rather than just assum
 
 ## PAS Diagrams Gabriel R. Pinto
 
-### Calendar Mismatch
+### Calendar/energy Mismatch
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
 | A free slot in my calendar does not always mean that I have enough energy, or willingness to participate, so I sometimes accept plans that I later cancel.| - I explain my personal restrictions repeatedly in each group chat.<br>- I create artificial busy blocks in my calendar to prevent others from suggesting inconvenient times. | Privacy-safe availability preferences that consider preferred hours, minimum notice, and maximum travel time when ranking possible activity slots. |
