@@ -148,7 +148,7 @@ Felipe Rojas persona represents a highly organized university student who manage
 ---
 # 5. Solution Description
 
-The proposed solution is SyncOp, a mobile application designed to simplify the coordination of group activities among university students by centralizing the entire planning process within a single platform. Instead of relying on fragmented communication across multiple messaging applications and manually comparing individual schedules, SyncOp provides an integrated environment where users can manage availability, organize activities, and coordinate plans more efficiently.
+The proposed solution is ParchApp, a mobile application designed to simplify the coordination of group activities among university students by centralizing the entire planning process within a single platform. Instead of relying on fragmented communication across multiple messaging applications and manually comparing individual schedules, SyncOp provides an integrated environment where users can manage availability, organize activities, and coordinate plans more efficiently.
 
 The platform is composed of several interconnected modules that work together to support the complete coordination process. These include friend and group management, schedule synchronization and comparison, automatic common availability detection, activity creation and invitation management, and participant confirmation. In addition, the application incorporates intelligent features that enhance decision-making by automatically recommending the most suitable meeting times based on users' shared availability and contextual information.
 
