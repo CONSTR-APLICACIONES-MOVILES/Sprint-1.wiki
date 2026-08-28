@@ -40,6 +40,8 @@ To ensure **SyncOp** evolves through objective insights rather than just assumpt
 | I struggle to find a common free time slot for group activities with my peers. | - I send multiple back-and-forth messages in group chats.<br>- I manually compare everyone's individual static calendars. | An automated scheduling assistant that cross-analyzes member availability and suggests optimal time slots. |
 | I often miss event updates or forget to confirm my attendance on time. | - I rely on manual reminders sent by the organizer.<br>- I scroll through long chat histories to find event details. | An automated notification system with real-time RSVP status tracking and smart push alerts. |
 
+## PAS Diagrams Gabriel Polania
+
 ### Group / Event Organizer
 | Problem | Alternative | Solution |
 | :--- | :--- | :--- |
