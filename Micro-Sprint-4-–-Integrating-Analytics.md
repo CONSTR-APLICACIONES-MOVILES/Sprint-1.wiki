@@ -120,3 +120,10 @@ The following Business Questions (BQs) define the information and knowledge that
 | BQ8 | **Type 3. Features Analysis** | Which core coordination functionalities are used least frequently during the process of organizing an activity? | Usage information can help the development team identify functionalities that may need to be redesigned, made more visible, improved, or potentially removed. |
 | BQ9 | **Type 4. Benefits from Data** | Which anonymized time periods and campus areas concentrate the highest number of confirmed student activities? | Aggregated and anonymized activity patterns could provide useful information to third parties such as university organizations or campus services when deciding when and where to offer activities or resources. Any use of this information must consider user consent, privacy, and ethical data management. |
 | BQ10 | **Type * Multiple Purposes** | Which recommended time slots achieve the highest confirmation rate, and how can these patterns be used to improve future time recommendations for similar groups? | This question combines direct user experience improvement and feature analysis. The resulting information can support better recommendations for users while also helping the development team refine the recommendation functionality. |
+
+# Visualization–Data Map
+
+To define how the application's analytics engine will transform collected data into meaningful information, we will use a Visualization–Data Map.This technique allows us to connect each Business Question with the data required to answer it, the necessary processing or aggregation, and the way the resulting information will be presented.
+
+
+![VD map](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS4/VDmap.png)
