@@ -47,6 +47,16 @@ To ensure **ParchApp** evolves through objective insights rather than just assum
 
 ---
 
+## PAS Diagrams Gabriel R. Pinto
+
+### Group / Event Organizer
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| A free slot in my calendar does not always mean that I have enough energy, or willingness to participate, so I sometimes accept plans that I later cancel.| - I explain my personal restrictions repeatedly in each group chat.<br>- I create artificial busy blocks in my calendar to prevent others from suggesting inconvenient times. | Privacy-safe availability preferences that consider preferred hours, minimum notice, and maximum travel time when ranking possible activity slots. |
+| I receive tentative invitations from different groups through separate chats, so I may commit to overlapping activities before any of them appears in my calendar.  | - I create provisional calendar events manually for every possible plan.<br>- I search through different chats and compare invitations before responding. | A centralized pending-invitations view that temporarily reserves proposed time slots and warns the user about conflicts before confirming attendance. |
+
+---
+
 ## PAS Diagrams TATIANA PEREZ 
 
 ### Option 1: Transportation and Inclusion
