@@ -19,7 +19,7 @@ The application consists of three main parts:
 ## 2. Analytics Persona
 
 To ensure **ParchApp** evolves through objective insights rather than just assumptions, we introduce **Camila Torres** as our *Analytics Persona*. Unlike our prospective end-users, Camila is a Product Manager focused on the platform's performance metrics. Her primary goals are to analyze behavioral data, identify the root causes of last-minute cancellations, and monitor feature engagement. Incorporating Camila's perspective guarantees that future product iterations are guided by data-driven decisions, maximizing user value without compromising data privacy.
-[Analytics Persona](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS4/PersonaAnalitica.jpeg)
+![Analytics Persona](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS4/PersonaAnalitica.jpeg)
 
 
 ---
