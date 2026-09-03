@@ -22,10 +22,10 @@ See [[Sprint 1: Activity Description]] for the full assignment requirements.
 | 3 | Context Canvas | Full MS3-O1 template | ✔ | This page |
 | 4 | Personas | 3 prospective + 1 analytics | **3 + 1** | [[Micro Sprint 3– Defining a solution]] · [[Micro Sprint 4 – Integrating Analytics]] |
 | 5 | Empathy maps | 4 | **6** | [[Micro Sprint 3– Defining a solution]] |
-| 6 | Business questions | 14, typed | **14** | Sprint 1: Business Questions and VD Map |
-| 7 | VD Map | All 14 BQs | ✔ | Sprint 1: Business Questions and VD Map |
-| 8 | Functional scenarios | 12 | **12** | Sprint 1: Functional and Quality Scenarios |
-| 9 | Quality scenarios | 12 | **12** | Sprint 1: Functional and Quality Scenarios |
+| 6 | Business questions | 14, typed | **14** | [[Sprint 1: Business Questions and VD Map]] |
+| 7 | VD Map | All 14 BQs | ✔ | [[Sprint 1: Business Questions and VD Map]] |
+| 8 | Functional scenarios | 12 | **12** | [[Sprint 1: Functional and Quality Scenarios]] |
+| 9 | Quality scenarios | 12 | **12** | [[Sprint 1: Functional and Quality Scenarios]] |
 
 Research evidence supporting all of the above — interviews, What/How/Why/Who analyses, journey maps, brainstorming and idea selection — is documented in [[Micro Sprint 02 – Design Thinking]] and [[Micro Sprint 3– Defining a solution]].
 
@@ -163,7 +163,7 @@ None combines **persistent privacy-safe availability**, **automatic ranked sugge
 
 ## 5. Context Canvas
 
-> Board: **[Ver tablero en Miro](https://miro.com)** — replace with the team's board link and embed a rendered image beneath this section.
+> ⚠️ **TODO for the team:** paste the Miro board link here and embed a rendered image of the board beneath this section, so the canvas is legible without leaving the wiki.
 
 ### Demographic trends
 
