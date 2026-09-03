@@ -1,4 +1,4 @@
-# Sprint 1 – Deliverable Report
+# Sprint 1 Deliverable Report
 
 **Group 11 · ISIS-3510: Construcción de Aplicaciones Móviles · Universidad de los Andes**
 
