@@ -10,24 +10,24 @@ See [[Sprint 1: Activity Description]] for the full assignment requirements.
 
 | Sub-team | Members | Focus |
 |---|---|---|
-| 📱 Flutter | Gabriel Polania, Gabriel Pinto, Jhon Vega | Mobile app frontend & UI/UX |
-| ☕ Java | Juan David Guzmán, Tatiana Pérez, David Alfonso Pérez | Native logic / backend architecture |
+|  Flutter | Gabriel Polania, Gabriel Pinto, Jhon Vega | Mobile app frontend & UI/UX |
+|  Java | Juan David Guzmán, Tatiana Pérez, David Alfonso Pérez | Native logic / backend architecture |
 
 ## Requirement compliance
 
 | # | Requirement | Minimum (group of 6) | Delivered | Where |
 |---|---|---|---|---|
-| 1 | Problem, solution, revenue model, value proposition | — | ✔ | This page |
+| 1 | Problem, solution, revenue model, value proposition | x | ok | This page |
 | 2 | PAS | 12 | **14** | [[Micro Sprint 4 – Integrating Analytics]] |
-| 3 | Context Canvas | Full MS3-O1 template | ✔ | This page |
-| 4 | Personas | 3 prospective + 1 analytics | **3 + 1** | [[Micro Sprint 3– Defining a solution]] · [[Micro Sprint 4 – Integrating Analytics]] |
+| 3 | Context Canvas | Full MS3-O1 template | ok | This page |
+| 4 | Personas | 3 prospective + 1 analytics | **3 + 1** | [[Micro Sprint 3– Defining a solution]] + [[Micro Sprint 4 – Integrating Analytics]] |
 | 5 | Empathy maps | 4 | **6** | [[Micro Sprint 3– Defining a solution]] |
 | 6 | Business questions | 14, typed | **14** | [[Sprint 1: Business Questions and VD Map]] |
-| 7 | VD Map | All 14 BQs | ✔ | [[Sprint 1: Business Questions and VD Map]] |
+| 7 | VD Map | All 14 BQs | ok | [[Sprint 1: Business Questions and VD Map]] |
 | 8 | Functional scenarios | 12 | **12** | [[Sprint 1: Functional and Quality Scenarios]] |
 | 9 | Quality scenarios | 12 | **12** | [[Sprint 1: Functional and Quality Scenarios]] |
 
-Research evidence supporting all of the above — interviews, What/How/Why/Who analyses, journey maps, brainstorming and idea selection — is documented in [[Micro Sprint 02 – Design Thinking]] and [[Micro Sprint 3– Defining a solution]].
+Research evidence supporting all of the above interviews, What/How/Why/Who analyses, journey maps, brainstorming and idea selection is documented in [[Micro Sprint 02 – Design Thinking]] and [[Micro Sprint 3– Defining a solution]].
 
 ---
 
@@ -39,28 +39,28 @@ The problem was selected from four candidates (group coordination, second-hand c
 
 ### What the research established
 
-Five interviews across the empathy stage converged on findings that reframed our initial hypothesis. We assumed the problem was schedule misalignment. It is not — or not only.
+Five interviews across the empathy stage converged on findings that reframed our initial hypothesis. We assumed the problem was schedule misalignment. It is not or not only.
 
 | Finding | Evidence |
 |---|---|
 | **Availability is only one input to the decision.** Students weigh fatigue, transport, motivation, budget and academic load before agreeing to a plan. | Mariana (Medicine, 4th sem.); Laura (Environmental Eng., 5th sem.) |
 | **Communication tools enable conversation, not coordination.** Plans are proposed in WhatsApp, where details get buried and simple decisions stretch past 48 hours. | All three Problem 1 interviews |
-| **The organizing burden falls on one person.** A single member researches venues, times, food and parking, context-switching between 3+ apps, then pastes plain-text summaries into the chat. | Laura — "group mom" role; Felipe (Industrial Eng., 8th sem.) |
+| **The organizing burden falls on one person.** A single member researches venues, times, food and parking, context-switching between 3+ apps, then pastes plain-text summaries into the chat. | Laura: "group mom" role; Felipe (Industrial Eng., 8th sem.) |
 | **Transport asymmetry breaks plans at execution.** Non-drivers cancel on discovering 1h+ transit journeys; drivers lose 15–20 minutes searching for parking on arrival. | Laura; Gabriel Pinto's commuting analysis |
 | **Individual scheduling is solved; collaborative scheduling is not.** Students maintain effective personal calendars but share nothing, so every coordination cycle restarts from zero. | Felipe |
 | **Advance notice drives participation.** Students join plans scheduled ahead far more reliably than spontaneous ones. | Mariana |
 
 ---
-## 2. Proposed Solution — ParchApp
+## 2. Proposed Solution: ParchApp
 
 **ParchApp** is a mobile application that centralizes the coordination of group activities among university students, replacing fragmented messaging and manual schedule comparison with a single flow: compare availability, propose, decide, confirm.
 
 The four core features were selected by dot voting on an Innovation vs. Difficulty matrix during MS2, all from the *Most Likely to Delight* quadrant:
 
-1. **Dedicated mobile availability solution** — a container for group coordination outside cluttered chat threads.
-2. **Privacy-preserving calendar sync** — automatic detection of overlapping free blocks without exposing private event details.
-3. **Quick voting with auto-lock** — date, time and place finalize themselves once the majority agrees.
-4. **Agent-assisted activity creation** — generated activity drafts and binary join/skip invitations, removing organizer burnout.
+1. **Dedicated mobile availability solution**: a container for group coordination outside cluttered chat threads.
+2. **Privacy-preserving calendar sync**: automatic detection of overlapping free blocks without exposing private event details.
+3. **Quick voting with auto-lock**: date, time and place finalize themselves once the majority agrees.
+4. **Agent-assisted activity creation**: generated activity drafts and binary join/skip invitations, removing organizer burnout.
 
 ### Modules
 
@@ -87,7 +87,7 @@ Four workflows are documented in detail in [[Micro Sprint 3– Defining a soluti
 
 ParchApp is **free for individual students**. Charging students directly would suppress the network density the product depends on, and our interviews described a consistently budget-conscious population. Revenue comes from four tiers.
 
-### 3.1 Freemium — ParchApp Plus (B2C)
+### 3.1 Freemium: ParchApp Plus (B2C)
 
 The free tier covers everything needed to coordinate: unlimited groups, calendar sync, ranked suggestions, voting, auto-lock, basic transport estimates. **Plus** adds convenience rather than gating coordination:
 
@@ -97,7 +97,7 @@ The free tier covers everything needed to coordinate: unlimited groups, calendar
 - Advanced preference rules (preferred hours, minimum notice, maximum travel time)
 - Personal coordination statistics
 
-*Rationale:* these features serve the organizer archetype — Felipe's profile — the segment with both the strongest pain and the highest willingness to pay. Nothing in the free tier is degraded to manufacture demand.
+*Rationale:* these features serve the organizer archetype (Felipe's profile) the segment with both the strongest pain and the highest willingness to pay. Nothing in the free tier is degraded to manufacture demand.
 
 ### 3.2 Organisation accounts (B2B, campus)
 
@@ -118,7 +118,7 @@ Our Problem 4 interview showed a user evaluating an application's data-handling 
 
 ### 3.4 Contextual venue partnerships (opt-in, later stage)
 
-When a group is choosing a venue, partner establishments near the confirmed area may appear as suggestions with group offers — clearly labelled as sponsored, ranked below organic results, never injected into confirmed plans, disableable in settings. Deferred until the user base makes it meaningful.
+When a group is choosing a venue, partner establishments near the confirmed area may appear as suggestions with group offers clearly labelled as sponsored, ranked below organic results, never injected into confirmed plans, disableable in settings. Deferred until the user base makes it meaningful.
 
 ### Rollout
 
@@ -138,9 +138,9 @@ Students do not fail to meet because they lack interest. They fail because the *
 
 ### For the participant
 
-- **Your calendar stays private.** Free/busy blocks are shared; titles, locations and attendees never leave your device as content. This answers the behaviour our research documented directly — students cropping calendar screenshots, or creating artificial busy blocks, rather than exposing a real calendar.
+- **Your calendar stays private.** Free/busy blocks are shared; titles, locations and attendees never leave your device as content. This answers the behaviour our research documented directly students cropping calendar screenshots, or creating artificial busy blocks, rather than exposing a real calendar.
 - **You answer one question, once.** Join or skip. No scrolling back through a thread to find what was decided.
-- **You know the real cost before you commit.** Travel time from *your* origin by *your* transport mode, and parking near the venue — visible before you accept, not discovered on the day.
+- **You know the real cost before you commit.** Travel time from *your* origin by *your* transport mode, and parking near the venue visible before you accept, not discovered on the day.
 
 ### For the organizer
 
@@ -153,7 +153,7 @@ Students do not fail to meet because they lack interest. They fail because the *
 | Alternative | Limitation |
 |---|---|
 | WhatsApp group chat | Communication without coordination. Details get buried; polls are flat and lack context. |
-| Shared Google Calendar | Manual upkeep, and it exposes private event details — the exact barrier that stops adoption. |
+| Shared Google Calendar | Manual upkeep, and it exposes private event details, the exact barrier that stops adoption. |
 | When2meet / Doodle | Manual availability entry every time, no persistent group, no transport or budget context, not mobile-native. |
 | Availability spreadsheet | Highest friction; degrades as soon as one member stops updating it. |
 
@@ -163,11 +163,11 @@ None combines **persistent privacy-safe availability**, **automatic ranked sugge
 
 ## 5. Context Canvas
 
-> ⚠️ **TODO for the team:** paste the Miro board link here and embed a rendered image of the board beneath this section, so the canvas is legible without leaving the wiki.
+> MIRO LINK
 
 ### Demographic trends
 
-Colombia's higher-education population is concentrated in Bogotá, and a substantial share of students commute from surrounding municipalities — Chía, Cajicá, Soacha, La Calera — with journeys frequently exceeding an hour each way. Universities are largely commuter campuses rather than residential ones, so unstructured shared time is scarce and must be actively coordinated. The cohort is smartphone-first, WhatsApp-native and price-sensitive.
+Colombia's higher-education population is concentrated in Bogotá, and a substantial share of students commute from surrounding municipalities such as Chía, Cajicá, Soacha, La Calera with journeys frequently exceeding an hour each way. Universities are largely commuter campuses rather than residential ones, so unstructured shared time is scarce and must be actively coordinated. The cohort is smartphone-first, WhatsApp-native and price-sensitive.
 
 ### Rules and regulations
 
@@ -180,7 +180,7 @@ Free/busy-only ingestion is a compliance strategy as much as a design one: **dat
 
 ### Economy and environment
 
-Students operate under real budget constraints — transport cost was an explicit factor in the interviews, not an abstraction. Bogotá's congestion and the *pico y placa* restriction shape when driving is viable; transit capacity shapes when it is tolerable. Both make travel time a first-class scheduling variable rather than an afterthought, which is precisely what existing scheduling tools omit. Shared rides also carry an environmental benefit that resonates with this cohort.
+Students operate under real budget constraints, transport cost was an explicit factor in the interviews, not an abstraction. Bogotá's congestion and the *pico y placa* restriction shape when driving is viable; transit capacity shapes when it is tolerable. Both make travel time a first-class scheduling variable rather than an afterthought, which is precisely what existing scheduling tools omit. Shared rides also carry an environmental benefit that resonates with this cohort.
 
 ### Technology trends
 
@@ -200,10 +200,10 @@ Drawn directly from the empathy stage:
 
 ### Uncertainties
 
-- **Adoption threshold** — what fraction of a friend group must join before ParchApp beats WhatsApp?
-- **Calendar permission rate** — how many students will grant access? The manual-availability fallback exists because this is genuinely unknown.
-- **Behavioural persistence** — will groups use a dedicated app, or drift back to the chat where their conversation already lives?
-- **Availability accuracy** — do calendars reflect real availability, or aspirational availability? BQ4 exists to answer this.
+- **Adoption threshold**: what fraction of a friend group must join before ParchApp beats WhatsApp?
+- **Calendar permission rate**: how many students will grant access? The manual-availability fallback exists because this is genuinely unknown.
+- **Behavioural persistence**: will groups use a dedicated app, or drift back to the chat where their conversation already lives?
+- **Availability accuracy**: do calendars reflect real availability, or aspirational availability? BQ4 exists to answer this.
 - **Willingness to pay** in a price-sensitive segment.
 - **Institutional appetite** for aggregated insight products, and their procurement timelines.
 
