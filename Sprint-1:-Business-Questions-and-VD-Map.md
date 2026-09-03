@@ -1,4 +1,4 @@
-# Business Questions & VD Map — ParchApp
+# Business Questions & VD Map: ParchApp
 
 **Group 11 · Sprint 1 · Requirements 6 and 7**
 
@@ -10,16 +10,16 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 | Type | Purpose | Required | Provided |
 |---|---|---|---|
-| Type 1 | App telemetry | ≥ 2 | **2** |
+| Type 1 | App telemetry | >= 2 | **2** |
 | Type 2 | Direct user experience improvement | ≥ 4 | **4** |
-| Type 3 | Features analysis | ≥ 4 | **4** |
-| Type 4 | Benefits from data | ≥ 2 | **2** |
-| Type 5 | Multiple purposes | ≥ 2 | **2** |
+| Type 3 | Features analysis | >= 4 | **4** |
+| Type 4 | Benefits from data | >= 2 | **2** |
+| Type 5 | Multiple purposes | >= 2 | **2** |
 | | | **14** | **14** |
 
 ---
 
-## Type 1 — App Telemetry
+## Type 1 App Telemetry
 
 ### BQ1
 
@@ -31,17 +31,17 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 **What proportion of Calendar API synchronisation attempts fail or time out, broken down by provider (Google Calendar, Outlook, university portal), network type (Wi-Fi / mobile data) and time of day?**
 
-*Justification.* ParchApp's availability data is only as good as its last successful sync, and the app runs on mobile devices with intermittent connectivity — a condition our interviews surfaced repeatedly, with students moving between campus, transit and home. Measuring failure rates per provider isolates whether a problem is ours or the provider's; measuring by network type and time of day reveals whether failures cluster during commute windows, which would justify a more aggressive offline cache and a background retry policy rather than a change to the sync client.
+*Justification.* ParchApp's availability data is only as good as its last successful sync, and the app runs on mobile devices with intermittent connectivity, a condition our interviews surfaced repeatedly, with students moving between campus, transit and home. Measuring failure rates per provider isolates whether a problem is ours or the provider's; measuring by network type and time of day reveals whether failures cluster during commute windows, which would justify a more aggressive offline cache and a background retry policy rather than a change to the sync client.
 
 ---
 
-## Type 2 — Direct User Experience Improvement
+## Type 2: Direct User Experience Improvement
 
 ### BQ3
 
 **What percentage of the time slots suggested by the recommendation engine are accepted by the organizer without modification, and how does this vary by how far in advance the slot falls?**
 
-*Justification.* The recommendation engine exists to remove the organizer's manual comparison work identified in every Problem 1 interview. If organizers routinely override the top suggestion, the ranking does not reflect real group preference. Adding the advance-notice dimension tests an insight we recorded directly — that planning ahead significantly increases participation — so the engine can learn to weight lead time rather than only counting overlapping minutes.
+*Justification.* The recommendation engine exists to remove the organizer's manual comparison work identified in every Problem 1 interview. If organizers routinely override the top suggestion, the ranking does not reflect real group preference. Adding the advance-notice dimension tests an insight we recorded directly, that planning ahead significantly increases participation, so the engine can learn to weight lead time rather than only counting overlapping minutes.
 
 ### BQ4
 
@@ -53,28 +53,28 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 **How does the time required for *all* participants to respond to an invitation vary by group size, and at what group size does the median time-to-quorum exceed 24 hours?**
 
-*Justification.* Our interviews described decisions stretching over 48 hours; the whole product promise is collapsing that window. Identifying the group size at which coordination breaks down tells us where to intervene — adjusting reminder cadence, lowering the quorum threshold for auto-lock, or splitting large groups into a core set — and gives us a headline metric to report against the original pain point.
+*Justification.* Our interviews described decisions stretching over 48 hours; the whole product promise is collapsing that window. Identifying the group size at which coordination breaks down tells us where to intervene, adjusting reminder cadence, lowering the quorum threshold for auto-lock, or splitting large groups into a core set and gives us a headline metric to report against the original pain point.
 
 ### BQ6
 
 **At what interval after an invitation is sent are pending participants most likely to respond to a reminder, and what is the marginal response rate of the second and third reminder?**
 
-*Justification.* Notifications are the app's main intrusion into a user's attention, and our research showed students already suffer from high chat notification volume. Knowing when a reminder converts — and when an additional reminder stops converting — lets us send fewer, better-timed nudges. The marginal-rate component protects against the failure mode where the app solves coordination by becoming as noisy as the WhatsApp threads it replaces.
+*Justification.* Notifications are the app's main intrusion into a user's attention, and our research showed students already suffer from high chat notification volume. Knowing when a reminder converts and when an additional reminder stops converting lets us send fewer, better-timed nudges. The marginal-rate component protects against the failure mode where the app solves coordination by becoming as noisy as the WhatsApp threads it replaces.
 
 ---
-## Type 3 — Features Analysis
+## Type 3: Features Analysis
 
 ### BQ7
 
 **At which step do users abandon the activity-creation flow: friend/group selection, time selection, place selection, activity details, or invitation dispatch?**
 
-*Justification.* Activity creation is the longest funnel in the product and the point at which organizer burnout — the pain point named in three separate interviews — would reappear inside our own app. A per-step drop-off profile identifies which screen to simplify, merge or make optional, and distinguishes a data problem (no good slots found) from an interaction problem (the form is too long).
+*Justification.* Activity creation is the longest funnel in the product and the point at which organizer burnout, the pain point named in three separate interviews, would reappear inside our own app. A per-step drop-off profile identifies which screen to simplify, merge or make optional, and distinguishes a data problem (no good slots found) from an interaction problem (the form is too long).
 
 ### BQ8
 
 **Which core coordination functionalities are used least frequently during the process of organizing an activity, and what fraction of activities are completed without ever using them?**
 
-*Justification.* Several MS2 features were selected on the strength of a small interview sample. Measuring which of them are bypassed entirely — and confirming that activities still complete without them — supports an evidence-based decision to redesign, surface more prominently, or remove a feature rather than carrying it as dead weight into later sprints.
+*Justification.* Several MS2 features were selected on the strength of a small interview sample. Measuring which of them are bypassed entirely and confirming that activities still complete without them, supports an evidence-based decision to redesign, surface more prominently, or remove a feature rather than carrying it as dead weight into later sprints.
 
 ### BQ9
 
@@ -86,11 +86,11 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 **What proportion of groups connect at least one external calendar, which provider do they choose, and how does the quality of generated suggestions differ between fully-synced and partially-synced groups?**
 
-*Justification.* Calendar synchronisation is the technical foundation of every other feature, and it is also the feature our persona research flagged as a trust barrier — the Problem 4 interview showed users evaluating data-handling policies before granting access. Measuring adoption per provider alongside the degradation in suggestion quality when a group is only partially synced quantifies the cost of that hesitancy and tells us how much to invest in privacy messaging versus manual-availability fallbacks.
+*Justification.* Calendar synchronisation is the technical foundation of every other feature, and it is also the feature our persona research flagged as a trust barrier, the Problem 4 interview showed users evaluating data-handling policies before granting access. Measuring adoption per provider alongside the degradation in suggestion quality when a group is only partially synced quantifies the cost of that hesitancy and tells us how much to invest in privacy messaging versus manual-availability fallbacks.
 
 ---
 
-## Type 4 — Benefits from Data
+## Type 4: Benefits from Data
 
 ### BQ11
 
@@ -98,19 +98,19 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 *Justification.* Aggregated demand patterns have value beyond our own users. University organisations, student services, campus dining and event planners currently schedule offerings without visibility into when students are actually free and congregating. This is a genuine data product: reported at the level of zone and hour-block with a minimum-count threshold so no individual or small group is identifiable, it can be offered to institutional partners without exposing personal calendars.
 
-**Data sources:** internal Activities DB (confirmed activities, timestamps, coarse location) joined to a **public** campus reference layer — the Universidad de los Andes published building/zone directory and OpenStreetMap campus geometry. No third-party personal data is ingested.
+**Data sources:** internal Activities DB (confirmed activities, timestamps, coarse location) joined to a **public** campus reference layer, the Universidad de los Andes published building/zone directory and OpenStreetMap campus geometry. No third-party personal data is ingested.
 
 ### BQ12
 
 **Which combinations of transport mode and origin zone are associated with the highest rate of last-minute cancellation on confirmed activities?**
 
-*Justification.* Cancellation attributable to travel burden is the most damaging failure in our problem space and the one our users could describe but not quantify. Aggregated across the user base, this produces a picture of which routes and modes make plans fragile in Bogotá — information of direct value to student welfare offices and transport-oriented partners, and internally the evidence base for prioritising the carpool matcher.
+*Justification.* Cancellation attributable to travel burden is the most damaging failure in our problem space and the one our users could describe but not quantify. Aggregated across the user base, this produces a picture of which routes and modes make plans fragile in Bogotá, information of direct value to student welfare offices and transport-oriented partners, and internally the evidence base for prioritising the carpool matcher.
 
 **Data sources:** internal Activities and Interactions DBs (cancellation events, declared transport mode, coarse origin zone) enriched with **publicly available** transit data (TransMilenio / SITP route and schedule feeds). Origins are stored and reported at zone granularity, never as precise coordinates.
 
 ---
 
-## Type 5 — Multiple Purposes
+## Type 5: Multiple Purposes
 
 ### BQ13
 
@@ -122,7 +122,7 @@ Part of the [[Sprint 1: Deliverable]] report.
 
 **How do notification volume and timing jointly affect both invitation response rate and app-uninstall or notification-disable rate?**
 
-*Justification.* This question deliberately puts two opposing objectives in the same frame. Increasing reminders raises short-term response rate — a **UX and feature** win — while the same increase risks the disengagement our interviews described when tools become noisy, which is a **retention and telemetry** concern. Answering both sides together prevents the analytics engine from optimising a local metric at the cost of the product, and produces the notification policy that maximises coordination per unit of user attention spent.
+*Justification.* This question deliberately puts two opposing objectives in the same frame. Increasing reminders raises short-term response rate, a **UX and feature** win, while the same increase risks the disengagement our interviews described when tools become noisy, which is a **retention and telemetry** concern. Answering both sides together prevents the analytics engine from optimising a local metric at the cost of the product, and produces the notification policy that maximises coordination per unit of user attention spent.
 
 ---
 # Visualization – Data Map (VD Map)
@@ -142,10 +142,10 @@ All sources are either generated by ParchApp during normal operation or publicly
 | **DS5** | Interactions DB | Screen views, funnel step events, feature usage, session context | Internal |
 | **DS6** | Notifications DB | Reminder dispatch and delivery timestamps, channel, open and response events, opt-out events | Internal |
 | **DS7** | System Logs DB | Request traces, engine response times, sync errors, network type, device and OS | Internal |
-| **DS8** | Campus reference layer | Building and zone directory, campus geometry | **Public** — Uniandes directory, OpenStreetMap |
-| **DS9** | Transit reference layer | Route, stop and schedule feeds for TransMilenio / SITP | **Public** — open transit data |
+| **DS8** | Campus reference layer | Building and zone directory, campus geometry | **Public**  Uniandes directory, OpenStreetMap |
+| **DS9** | Transit reference layer | Route, stop and schedule feeds for TransMilenio / SITP | **Public** open transit data |
 
-## Mapping — all 14 business questions
+## Mapping all 14 business questions
 
 | BQ | Type | Data sources | Processing / aggregation | Visualization |
 |---|---|---|---|---|
@@ -168,7 +168,7 @@ All sources are either generated by ParchApp during normal operation or publicly
 
 ```mermaid
 flowchart LR
-  subgraph INT["Internal sources — generated by ParchApp"]
+  subgraph INT["Internal sources generated by ParchApp"]
     DS1[DS1 Users and Groups]
     DS2[DS2 Calendar and Availability]
     DS3[DS3 Activities]
@@ -181,7 +181,7 @@ flowchart LR
     DS8[DS8 Campus reference]
     DS9[DS9 Transit reference]
   end
-  subgraph ENG["Analytics engine — processing"]
+  subgraph ENG["Analytics engine: processing"]
     P1[Latency and error aggregation]
     P2[Acceptance and response-rate models]
     P3[Funnel and feature-usage analysis]
@@ -189,11 +189,11 @@ flowchart LR
     P5[Ranking feedback and trade-off analysis]
   end
   subgraph OUT["Business questions"]
-    Q1[BQ1 BQ2 — Telemetry]
-    Q2[BQ3 BQ4 BQ5 BQ6 — UX]
-    Q3[BQ7 BQ8 BQ9 BQ10 — Features]
-    Q4[BQ11 BQ12 — Data benefits]
-    Q5[BQ13 BQ14 — Multiple]
+    Q1[BQ1 BQ2 - Telemetry]
+    Q2[BQ3 BQ4 BQ5 BQ6 - UX]
+    Q3[BQ7 BQ8 BQ9 BQ10 - Features]
+    Q4[BQ11 BQ12 - Data benefits]
+    Q5[BQ13 BQ14 - Multiple]
   end
   DS7 --> P1
   DS2 --> P1
@@ -221,7 +221,7 @@ flowchart LR
 
 ## Privacy constraints on the map
 
-Two constraints apply across every path, and both trace directly to the empathy stage — the Problem 4 interviewee evaluating data-handling policy before granting access, and the Problem 1 finding that students avoid sharing calendars that expose event titles.
+Two constraints apply across every path, and both trace directly to the empathy stage, the Problem 4 interviewee evaluating data-handling policy before granting access, and the Problem 1 finding that students avoid sharing calendars that expose event titles.
 
 - **No event content leaves the device boundary as content.** The Calendar & Availability DB stores free/busy blocks only. Event titles, locations and participants are never persisted, so no BQ can be answered with them.
 - **Aggregate outputs are suppressed below a minimum group count.** BQ11 and BQ12 are reported at zone and hour-block granularity with cells below the threshold withheld, so no individual's movements or plans can be reconstructed from a published view.
