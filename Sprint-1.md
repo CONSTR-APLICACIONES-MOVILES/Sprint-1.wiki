@@ -273,7 +273,8 @@ Camila Torres is a Product Manager at ParchApp who relies on analytics to unders
 ### 5.5 Empathy Map 5
 
 
-![EM](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/EmpathymapTatianaPerez.png)
+![EmphatyMap](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/EmpathymapTatianaPerez.png)
+
 
 ### 5.6 Empathy Map 6
 
