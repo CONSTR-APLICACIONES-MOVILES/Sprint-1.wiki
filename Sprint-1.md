@@ -128,67 +128,79 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 ---
 ## 2. Problem–Alternative–Solution (PAS)
 
-### 2.1 PAS Methodology
+---
 
-### 2.2 PAS 01
-#### Problem
-#### Alternative
-#### Solution
+## PAS Diagrams JUAN DAVID GUZMÁN
 
-### 2.3 PAS 02
-#### Problem
-#### Alternative
-#### Solution
+### Group Event Participant
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| I struggle to find a common free time slot for group activities with my peers. | - I send multiple back-and-forth messages in group chats.<br>- I manually compare everyone's individual static calendars. | An automated scheduling assistant that cross-analyzes member availability and suggests optimal time slots. |
+| I often miss event updates or forget to confirm my attendance on time. | - I rely on manual reminders sent by the organizer.<br>- I scroll through long chat histories to find event details. | An automated notification system with real-time RSVP status tracking and smart push alerts. |
 
-### 2.4 PAS 03
-#### Problem
-#### Alternative
-#### Solution
+## PAS Diagrams Gabriel Polania
 
-### 2.5 PAS 04
-#### Problem
-#### Alternative
-#### Solution
+### Group / Event Organizer
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| Organizers waste significant time chasing down members for event confirmations. | - Manually calling or messaging individual participants repeatedly.<br>- Keeping track of responses using personal notes or spreadsheets. | A centralized dashboard displaying real-time response statuses with automated follow-up nudges. |
+| It is difficult to balance group budget preferences when selecting activity venues. | - Debating price limits across long messaging threads.<br>- Polling members manually using third-party survey forms. | An integrated voting feature with price-range filters and automatic total cost estimates during venue selection. |
 
-### 2.6 PAS 05
-#### Problem
-#### Alternative
-#### Solution
+---
 
-### 2.7 PAS 06
-#### Problem
-#### Alternative
-#### Solution
+## PAS Diagrams Gabriel R. Pinto
 
-### 2.8 PAS 07
-#### Problem
-#### Alternative
-#### Solution
+### Calendar/energy Mismatch
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| A free slot in my calendar does not always mean that I have enough energy, or willingness to participate, so I sometimes accept plans that I later cancel.| - I explain my personal restrictions repeatedly in each group chat.<br>- I create artificial busy blocks in my calendar to prevent others from suggesting inconvenient times. | Privacy-safe availability preferences that consider preferred hours, minimum notice, and maximum travel time when ranking possible activity slots. |
+| I receive tentative invitations from different groups through separate chats, so I may commit to overlapping activities before any of them appears in my calendar.  | - I create provisional calendar events manually for every possible plan.<br>- I search through different chats and compare invitations before responding. | A centralized pending-invitations view that temporarily reserves proposed time slots and warns the user about conflicts before confirming attendance. |
 
-### 2.9 PAS 08
-#### Problem
-#### Alternative
-#### Solution
+---
 
-### 2.10 PAS 09
-#### Problem
-#### Alternative
-#### Solution
+## PAS Diagrams TATIANA PEREZ 
 
-### 2.11 PAS 10
-#### Problem
-#### Alternative
-#### Solution
+### Option 1: Transportation and Inclusion
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| When a venue is chosen, there is no visibility of who can actually reach it, so members without a car or who commute from outside Bogotá are excluded or drop out at the last minute. | - Asking one by one in the chat who has a car and who needs a ride.<br>- Defaulting to a central location even when it is inconvenient for most of the group. | A location view that estimates travel time and transport options per participant and flags members for whom the proposed venue is unreachable, before the activity is confirmed. |
 
-### 2.12 PAS 11
-#### Problem
-#### Alternative
-#### Solution
+### Option 2: Privacy in Schedule Sharing
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| Students avoid sharing their calendar because it exposes personal events they do not want the group to see, so availability stays hidden and coordination stalls. | - Sharing only a vague verbal summary of when they are free.<br>- Sending a screenshot of the calendar with parts cropped or hidden. | A comparison view that syncs the calendar but exposes only free/busy blocks, never event titles, locations or participants. |
 
-### 2.13 PAS 12
-#### Problem
-#### Alternative
-#### Solution
+---
+
+## PAS Diagrams DAVID PEREZ
+### Problem 1: User with Variable Availability
+
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| My schedule changes frequently, making it difficult to keep my availability updated. | - Manually report every change in the group chat.<br>- Check my calendar before each activity. | A dynamic calendar that automatically updates availability and notifies the group about changes. |
+
+### Problem 2: Group Task Management
+
+| Problem | Alternative | Solution |
+| :--- | :--- | :--- |
+| Group tasks are not clearly distributed, causing some responsibilities to be forgotten. | - Assign responsibilities through group chats.<br>- Use external lists or shared documents. | A centralized dashboard for assigning tasks, responsible members, deadlines, and progress status. |
+
+
+### PAS Diagrams JHON VEGA
+
+#### 1. Schedule-Bound Organizer
+
+| Problem | Alternative | Solution |
+|---|---|---|
+| I schedule only the start time of an activity, so transport and preparation time stay invisible until they cause a delay. | - I mentally pad a few extra minutes as a guess.<br>- I just accept arriving late or rushing. | A plan builder that automatically adds estimated travel and prep time around each activity block. |
+| When my own schedule slips, I feel it's entirely my fault, and the group only finds out once I'm already late. | - I message the group apologizing after the fact.<br>- I say nothing and hope no one notices. | An automatic "running behind" status that notifies the group the moment a personal conflict appears. |
+
+#### 2. Stranded Participant
+
+| Problem | Alternative | Solution |
+|---|---|---|
+| When a friend cancels minutes before an activity, I'm left with an empty block I can't use for anything else. | - I accept the lost time.<br>- I text other friends one by one to see who's free. | A one-tap "find a replacement plan" feature that surfaces other available friends within the same freed slot. |
+| My personal calendar keeps me organized, but it doesn't talk to my friends' calendars, so coordination restarts from zero every time. | - I manually re-share my availability in the group chat every time. | A one-time calendar connection that keeps a standing, privacy-safe view of the group's overlapping free time. |
 
 
 ---
