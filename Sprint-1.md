@@ -79,6 +79,7 @@ Instead, monetization occurs mainly after the application has already provided i
 
 The general revenue flow can be represented as:
 
+![Revenue Model](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/RevenueModel.png)
 
 
 ParchApp can show **contextual sponsored activities, venues, and group offers** when users are deciding what to do. Examples include restaurants, cinemas, bowling alleys, sports centers, workshops, and other entertainment venues. Businesses pay for additional visibility or for promoting group-specific offers such as discounts, student packages, or low-demand-hour promotions.
