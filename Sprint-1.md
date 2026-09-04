@@ -324,7 +324,7 @@ For the analytics engine, the application relies on several internal data source
 ## 8. Functional Scenarios
 Each scenario uses the book's framework: **user action**, **system response**, **execution context**. Together they cover the four workflows defined in [[Micro Sprint 3– Defining a solution]] and the four core features selected by dot voting in [[Micro Sprint 02 – Design Thinking]].
 
-## 8.1: Connect a personal calendar during onboarding
+### 8.1: Connect a personal calendar during onboarding
 
 | | |
 |---|---|
@@ -332,7 +332,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system completes the OAuth exchange, imports only free/busy blocks for the next eight weeks, discards event titles, locations and attendee lists at ingestion, displays a confirmation showing the number of blocks imported and the date range covered, and registers a background sync job. |
 | **Execution context** | First launch, on-campus Wi-Fi, user has an active Google account already signed in on the device. The user has been shown the privacy notice stating that event details are never stored. |
 
-## 8.2: Import availability manually when no calendar is connected
+### 8.2: Import availability manually when no calendar is connected
 
 | | |
 |---|---|
@@ -340,7 +340,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system saves the blocks as a recurring availability template, marks the user's availability source as "manual", and immediately makes the user eligible for inclusion in group slot computation. |
 | **Execution context** | Any time after onboarding. The user has explicitly refused provider access, which is a supported path and not an error state. |
 
-## 8.3: Compare schedules with a friend before proposing anything
+### 8.3: Compare schedules with a friend before proposing anything
 
 | | |
 |---|---|
@@ -348,7 +348,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system intersects both users' free/busy blocks and renders a week view in which shared free windows are highlighted and each participant's busy time is shown as an unlabelled coloured band with no title, location or attendee information. The user can page forward and back by week. |
 | **Execution context** | Both users have connected or declared availability; the viewing user has an accepted friend relationship with the other, which is the precondition for any availability visibility. |
 
-## 8.4: Generate ranked common slots for a group
+### 8.4: Generate ranked common slots for a group
 
 | | |
 |---|---|
@@ -356,7 +356,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The availability engine intersects all six calendars, applies each member's declared preferences (preferred hours, minimum notice, maximum travel time), and returns a ranked list of candidate slots. Each candidate shows the number of fully available members and the number with a soft conflict, without revealing what the conflict is. |
 | **Execution context** | Mid-semester weekday, all members synced within the last 24 hours, request issued over mobile data from a campus building. |
 
-## 8.5: Create an activity from a suggested slot
+### 8.5: Create an activity from a suggested slot
 
 | | |
 |---|---|
@@ -364,14 +364,14 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system persists the activity in draft state, resolves the venue against the maps provider to attach travel-time and parking context, generates one invitation per selected participant, dispatches them, and moves the activity to "awaiting responses" while displaying a live response tracker to the organizer. |
 | **Execution context** | Organizer has an active connection; venue is within the Bogotá metropolitan area covered by the maps provider. |
 
-## 8.6: Respond to an invitation
+### 8.6: Respond to an invitation
 
 | | |
 |---|---|
 | **User action** | An invited participant opens the push notification and taps "Join" (or "Can't make it") on the invitation card. |
 | **System response** | The system records the response with a timestamp, updates the organizer's tracker and every participant's activity view in near real time, provisionally reserves the slot in the participant's ParchApp availability on acceptance, and cancels any pending reminders for that participant. |
 | **Execution context** | Participant is off campus on mobile data, responding from the lock-screen notification without opening the app to a specific screen. |
-## 8.7: Automatic confirmation on reaching quorum
+### 8.7: Automatic confirmation on reaching quorum
 
 | | |
 |---|---|
@@ -379,7 +379,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system transitions the activity from "awaiting responses" to "confirmed", locks the date, time and location against further modification, writes the confirmed block into every attending participant's availability, and notifies all members, including those who declined, that the plan is final. |
 | **Execution context** | Quorum threshold was set at group creation. This transition occurs without any organizer action, which is the behaviour selected by dot voting in MS2 to eliminate decision paralysis. |
 
-## 8.8: Re-propose after failing to reach quorum
+### 8.8: Re-propose after failing to reach quorum
 
 | | |
 |---|---|
@@ -387,7 +387,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system re-runs the availability engine excluding the rejected slot, presents the next-ranked alternatives annotated with which members were unavailable last time, and on selection dispatches a new invitation round that preserves the responses already given by members whose availability has not changed. |
 | **Execution context** | At least one participant declined or the response deadline elapsed. Second and subsequent rounds are capped to prevent the repeated-rescheduling loop identified in the Problem 1 interviews. |
 
-## 8.9: Consult travel time and parking before confirming
+### 8.9: Consult travel time and parking before confirming
 
 | | |
 |---|---|
@@ -395,7 +395,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system queries the maps provider and displays, for that participant's declared origin zone, the estimated travel time by their preferred transport mode, the available alternatives, and parking availability and price near the venue. Estimates are shown per participant, not shared with the group. |
 | **Execution context** | Participant commutes from outside central Bogotá; the query runs at request time rather than at invitation dispatch so estimates stay current. |
 
-## 8.10: Receive a reminder for a pending response
+### 8.10: Receive a reminder for a pending response
 
 | | |
 |---|---|
@@ -403,7 +403,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system sends a single push reminder containing the activity summary and inline Join / Can't-make-it actions, suppresses further reminders for that participant if the reminder cap is reached, and records dispatch, delivery and outcome for the notification analytics. |
 | **Execution context** | Reminder cadence derives from the analysis in BQ6; the participant may have notifications batched or the device in do-not-disturb, in which case the reminder queues rather than being dropped. |
 
-## 8.11: Warn about a conflicting pending invitation
+### 8.11: Warn about a conflicting pending invitation
 
 | | |
 |---|---|
@@ -411,7 +411,7 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 | **System response** | The system displays a conflict warning naming the overlapping ParchApp activity and its time, offers the choice to decline, to accept and release the earlier provisional hold, or to defer, and blocks silent double-booking. |
 | **Execution context** | Multiple groups are proposing plans in the same week, the situation described in Gabriel Pinto's PAS on overlapping tentative invitations. |
 
-## 8.12: Assign and track a task on the shared activity board
+### 8.12: Assign and track a task on the shared activity board
 
 | | |
 |---|---|
