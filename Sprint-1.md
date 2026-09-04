@@ -231,6 +231,7 @@ Mariana represents a university student with a demanding academic schedule who v
 #### Persona Description
 
 Camila Torres is a Product Manager at ParchApp who relies on analytics to understand how users interact with the platform. Her main challenge is identifying the reasons behind last-minute cancellations and determining whether the app is effectively improving group coordination. She needs access to clear, updated, and anonymized data about confirmation rates, attendance, feature engagement, and coordination time. This allows her to make evidence-based product decisions, prioritize valuable features, and improve the experience for students while protecting their privacy.
+
 ---
 
 ## 5. Empathy Maps
