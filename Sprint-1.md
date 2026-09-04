@@ -284,9 +284,6 @@ Mariana represents a university student with a demanding academic schedule who v
 
 The following Business Questions (BQs) define the information and knowledge that can be obtained from ParchApp's data through an analytics engine. Each question was formulated according to its intended purpose, considering technical performance, direct user experience improvement, feature analysis, potential benefits from data, and questions that combine multiple purposes.
 
-## Business Questions
-
-The following Business Questions (BQs) define the information and knowledge that can be obtained from the application's data through an analytics engine. Each question was formulated according to its intended purpose, considering technical performance, direct user experience improvement, feature analysis, potential benefits from data, and questions that combine multiple purposes.
 
 | ID | Type | Business Question | Justification |
 |---|---|---|---|
