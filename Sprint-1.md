@@ -235,6 +235,7 @@ Mariana represents a university student with a demanding academic schedule who v
 ## 5. Empathy Maps
 
 ### 5.1 Empathy Map 1
+[https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/Empathy_Map_Jhon_Vega_Updated.png]
 #### Thinks
 #### Sees
 #### Feels
