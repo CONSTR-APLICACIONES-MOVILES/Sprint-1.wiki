@@ -535,20 +535,3 @@ Each scenario uses the book's framework: **scenario name**, **quality attributes
 
 ---
 
-## 10. Design Process & Traceability
-
-### 10.1 Research Process
-
-### 10.2 From Observations to Insights
-
-### 10.3 From Insights to Design Opportunities
-
-### 10.4 Ideation Process
-
-### 10.5 Innovation vs. Difficulty Matrix
-
-### 10.6 Dot Voting & Final Selection
-
-### 10.7 From Selected Ideas to Solution Features
-
-### 10.8 Artifact Traceability
