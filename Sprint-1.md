@@ -26,7 +26,7 @@ Therefore, the selected problem is defined as:
 
 ---
 
-## 1.2 Proposed Solution — ParchApp
+## 1.2 Proposed Solution  ParchApp
 
 **ParchApp** is a mobile application designed to reduce the effort and uncertainty involved in coordinating group activities among university students.
 
@@ -304,7 +304,7 @@ The following Business Questions (BQs) define the information and knowledge that
 
 ---
 
-## 7. Visualization–Data Map
+## 7. Visualization Data Map
 
 
 To define how the application's analytics engine will transform collected data into meaningful information, we will use a Visualization–Data Map.This technique allows us to connect each Business Question with the data required to answer it, the necessary processing or aggregation, and the way the resulting information will be presented.
