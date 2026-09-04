@@ -1,4 +1,4 @@
-# Sprint 1 – Final Deliverable
+
 
 ## 1. Problem, Solution & Business Context
 
