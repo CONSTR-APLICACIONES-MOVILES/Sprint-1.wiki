@@ -300,18 +300,16 @@ The following Business Questions (BQs) define the information and knowledge that
 | **BQ11** | **Type 4 – Benefits from Data** | Which time periods and campus areas concentrate the highest number of confirmed student activities? | Aggregated and anonymized activity patterns could provide useful information to universities, student organizations, and nearby businesses when deciding when and where to provide activities, services, or promotions. |
 | **BQ12** | **Type 4 – Benefits from Data** | Which combinations of activity category, group size, and time period concentrate the highest number of confirmed activities? | Aggregated demand patterns could help restaurants, activity providers, student organizations, and other partners understand what types of plans student groups organize, when they organize them, and the typical size of those groups. |
 | **BQ13** | **Type 5 – Multiple Purposes** | Which recommended time slots achieve the highest confirmation rate, and how can these patterns be used to improve future time recommendations for similar groups? | This question combines direct user experience improvement and feature analysis. Better historical knowledge can improve future recommendations while also measuring the effectiveness of the recommendation engine. |
-| **BQ14** | **Type 5 – Multiple Purposes** | How does using Compare Availability before creating an activity affect both the time required to reach confirmation and the likelihood that the same group organizes another activity through ParchApp? | This question simultaneously evaluates the effectiveness of a core feature, the user's coordination experience, and continued product use. It helps determine whether Compare Availability not only helps groups confirm plans faster but also creates enough value for them to return to ParchApp. |
+| **BQ14** | **Type 5 – Multiple Purposes** | Which reminder strategy leads groups to confirm activities faster while requiring the fewest notifications, and how does this vary by group size? | This question combines direct user experience improvement and feature analysis. It helps ParchApp identify reminder strategies that reduce the time needed to confirm an activity while avoiding unnecessary notifications. The result can improve the user experience by making reminders less intrusive and can also help the development team evaluate and refine the notification feature according to group size. |
 
 ---
 
 ## 7. Visualization–Data Map
 
-### 7.1 Data Sources
 
-### 7.2 Visualization–Data Map
+To define how the application's analytics engine will transform collected data into meaningful information, we will use a Visualization–Data Map.This technique allows us to connect each Business Question with the data required to answer it, the necessary processing or aggregation, and the way the resulting information will be presented.
 
-### 7.3 VD Map Description
-
+For the analytics engine, the application relies on several internal data sources that capture the information generated during normal use. These include the **Users/Groups DB**, which stores user and group information; the **Calendar & Availability DB**, which contains users' free and busy periods; the **Activities DB**, which records created activities, invitations, responses, locations, and confirmation status; the **Recommendations DB**, which stores suggested time slots and final selections; the **Interactions DB**, which tracks how users interact with the main features; the **Notifications DB**, which records reminders, notification timestamps, delivery status, and user responses after notifications; and the **System Logs DB**, which contains technical information such as requests, response times, and errors. Together, these databases provide the raw data required to answer the proposed Business Questions.
 
 ---
 
