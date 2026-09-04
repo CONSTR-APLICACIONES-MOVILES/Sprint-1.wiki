@@ -222,7 +222,7 @@ Tomas usually receives invitations rather than creating plans himself, his main 
 Mariana represents a university student with a demanding academic schedule who values spending time with friends but must constantly balance social activities with classes. She needs group coordination to require less effort, provide enough context in advance, and help her make confident participation decisions without sacrificing important responsibilities.
 
 ### 4.3 Prospective Persona 3
-#### Persona Artifact
+![Persona 3](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/personaRestaurant.png)
 #### Persona Description
 
 ### 4.4 Analytics Persona
