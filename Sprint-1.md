@@ -217,12 +217,22 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 ## 4. Personas
 
 ### 4.1 Prospective Persona 1
-#### Persona Artifact
+
+
+![Revenue Model](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona1.png)
+
 #### Persona Description
 
+Tomas usually receives invitations rather than creating plans himself, his main challenge is deciding whether he can realistically commit without creating conflicts with his schedule or disappointing the group later. He needs clear information about time, location, transportation, and plan status so he can respond quickly, avoid unnecessary coordination effort, and participate without losing control over his own time.
+
 ### 4.2 Prospective Persona 2
-#### Persona Artifact
+
+
+![Revenue Model](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona2.png)
+
 #### Persona Description
+
+Mariana represents a university student with a demanding academic schedule who values spending time with friends but must constantly balance social activities with classes. She needs group coordination to require less effort, provide enough context in advance, and help her make confident participation decisions without sacrificing important responsibilities.
 
 ### 4.3 Prospective Persona 3
 #### Persona Artifact
