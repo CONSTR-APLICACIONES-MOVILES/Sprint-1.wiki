@@ -224,6 +224,7 @@ Mariana represents a university student with a demanding academic schedule who v
 ### 4.3 Prospective Persona 3
 ![Persona 3](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/personaRestaurant.png)
 #### Persona Description
+Rafael represents the business side of ParchApp's B2B2C model. He is not a user of the coordination features; he is the partner who pays for visibility when groups are deciding where to go.
 
 ### 4.4 Analytics Persona
 ![Persona 4](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/PersonaAnalitica.png)
