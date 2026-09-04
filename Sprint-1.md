@@ -423,90 +423,114 @@ Each scenario uses the book's framework: **user action**, **system response**, *
 ---
 
 ## 9. Quality Scenarios
+Each scenario uses the book's framework: **scenario name**, **quality attributes**, **app status and context**, **changes in the context**, **system reaction**.
 
-### 9.1 Quality Scenario 01
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.1: Slot computation under load
 
-### 9.2 Quality Scenario 02
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Performance, scalability |
+| **App status and context** | Organizer requests suggested slots for a group of 8, each with a densely populated eight-week calendar, during the 18:00–20:00 peak. |
+| **Changes in the context** | Concurrent requests rise to 500 per minute across the user base as the evening planning peak begins. |
+| **System reaction** | The engine returns ranked slots within 2 s at the 95th percentile. Beyond that budget it serves the last cached intersection for the group, flags it as "computed N minutes ago", and completes the fresh computation in the background, updating the view when ready. It never blocks the UI thread. |
 
-### 9.3 Quality Scenario 03
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.2: Eventual connectivity while commuting
 
-### 9.4 Quality Scenario 04
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Availability, reliability, offline operation |
+| **App status and context** | A participant opens ParchApp on TransMilenio to check a confirmed activity and respond to a second invitation. |
+| **Changes in the context** | The device loses network coverage entirely for four minutes inside a station, then reconnects on a weak mobile signal. |
+| **System reaction** | Cached activities, invitations and availability render from local storage with an "offline" indicator. The response the user taps is queued locally with its original timestamp, and on reconnection is transmitted and reconciled server-side using that timestamp, so a response made offline is not treated as late. No user-visible error is shown for the outage itself. |
+## 9.3: Calendar provider outage
 
-### 9.5 Quality Scenario 05
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Fault tolerance, interoperability, graceful degradation |
+| **App status and context** | Background sync runs on schedule against Google Calendar and Outlook for all connected users. |
+| **Changes in the context** | The Google Calendar API begins returning 5xx errors and continues for two hours. |
+| **System reaction** | The sync client applies exponential backoff with jitter rather than retrying tightly. Affected users' availability is served from the last successful snapshot, labelled with its age. If the snapshot exceeds 48 hours, affected members are marked "availability stale" in slot computation and their blocks are treated as soft rather than hard constraints. Outlook users are unaffected. The failure is recorded against BQ2. |
 
-### 9.6 Quality Scenario 06
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.4: Energy consumption during background sync
 
-### 9.7 Quality Scenario 07
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Energy efficiency, resource management |
+| **App status and context** | The app is backgrounded on a participant's phone during a full academic day with the screen mostly off. |
+| **Changes in the context** | Battery level falls below 20% and the operating system enters low-power mode. |
+| **System reaction** | Sync frequency drops from every 30 minutes to opportunistic sync only when charging, on unmetered Wi-Fi, or when the app is foregrounded. Location-derived travel estimates are suspended. Push notification delivery is unaffected, since a missed invitation is a worse outcome for the user than a marginal battery cost. |
 
-### 9.8 Quality Scenario 08
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.5: Privacy of calendar contents
 
-### 9.9 Quality Scenario 09
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Confidentiality, privacy by design |
+| **App status and context** | A user has synced a personal calendar containing private events, and is comparing schedules with a group. |
+| **Changes in the context** | Another group member opens the comparison view, and separately an analytics query is issued against the availability store. |
+| **System reaction** | The comparison view renders only unlabelled busy bands; no title, location, attendee or description is retrievable through any client API, because none is persisted, the ingestion pipeline discards them before write. The analytics store receives free/busy intervals only. Attempting to query event content returns no such field, rather than an empty or redacted value. |
 
-### 9.10 Quality Scenario 10
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.6: Local storage growth and cache eviction
 
-### 9.11 Quality Scenario 11
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+| | |
+|---|---|
+| **Quality attributes** | Resource management, performance |
+| **App status and context** | A heavy user has six months of activity history, cached avatars and map tiles held on a device with limited free storage. |
+| **Changes in the context** | Device free space drops below 500 MB and the OS signals storage pressure. |
+| **System reaction** | The cache manager evicts in a fixed priority order or map tiles, then avatars, then activity history older than 60 days while pinning upcoming activities, pending invitations and the current availability snapshot, which must remain available offline. Evicted history is re-fetchable on demand. Total on-device footprint stays under a declared ceiling. |
 
-### 9.12 Quality Scenario 12
-#### Scenario Name
-#### Quality Attribute
-#### App Status and Context
-#### Change in Context
-#### System Reaction
+## 9.7: Concurrent responses on the quorum boundary
+
+| | |
+|---|---|
+| **Quality attributes** | Data consistency, correctness under concurrency |
+| **App status and context** | An activity requires four acceptances and currently has three. |
+| **Changes in the context** | Two participants tap "Join" within the same 100 ms window from different devices. |
+| **System reaction** | Quorum evaluation and the confirmed-state transition execute inside a single atomic operation. Exactly one transition to "confirmed" occurs, exactly one confirmation notification is dispatched per member, and both responses are recorded. No duplicate calendar block is written to any participant's availability. |
+
+## 9.8: Notification volume and user attention
+
+| | |
+|---|---|
+| **Quality attributes** | Usability, user retention |
+| **App status and context** | A student belongs to five active groups, each coordinating a plan in the same week. |
+| **Changes in the context** | Invitations, reminders and confirmations from all five groups would otherwise generate more than fifteen pushes in a single day. |
+| **System reaction** | The notification service coalesces non-urgent items into a single digest per time window, enforces a daily per-user cap, and exempts only time-critical events (an activity confirming or being cancelled within the next two hours). The user can mute a group without leaving it. Opt-out events are recorded against BQ14. |
+
+## 9.9: Maps provider latency
+
+| | |
+|---|---|
+| **Quality attributes** | Responsiveness, graceful degradation |
+| **App status and context** | A participant opens the travel-time and parking view for a venue before deciding whether to attend. |
+| **Changes in the context** | The maps provider responds slowly, exceeding 3 s. |
+| **System reaction** | The activity card renders immediately with the venue name and address; travel and parking data load progressively into placeholder rows. If the provider does not respond within 8 s, the view shows a straight-line distance estimate and a retry control instead of a spinner, and the user can still accept or decline without the estimate. Transport data never gates the response action. |
+
+## 9.10: Scaling to campus-wide adoption
+
+| | |
+|---|---|
+| **Quality attributes** | Scalability, modifiability |
+| **App status and context** | The pilot runs with roughly 500 users across one faculty. |
+| **Changes in the context** | Adoption grows to 15,000 users across the university within one semester, with activity volume growing faster than user count as group sizes rise. |
+| **System reaction** | Slot computation scales horizontally because intersections are computed per group and are independent; group availability snapshots are cached with invalidation driven by sync events rather than a fixed timer. The analytics pipeline runs on aggregated batches rather than per request. The p95 latency budget in BQ1 holds without a change to the client. |
+
+## 9.11: Authentication and session integrity
+
+| | |
+|---|---|
+| **Quality attributes** | Security, integrity |
+| **App status and context** | A user is signed in on a personal phone with an active session and stored provider refresh tokens. |
+| **Changes in the context** | The device is lost, and the user signs in on a replacement device and revokes the old session. |
+| **System reaction** | Provider tokens are held in the platform keystore, never in application-readable storage or logs. Session revocation invalidates the old device's tokens server-side on its next request, and the old device retains no readable availability cache after revocation. Calendar access can be withdrawn independently of the ParchApp account, and withdrawing it deletes the stored free/busy snapshot. |
+
+## 9.12: Responsiveness of the availability grid on low-end devices
+
+| | |
+|---|---|
+| **Quality attributes** | Usability, performance, multithreading |
+| **App status and context** | A user on an entry-level Android device opens the group comparison view for six participants across a four-week range. |
+| **Changes in the context** | The user scrolls rapidly through weeks while a background sync is writing new blocks to local storage. |
+| **System reaction** | Intersection and rendering work runs off the main thread; the grid maintains smooth scrolling with no dropped-frame stutter perceptible to the user. Newly synced blocks are applied at a scroll-idle boundary rather than mid-gesture, so content does not shift under the user's finger. The view remains interactive throughout, it is never replaced by a blocking loading state. |
 
 
 ---
