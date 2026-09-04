@@ -228,7 +228,7 @@ Rafael represents the business side of ParchApp's B2B2C model. He is not a user 
 
 
 ### 4.4 Prospective Persona 4
-## Persona 1: Laura
+
 ![Persona 4](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/persona1.png)
 
 #### Persona Description
