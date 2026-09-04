@@ -242,6 +242,12 @@ Camila Torres is a Product Manager at ParchApp who relies on analytics to unders
 #### Related Problems
 
 ### 5.2 Empathy Map 2
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapJuanDavid.png" alt="Empathy Map 1">
+
+</div>
+
 #### Thinks
 #### Sees
 #### Feels
@@ -249,6 +255,11 @@ Camila Torres is a Product Manager at ParchApp who relies on analytics to unders
 #### Related Problems
 
 ### 5.3 Empathy Map 3
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/Empathy%20map%20gabriel%20polania.png" alt="Empathy Map 2">
+
+</div>
 #### Thinks
 #### Sees
 #### Feels
@@ -256,13 +267,29 @@ Camila Torres is a Product Manager at ParchApp who relies on analytics to unders
 #### Related Problems
 
 ### 5.4 Empathy Map 4
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapDavidPer.png" alt="Empathy Map 3">
+
+</div>
 #### Thinks
 #### Sees
 #### Feels
 #### Does
 #### Related Problems
 
+### 5.5 Empathy Map 5
+<div align="left">
 
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS3/images/EmpathymapTatianaPerez.png" alt="Empathy Map 5">
+
+</div>
+### 5.6 Empathy Map 6
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS3/images/EmpathyMapGabrielPinto.png" alt="Empathy Map 6">
+
+</div>
 ---
 
 ## 6. Business Questions
