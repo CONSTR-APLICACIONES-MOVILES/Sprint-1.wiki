@@ -87,14 +87,14 @@ ParchApp can show **contextual sponsored activities, venues, and group offers** 
 Sponsored results would always be clearly identified and only shown when they are relevant to the group's selected time, location, and activity preferences.
 
 
-ParchApp could also provide an **Activity Marketplace** where businesses, universities, and student organizations publish activities relevant to student groups. Examples include cultural events, sports activities, workshops, student events, and recreational experiences. Partners could pay through promoted listings, sponsored campaigns, or commissions on registrations and bookings.
+ParchApp could also provide an Activity Marketplace where businesses, universities, and student organizations publish activities relevant to student groups. Examples include cultural events, sports activities, workshops, student events, and recreational experiences. Partners could pay through promoted listings, sponsored campaigns, or commissions on registrations and bookings.
 
 ---
 
 
 ### Privacy and Monetization
 
-Although user data could theoretically become another source of revenue, ParchApp does **not** base its revenue model on selling individual calendar or behavioral information.
+Although user data could theoretically become another source of revenue, ParchApp does not base its revenue model on selling individual calendar or behavioral information.
 
 This decision is directly related to the nature of the application. ParchApp requires users to trust the platform with information related to their availability, groups, and potentially transportation context.
 
@@ -113,9 +113,9 @@ Therefore:
 
 ### Successfully Confirmed Group Activities per Month
 
-ParchApp's **North Star Metric (NSM)** is the number of group activities that successfully reach a confirmed state through the platform each month.
+ParchApp's North Star Metric (NSM) is the number of group activities that successfully reach a confirmed state through the platform each month.
 
-This metric represents the core value delivered by ParchApp: helping a group move from **coordination and uncertainty to an actual agreed plan**.
+This metric represents the core value delivered by ParchApp: helping a group move from coordination and uncertainty to an actual agreed plan.
 
 
 ### Key Input Metrics
