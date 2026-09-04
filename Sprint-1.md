@@ -229,6 +229,7 @@ Mariana represents a university student with a demanding academic schedule who v
 #### Persona Artifact
 #### Persona Description
 
+![Persona 4](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/PersonaAnalitica.png)
 
 ---
 
