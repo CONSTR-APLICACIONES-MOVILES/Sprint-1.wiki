@@ -219,7 +219,7 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 ### 4.1 Prospective Persona 1
 
 
-![Revenue Model](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona1.png)
+![Persona 1](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona1.png)
 
 #### Persona Description
 
@@ -228,7 +228,7 @@ Tomas usually receives invitations rather than creating plans himself, his main 
 ### 4.2 Prospective Persona 2
 
 
-![Revenue Model](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona2.png)
+![Persona 2](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/Persona2.png)
 
 #### Persona Description
 
@@ -311,6 +311,7 @@ To define how the application's analytics engine will transform collected data i
 
 For the analytics engine, the application relies on several internal data sources that capture the information generated during normal use. These include the **Users/Groups DB**, which stores user and group information; the **Calendar & Availability DB**, which contains users' free and busy periods; the **Activities DB**, which records created activities, invitations, responses, locations, and confirmation status; the **Recommendations DB**, which stores suggested time slots and final selections; the **Interactions DB**, which tracks how users interact with the main features; the **Notifications DB**, which records reminders, notification timestamps, delivery status, and user responses after notifications; and the **System Logs DB**, which contains technical information such as requests, response times, and errors. Together, these databases provide the raw data required to answer the proposed Business Questions.
 
+![VDM](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/VDM.png)
 ---
 
 ## 8. Functional Scenarios
