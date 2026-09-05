@@ -193,7 +193,7 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 
 ## 3. Context Canvas
 
-![context](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/ContextCanva.jpg)
+![context](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/Evidence/canvac.jpg)
 
 
 ### Context Canvas Description
