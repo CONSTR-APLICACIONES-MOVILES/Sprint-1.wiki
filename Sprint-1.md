@@ -41,7 +41,7 @@ The resulting solution combines several interconnected capabilities.
 | Capability | Purpose |
 |---|---|
 | **Friend and Group Management** | Allows users to create and maintain groups instead of rebuilding participant lists for every activity. |
-| **Privacy-Preserving Calendar Integration** | Uses schedule availability while limiting unnecessary exposure of personal calendar information. |
+| **Privacy-Preserving Calendar Integration** | Uses schedule availability while limiting unnecessary exposure of personal calendar information.|
 | **Availability Engine** | Compares participants' schedules and detects overlapping free periods. |
 | **Recommended Time Slots** | Ranks suitable alternatives according to participant availability and relevant scheduling information. |
 | **Activity Creation** | Allows users to create proposals including date, time, location, participants, and activity details. |
