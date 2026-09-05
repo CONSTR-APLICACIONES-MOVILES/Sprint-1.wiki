@@ -198,6 +198,18 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 
 ### Context Canvas Description
 
+The Context Canvas places ParchApp in the environment where it will actually be used
+and connects the four personas from section 4 with the features, external services and
+backend components they depend on. Building it made three constraints explicit that now
+shape the design. First, the app cannot assume a stable connection or a long session,
+because students use it while travelling and between classes, so availability, upcoming
+activities and pending invitations are kept on the device and push notifications become
+the main channel. Second, availability has to be exchanged as free and busy blocks only,
+which is what allows the app to compare timetables without exposing what the events are.
+Third, the app depends on external services it does not control, such as Google Calendar,
+Outlook, the university portal and Google Maps, so it has to keep working when a
+permission is refused, a quota is reached or a provider is unavailable. These conditions
+are the ones addressed by the quality scenarios in section 9.
 
 ---
 
