@@ -127,7 +127,6 @@ This metric represents the core value delivered by ParchApp: helping a group mov
 
 ---
 ## 2. Problem–Alternative–Solution (PAS)
-
 ---
 
 ### Group Event Participant
