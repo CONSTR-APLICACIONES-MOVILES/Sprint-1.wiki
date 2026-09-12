@@ -162,80 +162,6 @@ The product does not rely heavily on decorative imagery because the central expe
 
 ## 5. UI Prototype & UX Flow Overview
 
-The following UX flow represents the **core structure of ParchApp**. It connects the main product components and shows how the user moves from authentication to the central coordination experience and then to the different functional areas of the application.
-
-The prototype was organized around this flow because the value proposition of ParchApp is not delivered by a single screen or feature. Instead, it emerges from the interaction between several connected components: account access, a central dashboard, schedule comparison, groups, alerts, profile management, and activity discovery.
-
-![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX%20parchapp.png)
-
-The navigation model can be understood in three main levels:
-
-1. **Authentication and onboarding**
-2. **Home dashboard as the central coordination hub**
-3. **Connected functional sections accessible from the dashboard and bottom navigation**
-
-Together, these components support the main value proposition of ParchApp: reducing the effort and uncertainty involved in coordinating activities with other people.
-
----
-
-## 6. Navigation Patterns
-
-### 6.1 Persistent Bottom Navigation Bar
-
-In accordance with streamlined mobile ergonomics, ParchApp employs an uncluttered **3-destination bottom navigation bar** utilizing native SVG vector geometry (0 raster icons). Alerts are centralized through the persistent notification bell, and History is provided as a per-group activity archive.
-
-```
-┌────────────────────────────────────────────────────────┐
-│                      ParchApp                          │
-│                                                        │
-│                    [Active View]                       │
-│                                                        │
-├────────────────────────────────────────────────────────┤
-│     [  Home]        [    Groups]       [    Schedule]  │
-└────────────────────────────────────────────────────────┘
-```
-
-1. **Home (⌂):** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
-2. **Groups:** Directory of enrolled academic study pods and social circles, with active counts, member tags, and direct chat/schedule shortcuts.
-3. **Schedule:** Interactive multi-friend timeline comparator, duration filter chips, privacy-masked schedule overlays, and modular common free slot detection.
-
-### 6.2 Persistent Top App Bar Utilities
-
-- **Brand Emblem & Wordmark:** Official ParchApp 3-layer overlapping rounded calendar mark with high-contrast typography.
-- **Search Icon Button:** Quick trigger for global activity and peer discovery.
-- **Notification Bell:** Real-time badge indicator for invite requests, status updates, and group RSVP alerts.
-- **User Profile Avatar:** Instant access to university credential settings, schedule privacy rules, and availability status selectors.
-
-### 6.3 Navigation Structure
-
-```
-New user ──► Create account (Google OAuth | email)
-Registered user ──► Sign in (recognized profile fast-path)
-        └──► Home Dashboard ──► Groups | Schedule | Alerts | Profile | Search
-```
-
----
-
-## 7. Key Screen Registry & Functional Specifications
-
-| Screen ID | Screen Title | Device | Key Functional Requirements & Layout Behavior |
-|---|---|---|---|
-| **SCR-01** | **Welcome & Onboarding** | Mobile (390px) | ParchApp brand emblem, value message ("Find the time you share."), "Continue with Google" account chip selector, email registration fallback, "I already have an account" sign-in path, single-tap entry. |
-| **SCR-02** | **Create Account & Registration** | Mobile (390px) | Full Name, University Email (`@*.edu`), Password, Confirm Password, primary full-width "Continue" CTA (`#0047BA`), inline link to Sign In. Unconstrained vertical scroll (`overflow-y: auto`). |
-| **SCR-03** | **Sign In / Returning User** | Mobile (390px) | Credential input, show/hide password toggle, validation errors inline, direct toggle to registration. |
-| **SCR-04** | **Home Dashboard** | Mobile (390px) | User greeting, Quick Status widget ("Available now", "In Library", "In Class"), "Invite Friends to Sync" card (`parchapp.me/u/...`), Today's Plans stack with confirmation progress, Active Groups carousel, "+ New Activity" FAB, sticky 3-destination bottom bar. |
-| **SCR-05** | **Schedule & Multi-Friend Comparator** | Mobile (390px) | Friend selector pills (`Me`, `Sarah`, `Marcus`), Duration filter row (30m, 45m, 1h, 1.5h, 2h, Custom), scrollable Custom Duration bottom sheet, privacy-masked timeline (friends' events as anonymized `Busy`), emerald green `Common Free` blocks, sticky summary drawer ("4 common slots found"). |
-| **SCR-06** | **Study Session Details** | Mobile (390px) | Subject tag, exam date indicator, campus location card (Central Library 3rd Floor Room 3B), route walking estimator (3 min walk), Eduroam Wi-Fi status, 4 power plugs, interactive study topics checklist (`PENDING` ⇄ `COMPLETED ✓`), live participant roster with attendance statuses (`Confirmed`, `Pending`, `Can't attend`), "Modify Session" & "Cancel Session" action footer. |
-| **SCR-07** | **Group Details ("Friday Plans")** | Desktop/Tablet & Mobile | Featured upcoming plan card with 66% dual-color progress bar, member directory with semester/major tags, historical activity archive ("Afternoon Coffee & Study", "Blitz Soccer Tournament"), "+ Create Activity" bottom trigger. |
-| **SCR-08** | **Activity Created & Confirmed** | Mobile (390px) | Celebratory confirmation state, calendar sync acknowledgement, invite dispatch feedback, "View in Schedule" primary CTA, "Back to Home" secondary shortcut. |
-| **SCR-09** | **Search & Discover** | Mobile (390px) | Interactive category pills (`All`, `Study Groups`, `Workshops`, `Sports & Recreation`, `Campus Hangouts`), live instant search input, event cards with direct `Join Session`, `RSVP`, and peer `Connect` triggers. |
-| **SCR-10** | **Availability Status Modal** | Mobile / Bottom Sheet | Status options: "Available now" (emerald), "In class / Lab" (amber), "In library / Silent" (purple), "Busy / Do not disturb" (rose), "Commuting" (blue). Duration expiration presets (1h, until 6 PM, until tomorrow). |
-
----
-
-## UI Prototype
-
-## UX Flow Overview
 
 
 The following UX flow represents the *core structure of ParchApp*. It connects the main product components and shows how the user moves from authentication to the central coordination experience and then to the different functional areas of the application.
@@ -587,6 +513,65 @@ This allows the application to represent a more realistic coordination context.
 
 The strongest UX flow in the prototype is the transition from schedule comparison to activity creation.
 ---
+
+---
+
+## 6. Navigation Patterns
+
+### 6.1 Persistent Bottom Navigation Bar
+
+In accordance with streamlined mobile ergonomics, ParchApp employs an uncluttered **3-destination bottom navigation bar** utilizing native SVG vector geometry (0 raster icons). Alerts are centralized through the persistent notification bell, and History is provided as a per-group activity archive.
+
+```
+┌────────────────────────────────────────────────────────┐
+│                      ParchApp                          │
+│                                                        │
+│                    [Active View]                       │
+│                                                        │
+├────────────────────────────────────────────────────────┤
+│     [  Home]        [    Groups]       [    Schedule]  │
+└────────────────────────────────────────────────────────┘
+```
+
+1. **Home (⌂):** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
+2. **Groups:** Directory of enrolled academic study pods and social circles, with active counts, member tags, and direct chat/schedule shortcuts.
+3. **Schedule:** Interactive multi-friend timeline comparator, duration filter chips, privacy-masked schedule overlays, and modular common free slot detection.
+
+### 6.2 Persistent Top App Bar Utilities
+
+- **Brand Emblem & Wordmark:** Official ParchApp 3-layer overlapping rounded calendar mark with high-contrast typography.
+- **Search Icon Button:** Quick trigger for global activity and peer discovery.
+- **Notification Bell:** Real-time badge indicator for invite requests, status updates, and group RSVP alerts.
+- **User Profile Avatar:** Instant access to university credential settings, schedule privacy rules, and availability status selectors.
+
+### 6.3 Navigation Structure
+
+```
+New user ──► Create account (Google OAuth | email)
+Registered user ──► Sign in (recognized profile fast-path)
+        └──► Home Dashboard ──► Groups | Schedule | Alerts | Profile | Search
+```
+
+---
+
+## 7. Key Screen Registry & Functional Specifications
+
+| Screen ID | Screen Title | Device | Key Functional Requirements & Layout Behavior |
+|---|---|---|---|
+| **SCR-01** | **Welcome & Onboarding** | Mobile (390px) | ParchApp brand emblem, value message ("Find the time you share."), "Continue with Google" account chip selector, email registration fallback, "I already have an account" sign-in path, single-tap entry. |
+| **SCR-02** | **Create Account & Registration** | Mobile (390px) | Full Name, University Email (`@*.edu`), Password, Confirm Password, primary full-width "Continue" CTA (`#0047BA`), inline link to Sign In. Unconstrained vertical scroll (`overflow-y: auto`). |
+| **SCR-03** | **Sign In / Returning User** | Mobile (390px) | Credential input, show/hide password toggle, validation errors inline, direct toggle to registration. |
+| **SCR-04** | **Home Dashboard** | Mobile (390px) | User greeting, Quick Status widget ("Available now", "In Library", "In Class"), "Invite Friends to Sync" card (`parchapp.me/u/...`), Today's Plans stack with confirmation progress, Active Groups carousel, "+ New Activity" FAB, sticky 3-destination bottom bar. |
+| **SCR-05** | **Schedule & Multi-Friend Comparator** | Mobile (390px) | Friend selector pills (`Me`, `Sarah`, `Marcus`), Duration filter row (30m, 45m, 1h, 1.5h, 2h, Custom), scrollable Custom Duration bottom sheet, privacy-masked timeline (friends' events as anonymized `Busy`), emerald green `Common Free` blocks, sticky summary drawer ("4 common slots found"). |
+| **SCR-06** | **Study Session Details** | Mobile (390px) | Subject tag, exam date indicator, campus location card (Central Library 3rd Floor Room 3B), route walking estimator (3 min walk), Eduroam Wi-Fi status, 4 power plugs, interactive study topics checklist (`PENDING` ⇄ `COMPLETED ✓`), live participant roster with attendance statuses (`Confirmed`, `Pending`, `Can't attend`), "Modify Session" & "Cancel Session" action footer. |
+| **SCR-07** | **Group Details ("Friday Plans")** | Desktop/Tablet & Mobile | Featured upcoming plan card with 66% dual-color progress bar, member directory with semester/major tags, historical activity archive ("Afternoon Coffee & Study", "Blitz Soccer Tournament"), "+ Create Activity" bottom trigger. |
+| **SCR-08** | **Activity Created & Confirmed** | Mobile (390px) | Celebratory confirmation state, calendar sync acknowledgement, invite dispatch feedback, "View in Schedule" primary CTA, "Back to Home" secondary shortcut. |
+| **SCR-09** | **Search & Discover** | Mobile (390px) | Interactive category pills (`All`, `Study Groups`, `Workshops`, `Sports & Recreation`, `Campus Hangouts`), live instant search input, event cards with direct `Join Session`, `RSVP`, and peer `Connect` triggers. |
+| **SCR-10** | **Availability Status Modal** | Mobile / Bottom Sheet | Status options: "Available now" (emerald), "In class / Lab" (amber), "In library / Silent" (purple), "Busy / Do not disturb" (rose), "Commuting" (blue). Duration expiration presets (1h, until 6 PM, until tomorrow). |
+
+---
+
+
 
 ## 9. Engineering Roadmap & Key Performance Indicators (KPIs)
 
