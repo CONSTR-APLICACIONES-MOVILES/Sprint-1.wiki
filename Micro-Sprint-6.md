@@ -496,6 +496,7 @@ This extends ParchApp from schedule coordination toward activity planning withou
 ---
 
 # 5.8 Availability Status
+<img width="357" height="762" alt="image" src="https://github.com/user-attachments/assets/0fc44535-7182-4f4a-a22a-60fd4e7e651c" />
 
 ### Purpose
 
