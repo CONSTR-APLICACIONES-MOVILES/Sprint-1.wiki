@@ -258,54 +258,10 @@ Instead of requiring the user to search through several screens before understan
 
 This makes Home the bridge between passive information and active coordination.
 
----
-
-# 3. Main Navigation
-
-The authenticated experience uses a persistent bottom navigation bar.
-
-This provides direct access to the main functional areas of ParchApp.
-
-The navigation is designed so that the user can move between the core coordination tasks without returning through multiple intermediate screens.
-
-The main sections are:
-
-- *Home*
-- *Groups*
-- *Schedule*
-- *Alerts*
-- *History*, when available in the current context
-
-Each section contributes differently to the overall value proposition.
 
 ---
 
-# 3.1 Home
-
-### Purpose
-
-Home provides a summary of the user's current coordination context.
-
-### Main Elements
-
-- Current availability status
-- Next free period
-- Next activity
-- Today's plans
-- Compare Availability action
-- Search
-- Profile access
-- Notifications
-
-### Value Provided
-
-Home reduces the time required to understand the user's current planning situation.
-
-It acts as a coordination dashboard rather than only a navigation screen.
-
----
-
-# 3.2 Schedule Comparison
+# 3 Schedule Comparison
 
 ### Purpose
 
