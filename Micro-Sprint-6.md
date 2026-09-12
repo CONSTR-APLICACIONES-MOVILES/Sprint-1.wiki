@@ -10,6 +10,7 @@
 
 **References:** [MS6 Activity Description PDF](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/1c2dd8b54746830be9135068f8a07e6c4fc83dab/micro-sprints/MS6/MS6%20activity%20description.pdf)
 
+link of prototype: https://stitch.withgoogle.com/preview/6503968934214445419?node-id=659b42607eb1454cbf9fbe8586239af8
 ---
 
 ## 1. Value Proposition
