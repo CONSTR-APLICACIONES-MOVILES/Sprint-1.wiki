@@ -139,45 +139,53 @@ Together, these components support the main value proposition of ParchApp: reduc
 
 ---
 
-## 1. Authentication and Onboarding
+## 1. Authentication
 
-The first part of the flow corresponds to user access.
 
-ParchApp distinguishes between two types of users:
+The authentication flow is the entry point to ParchApp and was designed to minimize the effort required to access the application while clearly separating the needs of new users and returning users.
 
-- **New users**, who create a ParchApp account.
-- **Returning users**, who sign in to an existing account.
+The flow begins with a simple decision:
 
-### New User Flow
+**New user → Create account**  
+**Registered user → Sign in**
 
-The user starts from the Welcome screen and selects:
+![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-auth.png)
 
-> **Get started**
+---
 
-This opens the account creation process, where the user can create a ParchApp account using Google or an email-based registration flow.
+### 1. Welcome Screen
 
-### Returning User Flow
+The Welcome screen is the first interaction with ParchApp. Instead of presenting a login form immediately, the interface first communicates the product's main value proposition:
 
-Returning users select:
+> **Find the time you share.**
 
-> **I already have an account**
+The supporting message briefly explains the purpose of the application:
 
-The application then provides a simplified sign-in experience, including the possibility of continuing with a previously recognized profile.
+> **Find when everyone is free, make the plan, and spend less time coordinating.**
 
-### Value Provided
+The screen then presents two clear actions:
 
-This authentication structure reduces entry friction while maintaining a clear separation between onboarding and daily use.
 
-It also allows ParchApp to associate each user with:
+### 2. New User — Account Creation
 
-- their profile,
-- groups,
-- schedule information,
-- preferences,
-- activity history,
-- alerts.
+Selecting **Get started** opens the account creation flow.
 
-This information is required to provide personalized coordination later in the experience.
+ParchApp provides two ways to register:
+
+- **Continue with Google**
+- **Create an account using email**
+
+The Google option is presented first, while the email form remains available as an alternative.
+
+#### Design rationale
+
+The objective is to reduce the amount of information the user needs to enter before accessing the application. Using an existing Google account allows users to reuse an identity they already manage instead of creating and remembering another set of credentials.
+
+
+### 4. Returning User — Sign In
+
+Selecting **I already have an account** opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, the users can enter the application as quickly as possible. For this reason, the recognized profile is presented before the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
+
 
 ---
 
