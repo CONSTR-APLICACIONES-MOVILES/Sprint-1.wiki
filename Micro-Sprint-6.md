@@ -1,10 +1,11 @@
 # ParchApp: Master Product Requirements Document (PRD) & UI/UX Design Specification
 
 **Product Name:** ParchApp
-**Document Version:** 1.0 Unified Baseline  
-**Document Status:** Approved & Integrated  
-**Target Viewport:** Mobile First (390px native canvas; iOS & Android Flutter / Web responsive)  
-**Primary Audience:** Higher Education Undergraduate & Graduate Students  
+**Document Version:** 1.0 Unified Baseline   
+
+![Icons](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/logos2.png)
+
+
 
 **References:** [MS6 Activity Description PDF](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/1c2dd8b54746830be9135068f8a07e6c4fc83dab/micro-sprints/MS6/MS6%20activity%20description.pdf)
 
