@@ -228,10 +228,13 @@ Selecting *I already have an account* opens the returning-user authentication fl
 
 ---
 
+Aquí tienes la sección **5.2** para tu nueva wiki, sin emojis ni guiones, corta pero completa y en el estilo de tu documento:
+
+---
+
 ## 5.2 Home Dashboard: The Central Coordination Hub
 
 <img width="362" height="767" alt="image" src="https://github.com/user-attachments/assets/9af52cf8-fda4-4b1b-8f3d-a604f25cd8ec" />
-
 
 After authentication, the user arrives at the *Home dashboard*.
 
@@ -246,11 +249,52 @@ From this screen, the user can quickly understand:
 - pending alerts,
 - the main actions available.
 
-The dashboard also provides direct access to the most important ParchApp functionality:
+### Header and Greeting
+
+A personalized greeting opens the screen and summarizes the day:
+
+> *Hello, Alex!*
+> *You have 2 active plans today*
+
+At the top right, three controls give access to *Search*, *Notifications* (with a red badge for pending actions), and the *Profile avatar*. A status pill indicates current availability:
+
+> *FREE*
+
+### Invite Friends to Sync
+
+An invitation card lets classmates connect by copying a private synchronization link in one action:
+
+> *Share your link so classmates can connect and sync calendars in seconds*
+> `parchapp.me/u/alex-...`
+
+A prominent *Copy Link* button makes sharing essentially a single step.
+
+### Quick Status
+
+The most prominent element of the page is the *Quick Status* card. It shows the current availability state, synchronized live with the user's calendar, and summarizes the day in two panels:
+
+- *FREE UNTIL*: **4:00 PM**
+- *NEXT ACTIVITY*: **Library Study**
+
+Both values can be edited directly from the card.
+
+At the bottom of the card is the most important action of the dashboard:
 
 > *Compare Availability with Group*
 
 This is intentionally placed as a highly visible action because availability comparison is one of the core mechanisms through which ParchApp creates value.
+
+### Today's Plans
+
+*Today's Plans* lists the day's commitments with their status at a glance. Each plan card shows whether it is **Confirmed** or **Voting pending**, its time and location, participant readiness, and a *Details* action. Pending invitations can be answered directly from the card (*Going / Maybe*), and a *View calendar* link opens the full schedule.
+
+### Your Active Groups
+
+A carousel of compact group cards shows the user's most relevant circles with member counts, recent activity, and a single shortcut per group (*Open chat* or *View status*). A *View all* link opens the complete list.
+
+### Plus New Activity
+
+A floating action button keeps the creation of new activities always accessible while scrolling.
 
 ### Value Provided
 
@@ -263,7 +307,6 @@ Instead of requiring the user to search through several screens before understan
 > *What can I do next?*
 
 This makes Home the bridge between passive information and active coordination.
-
 
 ---
 
