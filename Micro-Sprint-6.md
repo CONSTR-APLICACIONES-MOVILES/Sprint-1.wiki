@@ -125,7 +125,8 @@ The following UX flow represents the **core structure of ParchApp**. It connects
 
 The prototype was organized around this flow because the value proposition of ParchApp is not delivered by a single screen or feature. Instead, it emerges from the interaction between several connected components: account access, a central dashboard, schedule comparison, groups, alerts, profile management, and activity discovery.
 
-![ParchApp UX Flow](https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/Sprint-1/micro-sprints/MS6/UX%20parchapp.png)
+
+![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX%20parchapp.png)
 
 
 The navigation model can be understood in three main levels:
