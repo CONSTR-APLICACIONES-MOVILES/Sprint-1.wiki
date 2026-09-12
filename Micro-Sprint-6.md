@@ -194,6 +194,8 @@ The flow begins with a simple decision:
 
 
 ### 1. Welcome Screen
+<img width="340" height="750" alt="image" src="https://github.com/user-attachments/assets/f8185bf9-4a3f-42d6-be25-81acd14dd6fa" />
+
 
 The Welcome screen is the first interaction with ParchApp. Instead of presenting a login form immediately, the interface first communicates the product's main value proposition:
 
@@ -207,6 +209,8 @@ The screen then presents two clear actions:
 
 
 ### 2. New User: Account Creation
+<img width="366" height="771" alt="image" src="https://github.com/user-attachments/assets/ee240495-57d6-4f1e-92f9-cbe6d1ccfb68" />
+
 
 Selecting *Get started* opens the account creation flow.
 
@@ -228,6 +232,8 @@ Selecting *I already have an account* opens the returning-user authentication fl
 ---
 
 ## 2. Home Dashboard: The Central Coordination Hub
+
+
 
 After authentication, the user arrives at the *Home dashboard*.
 
