@@ -411,28 +411,38 @@ Additionally, users can quickly identify the status of each group through visual
 
 ---
 
-# 5.5 Alerts and Notifications
+# 5.5 Alerts
 
-### Purpose
+The **Alerts module** was designed as a centralized coordination inbox where users can quickly understand what requires attention and take action without navigating through multiple screens. Instead of treating every notification with the same importance, ParchApp organizes alerts according to priority, type, and urgency.
 
-The Alerts section centralizes relevant changes and pending actions.
+![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-alerts.png)
 
-Examples include:
 
-- new invitations,
-- activity updates,
-- reminders,
-- pending responses,
-- confirmations.
 
-### Value Provided
+All coordination-related updates are grouped in a single Alerts section.
 
-One of the problems with coordination through messaging applications is that important decisions become mixed with unrelated conversations.
+This includes information such as:
 
-ParchApp separates coordination-related information into a dedicated space.
+- Activity reminders
+- Invitations
+- Schedule opportunities
+- Pending actions
+- Changes related to existing plans
 
-This makes it easier for users to understand what requires attention without searching through long conversation threads.
+When coordination happens through messaging applications, important information can become mixed with unrelated conversations. ParchApp separates these updates into a dedicated space so users do not need to search through previous messages to understand what requires attention.
 
+Alert cards use different visual treatments depending on their purpose and urgency.
+
+For example:
+
+| Alert type | Visual treatment | Meaning |
+|---|---|---|
+| Urgent reminder | Red | Immediate attention required |
+| Schedule opportunity | Green | Positive coordination opportunity |
+| Invitation / general update | Blue / neutral | Informational or actionable update |
+
+
+The color hierarchy helps users distinguish the nature of an alert before reading its complete content. However, color is not used alone. Each card also includes labels, titles, timestamps, and actions. This improves recognition while reducing the cognitive effort required to scan the screen.
 ---
 
 # 5.6 Profile
