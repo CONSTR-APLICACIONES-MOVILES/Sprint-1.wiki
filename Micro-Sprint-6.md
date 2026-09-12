@@ -114,15 +114,9 @@ The prototype uses **Inter** as the main typeface (system font stack: `Inter`, `
 
 Inter was selected because it is highly readable on mobile interfaces and provides a clean visual hierarchy for both dense scheduling information and simple onboarding screens.
 
-| UI Element | Typography Treatment | Spec |
-|---|---|---|
-| Main page title | Bold / large | 22-24px, Bold (700) |
-| Section title | Semibold | 16-18px, Semi-Bold (600) |
-| Activity title | Semibold | 16px, Semi-Bold (600) |
-| Body information | Regular | 13-15px, Regular (400) |
-| Supporting information | Regular / reduced emphasis | 13px, Regular (400) |
-| Buttons | Semibold | 15px, Semi-Bold (600) |
-| Status and chips | Medium / Semibold | 13px, Medium (500) / Semi-Bold (600) |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS6/tipograficas.png" width="550">
+</p>
 
 The hierarchy is intentionally simple so the interface remains readable even on information-dense screens such as Schedule and Alerts.
 
