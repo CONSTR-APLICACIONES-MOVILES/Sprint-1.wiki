@@ -296,7 +296,7 @@ A shared free period is only useful if it is long enough for the intended activi
 The Custom option allows users to choose durations that are not included among the predefined shortcuts. This gives the scheduling engine more flexibility while keeping the main interface simple.
 
 
-### 4. Schedule Comparison
+### 3. Schedule Comparison
 
 After selecting participants and duration, ParchApp compares the relevant schedules in a single visualization. The interface distinguishes the information using a simple visual hierarchy:
 
@@ -306,22 +306,14 @@ After selecting participants and duration, ParchApp compares the relevant schedu
 | Friends' unavailable periods | Grey | Indicate that a participant is unavailable |
 | Mutual free periods | Green | Highlight feasible coordination opportunities |
 
-#### Design rationale
-
-The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added, however the Schedule module consolidates that information into one visual comparison.
-
-
-### 5. Privacy-Aware Schedule Visualization
-
 ParchApp intentionally displays different levels of information depending on whose calendar is being viewed. For the current user, blue activity blocks can contain relevant information such as activity or class name, time and additional details. For another participant, the interface only communicates that the person is unavailable.
 
-
 #### Design rationale
 
-The coordination decision requires knowing whether a participant is available, but it does not require knowing the contents of that person's private calendar. Showing event titles, locations, or descriptions would introduce unnecessary information and privacy concerns without improving the scheduling decision.
+The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added, however the schedule module consolidates that information into one visual comparison.
 
 
-### 6. Mutual Free Slots
+### 5. Mutual Free Slots
 
 When all selected participants are available for the required duration, ParchApp highlights the corresponding time range in green.
 
