@@ -313,7 +313,7 @@ ParchApp intentionally displays different levels of information depending on who
 The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added, however the schedule module consolidates that information into one visual comparison.
 
 
-### 5. Mutual Free Slots
+### 4. Mutual Free Slots
 
 When all selected participants are available for the required duration, ParchApp highlights the corresponding time range in green.
 
@@ -324,7 +324,7 @@ The green areas are intentionally simple and do not contain unnecessary text. Th
 The most important result of the comparison is the answer to **When can everyone meet?** This information should therefore be immediately recognizable.
 
 
-### 9. Creating an Activity
+### 5. Creating an Activity
 
 Once a suitable slot has been selected, the user can directly transform it into an activity. The scheduling flow therefore moves naturally from **Find a time → Select a slot → Create the plan** T
 
