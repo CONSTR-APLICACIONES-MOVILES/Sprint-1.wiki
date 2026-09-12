@@ -225,6 +225,7 @@ The objective is to reduce the amount of information the user needs to enter bef
 
 
 ### 4. Returning User: Sign In
+<img width="350" height="765" alt="image" src="https://github.com/user-attachments/assets/711086c9-7173-468d-9fe4-2349b5a5fe3f" />
 
 Selecting *I already have an account* opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, the users can enter the application as quickly as possible. For this reason, the recognized profile is presented before the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
 
@@ -233,6 +234,7 @@ Selecting *I already have an account* opens the returning-user authentication fl
 
 ## 2. Home Dashboard: The Central Coordination Hub
 
+<img width="362" height="767" alt="image" src="https://github.com/user-attachments/assets/9af52cf8-fda4-4b1b-8f3d-a604f25cd8ec" />
 
 
 After authentication, the user arrives at the *Home dashboard*.
@@ -270,6 +272,9 @@ This makes Home the bridge between passive information and active coordination.
 ---
 
 # 3 Schedule Comparison
+
+<img width="355" height="760" alt="image" src="https://github.com/user-attachments/assets/af7dafcd-3435-49fa-9e92-3a4ca6d9990c" />
+
 
 ### Purpose
 
