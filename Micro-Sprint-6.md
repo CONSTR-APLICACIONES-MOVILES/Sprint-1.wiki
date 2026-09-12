@@ -265,36 +265,98 @@ It acts as a coordination dashboard rather than only a navigation screen.
 
 ### Purpose
 
-The Schedule section allows users to compare their availability with selected friends.
 
-The user can:
+This section addresses one of the central problems identified during the project, which is manually comparing multiple schedules requires unnecessary time and repeated communication. Instead of asking each participant "When are you free?" ParchApp calculates the overlap directly. The feature transforms fragmented availability information into a clear coordination decision.
 
-- select friends,
-- remove friends,
-- define the desired activity duration,
-- change the day,
-- compare schedules,
-- identify mutual free time.
+The complete flow is:
 
-The interface visually distinguishes:
+**Select participants → Define duration → Compare schedules → Identify common availability → Select a suitable slot → Create the activity → Send invitations → Receive confirmation**
 
-| Information | Representation |
-|---|---|
-| User's own activities | Blue |
-| Friends' unavailable periods | Grey |
-| Mutual free availability | Green |
 
-### Value Provided
+![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
 
-This section addresses one of the central problems identified during the project: manually comparing multiple schedules requires unnecessary time and repeated communication.
 
-Instead of asking each participant:
 
-> "When are you free?"
+### 1. Participant Selection
 
-ParchApp calculates the overlap directly.
+The coordination process begins by defining who should be included in the activity. The user can open the friend selector, choose multiple participants, and modify the selection while the comparison is active.
 
-The feature transforms fragmented availability information into a clear coordination decision.
+#### Design rationale
+
+Group participation is not always fixed. An organizer may initially plan with several friends and later decide to continue with a smaller group. For this reason, participant selection remains editable instead of being treated as a one-time configuration step. If a participant is removed, ParchApp recalculates availability using only the remaining users.
+
+### 2. Activity Duration
+
+Before searching for mutual availability, the user specifies the amount of time required for the activity. The prototype provides quick duration options such as `30 min` · `45 min` · `1 h` · `2 h` · `Custom`
+
+#### Design rationale
+
+A shared free period is only useful if it is long enough for the intended activity. For example, 30 minutes may be sufficient for a short meeting but not for a two-hour study session. Therefore, ParchApp does not only identify overlapping free time, it identifies overlapping time that satisfies the duration requirement.
+
+The Custom option allows users to choose durations that are not included among the predefined shortcuts. This gives the scheduling engine more flexibility while keeping the main interface simple.
+
+
+### 4. Schedule Comparison
+
+After selecting participants and duration, ParchApp compares the relevant schedules in a single visualization. The interface distinguishes the information using a simple visual hierarchy:
+
+| Schedule information | Visual representation | Purpose |
+|---|---|---|
+| User's own activities | Blue | Show the user's calendar with detail |
+| Friends' unavailable periods | Grey | Indicate that a participant is unavailable |
+| Mutual free periods | Green | Highlight feasible coordination opportunities |
+
+#### Design rationale
+
+The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added. The Schedule module consolidates that information into one visual comparison.
+
+
+### 5. Privacy-Aware Schedule Visualization
+
+ParchApp intentionally displays different levels of information depending on whose calendar is being viewed. For the current user, blue activity blocks can contain relevant information such as activity or class name, time and additional details. For another participant, the interface only communicates that the person is unavailable.
+
+
+#### Design rationale
+
+The coordination decision requires knowing whether a participant is available, but it does not require knowing the contents of that person's private calendar. Showing event titles, locations, or descriptions would introduce unnecessary information and privacy concerns without improving the scheduling decision.
+
+
+### 6. Mutual Free Slots
+
+When all selected participants are available for the required duration, ParchApp highlights the corresponding time range in green.
+
+The green areas are intentionally simple and do not contain unnecessary text. Their position in the calendar already communicates the time and duration of the opportunity.
+
+#### Design rationale
+
+The most important result of the comparison is the answer to **When can everyone meet?** This information should therefore be immediately recognizable.
+
+
+### 9. Creating an Activity
+
+Once a suitable slot has been selected, the user can directly transform it into an activity. The scheduling flow therefore moves naturally from **Find a time → Select a slot → Create the plan** T
+
+#### Design rationale
+
+Finding availability is only one part of coordination, a group also needs a concrete proposal, therefore ParchApp connects availability analysis with activity creation instead of forcing the user to move to another application.
+
+
+## Contribution to the Main Product Objective
+
+The Schedule module reduces three main types of coordination effort.
+
+### Search Effort
+
+Users do not need to repeatedly ask each participant when they are available or manually compare several schedules.
+
+### Decision Effort
+
+ParchApp transforms the available information into mutual slots and recommendations, reducing the number of alternatives the organizer needs to evaluate.
+
+### Execution Effort
+
+Once a time is selected, the organizer can immediately create the activity and send invitations without moving to another tool.
+
 
 ---
 
