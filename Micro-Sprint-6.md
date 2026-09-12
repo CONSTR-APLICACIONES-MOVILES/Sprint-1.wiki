@@ -308,7 +308,7 @@ After selecting participants and duration, ParchApp compares the relevant schedu
 
 #### Design rationale
 
-The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added. The Schedule module consolidates that information into one visual comparison.
+The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added, however the Schedule module consolidates that information into one visual comparison.
 
 
 ### 5. Privacy-Aware Schedule Visualization
