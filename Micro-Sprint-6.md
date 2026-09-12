@@ -359,24 +359,58 @@ After reviewing the activity, the organizer can use **Confirm & Send** to create
 
 # 3.3 Groups
 
-### Purpose
 
-The Groups section allows users to manage recurring groups of people.
+The Groups module was designed to support recurring coordination between people who frequently organize activities together. Instead of treating every activity as an isolated event, ParchApp allows users to maintain persistent groups where members, upcoming plans, participation status, and previous activities remain connected. 
 
-Examples can include:
+![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-groups.png)
 
-- study groups,
-- sports groups,
-- friendship groups,
-- project teams.
+### 1. Group Overview
 
-### Value Provided
+The main Groups screen displays the different groups to which the user belongs.
 
-Many activities involve the same participants repeatedly.
+#### Design rationale
 
-Without persistent groups, users would have to select the same people every time they organize a new activity.
+Users may coordinate with different social circles for different purposes, such as study groups, sports teams, or friendship groups. Displaying each group as a separate card creates a clear visual separation between these coordination contexts. The card intentionally summarizes only the most important information. Users can understand the current state of a group without opening it first.
 
-Groups therefore reduce repetitive coordination effort and make future planning faster.
+
+### 2. Creating a Group
+
+The create group action is deliberately prominent at the top of the Groups section. The creation flow allows the user to define the group and invite participants through different mechanisms, including:
+
+- Group name
+- Activity date and time
+- Shareable group link
+- QR code
+- Email invitations
+
+#### Design rationale
+
+Creating a group often involves participants who may not yet be connected inside ParchApp. For this reason, the interface does not rely on only one invitation method. A shareable link provides a fast option for messaging platforms, while email and QR code alternatives support different contexts. This reduces the amount of manual work required from the organizer.
+
+
+### 3. Group Detail
+
+Selecting a group opens a dedicated space containing the information related specifically to that social context. Instead of mixing group information with the rest of the application, the detail screen brings together:
+
+- Current or next activity
+- Activity confirmation progress
+- Pending responses
+- Group members
+- Participation status
+- Recent activities
+- Access to new activity creation
+
+#### Design rationale
+
+A group can generate several activities over time. For this reason, ParchApp treats the group as a persistent coordination space rather than a single event.
+
+
+
+The most relevant activity is positioned prominently near the top of the group detail screen.
+
+
+
+---
 
 ---
 
