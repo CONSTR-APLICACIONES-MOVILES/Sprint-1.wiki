@@ -316,7 +316,7 @@ The research showed that group coordination often requires users to manually com
 
 ### 4. Creating an Activity
 
-Once a suitable slot has been selected, the user can directly transform it into an activity. The scheduling flow therefore moves naturally from **Find a time → Select a slot → Create the plan** T
+Once a suitable slot has been selected, the user can directly transform it into an activity. The scheduling flow therefore moves naturally from **Find a time → Select a slot → Create the plan** 
 
 #### Design rationale
 
