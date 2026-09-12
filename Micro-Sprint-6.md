@@ -444,6 +444,7 @@ For example:
 
 
 The color hierarchy helps users distinguish the nature of an alert before reading its complete content. However, color is not used alone. Each card also includes labels, titles, timestamps, and actions. This improves recognition while reducing the cognitive effort required to scan the screen.
+
 ---
 
 # 5.6 Profile
