@@ -78,20 +78,21 @@ The prototype follows a **mobile-first approach based on Material Design 3 patte
 
 ParchApp uses blue as its main interaction colour, green for positive or available states, and neutral colours for supporting information.
 
-| Token | Role | Colour | Approx. Hex | Usage |
-|---|---|---|---|---|
-| Primary | Academic Blue | Blue | `#0047BA` | Main buttons, CTAs, selected navigation states, comparison, activity creation |
-| Primary Deep | Deep Blue | Deep Blue | `#003D9B` | Main interaction colour, emphasized states |
-| Primary Accent | Blue | Blue | `#0052CC` | Interactive components and emphasis |
-| Success / Available | Emerald | Green | `#10B981` | Mutual availability, confirmed attendance, success states |
-| Light Availability | Light Green | Light Green | `#E8F8F0` | Common free-time blocks |
-| Warning / Awaiting | Amber | Amber | `#F59E0B` | Pending responses, upcoming deadlines |
-| Destructive / Busy | Crimson | Red | `#EF4444` | Busy slots, conflict alerts, cancel actions |
-| Neutral Busy | Slate | Grey | `#64748B` | Anonymized unavailable periods |
-| Background | Soft Neutral | Soft Neutral | `#F8F9FF` | Main application surface |
-| Cards / Sheets | White | White | `#FFFFFF` | Forms, cards, panels and modal surfaces |
-| Primary Text | Dark Navy | Dark Navy | `#0B1C30` | Headings and important text |
-| Secondary Text | Grey | Neutral grey | Neutral grey | Supporting information |
+| Token | Role | Colour | Approx. Hex | Usage | Swatch |
+|---|---|---|---|---|---|
+| Primary | Academic Blue | Blue | `#0047BA` | Main buttons, CTAs, selected navigation states, comparison, activity creation | ![0047BA](https://placehold.co/60x24/0047BA/0047BA.png) |
+| Primary Deep | Deep Blue | Deep Blue | `#003D9B` | Main interaction colour, emphasized states | ![003D9B](https://placehold.co/60x24/003D9B/003D9B.png) |
+| Primary Accent | Blue | Blue | `#0052CC` | Interactive components and emphasis | ![0052CC](https://placehold.co/60x24/0052CC/0052CC.png) |
+| Success / Available | Emerald | Green | `#10B981` | Mutual availability, confirmed attendance, success states | ![10B981](https://placehold.co/60x24/10B981/10B981.png) |
+| Light Availability | Light Green | Light Green | `#E8F8F0` | Common free-time blocks | ![E8F8F0](https://placehold.co/60x24/E8F8F0/E8F8F0.png) |
+| Warning / Awaiting | Amber | Amber | `#F59E0B` | Pending responses, upcoming deadlines | ![F59E0B](https://placehold.co/60x24/F59E0B/F59E0B.png) |
+| Destructive / Busy | Crimson | Red | `#EF4444` | Busy slots, conflict alerts, cancel actions | ![EF4444](https://placehold.co/60x24/EF4444/EF4444.png) |
+| Neutral Busy | Slate | Grey | `#64748B` | Anonymized unavailable periods | ![64748B](https://placehold.co/60x24/64748B/64748B.png) |
+| Background | Soft Neutral | Soft Neutral | `#F8F9FF` | Main application surface | ![F8F9FF](https://placehold.co/60x24/F8F9FF/F8F9FF.png) |
+| Cards / Sheets | White | White | `#FFFFFF` | Forms, cards, panels and modal surfaces | ![FFFFFF](https://placehold.co/60x24/FFFFFF/FFFFFF.png) |
+| Primary Text | Dark Navy | Dark Navy | `#0B1C30` | Headings and important text | ![0B1C30](https://placehold.co/60x24/0B1C30/0B1C30.png) |
+| Secondary Text | Grey | Neutral grey | Neutral grey | Supporting information | ![9CA3AF](https://placehold.co/60x24/9CA3AF/9CA3AF.png) |
+
 
 **Explicit restriction:** High-intensity yellow backgrounds and accents are strictly prohibited across all surfaces to maintain visual elegance and compliance with accessibility contrast standards.
 
