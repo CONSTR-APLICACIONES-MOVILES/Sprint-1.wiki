@@ -115,10 +115,10 @@ Inter was selected because it is highly readable on mobile interfaces and provid
 
 | UI Element | Typography Treatment | Spec |
 |---|---|---|
-| Main page title | Bold / large | 22–24px, Bold (700) |
-| Section title | Semibold | 16–18px, Semi-Bold (600) |
+| Main page title | Bold / large | 22-24px, Bold (700) |
+| Section title | Semibold | 16-18px, Semi-Bold (600) |
 | Activity title | Semibold | 16px, Semi-Bold (600) |
-| Body information | Regular | 13–15px, Regular (400) |
+| Body information | Regular | 13-15px, Regular (400) |
 | Supporting information | Regular / reduced emphasis | 13px, Regular (400) |
 | Buttons | Semibold | 15px, Semi-Bold (600) |
 | Status and chips | Medium / Semibold | 13px, Medium (500) / Semi-Bold (600) |
@@ -292,7 +292,7 @@ The complete flow is:
 
 ![ParchApp UX Flow: Schedule](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
 
-**1. Participant Selection.** The coordination process begins by defining **who should participate in the activity**. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list**. Users can select multiple friends (1–5 classmates), review the current selection, and remove participants at any moment while the comparison is active.
+**1. Participant Selection.** The coordination process begins by defining **who should participate in the activity**. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list**. Users can select multiple friends (1-5 classmates), review the current selection, and remove participants at any moment while the comparison is active.
 
 *Design rationale:* The friend list is presented through a contextual selector because displaying every contact permanently would consume valuable screen space and distract from the schedule, which is the main focus of this view. This interaction applies the principle of **progressive disclosure**: the full list of friends is only displayed when the user needs to modify the group. Once selected, participants remain visible as compact chips so the user can immediately understand who is currently included in the comparison.
 
