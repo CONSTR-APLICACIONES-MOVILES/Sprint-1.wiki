@@ -341,22 +341,6 @@ Once a suitable slot has been selected, the user can directly transform it into 
 Finding availability is only one part of coordination, a group also needs a concrete proposal, therefore ParchApp connects availability analysis with activity creation instead of forcing the user to move to another application.
 
 
-## Contribution to the Main Product Objective
-
-The Schedule module reduces three main types of coordination effort.
-
-### Search Effort
-
-Users do not need to repeatedly ask each participant when they are available or manually compare several schedules.
-
-### Decision Effort
-
-ParchApp transforms the available information into mutual slots and recommendations, reducing the number of alternatives the organizer needs to evaluate.
-
-### Execution Effort
-
-Once a time is selected, the organizer can immediately create the activity and send invitations without moving to another tool.
-
 
 ---
 
