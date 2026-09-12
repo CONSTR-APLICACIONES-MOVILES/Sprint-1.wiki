@@ -447,6 +447,7 @@ The color hierarchy helps users distinguish the nature of an alert before readin
 ---
 
 # 5.6 Profile
+<img width="362" height="771" alt="image" src="https://github.com/user-attachments/assets/0b8e4c15-42d3-4761-a093-40e2497c2af4" />
 
 ### Purpose
 
@@ -473,6 +474,7 @@ ParchApp does not need to expose the complete details of another person's calend
 ---
 
 # 5.7 Search and Discover
+<img width="367" height="755" alt="image" src="https://github.com/user-attachments/assets/d39091d9-f059-464c-9c14-5bfd41613275" />
 
 ### Purpose
 
