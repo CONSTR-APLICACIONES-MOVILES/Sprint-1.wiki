@@ -3,7 +3,7 @@
 **Product Name:** ParchApp
 **Document Version:** 1.0 Unified Baseline   
 
-![Icons](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/logos2.png)
+![Icons](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/logo2.png)
 
 
 
