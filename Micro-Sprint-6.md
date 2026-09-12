@@ -524,8 +524,8 @@ This allows the application to represent a more realistic coordination context.
 
 In accordance with streamlined mobile ergonomics, ParchApp employs an uncluttered **3-destination bottom navigation bar** utilizing native SVG vector geometry (0 raster icons). Alerts are centralized through the persistent notification bell, and History is provided as a per-group activity archive.
 
+<img width="287" height="60" alt="Captura de pantalla 2026-09-11 a la(s) 11 56 07 p m" src="https://github.com/user-attachments/assets/a5a486e1-99bd-499d-a98e-ca820bd55425" />
 
-![Icons](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/icons.png)
 
 1. **Home:** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
 2. **Groups:** Directory of enrolled academic study pods and social circles, with active counts, member tags, and direct chat/schedule shortcuts.
