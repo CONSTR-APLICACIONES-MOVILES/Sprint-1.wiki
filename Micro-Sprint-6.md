@@ -116,6 +116,303 @@ The product does not rely heavily on decorative imagery because the central expe
 
 # 2.4 UI Prototype
 
-The prototype represents the core journey from first access to active use of ParchApp.
+
 
 ## UX Flow Overview
+
+
+The following UX flow represents the **core structure of ParchApp**. It connects the main product components and shows how the user moves from authentication to the central coordination experience and then to the different functional areas of the application.
+
+The prototype was organized around this flow because the value proposition of ParchApp is not delivered by a single screen or feature. Instead, it emerges from the interaction between several connected components: account access, a central dashboard, schedule comparison, groups, alerts, profile management, and activity discovery.
+
+
+
+The navigation model can be understood in three main levels:
+
+1. **Authentication and onboarding**
+2. **Home dashboard as the central coordination hub**
+3. **Connected functional sections accessible from the dashboard and bottom navigation**
+
+Together, these components support the main value proposition of ParchApp: reducing the effort and uncertainty involved in coordinating activities with other people.
+
+---
+
+## 1. Authentication and Onboarding
+
+The first part of the flow corresponds to user access.
+
+ParchApp distinguishes between two types of users:
+
+- **New users**, who create a ParchApp account.
+- **Returning users**, who sign in to an existing account.
+
+### New User Flow
+
+The user starts from the Welcome screen and selects:
+
+> **Get started**
+
+This opens the account creation process, where the user can create a ParchApp account using Google or an email-based registration flow.
+
+### Returning User Flow
+
+Returning users select:
+
+> **I already have an account**
+
+The application then provides a simplified sign-in experience, including the possibility of continuing with a previously recognized profile.
+
+### Value Provided
+
+This authentication structure reduces entry friction while maintaining a clear separation between onboarding and daily use.
+
+It also allows ParchApp to associate each user with:
+
+- their profile,
+- groups,
+- schedule information,
+- preferences,
+- activity history,
+- alerts.
+
+This information is required to provide personalized coordination later in the experience.
+
+---
+
+## 2. Home Dashboard — The Central Coordination Hub
+
+After authentication, the user arrives at the **Home dashboard**.
+
+Home is the central point of the application because it concentrates the information and actions that are most relevant for day-to-day coordination.
+
+From this screen, the user can quickly understand:
+
+- their current availability,
+- their next free period,
+- their next activity,
+- today's plans,
+- pending alerts,
+- the main actions available.
+
+The dashboard also provides direct access to the most important ParchApp functionality:
+
+> **Compare Availability with Group**
+
+This is intentionally placed as a highly visible action because availability comparison is one of the core mechanisms through which ParchApp creates value.
+
+### Value Provided
+
+The dashboard reduces navigation effort by bringing the most relevant coordination information into a single place.
+
+Instead of requiring the user to search through several screens before understanding what is happening, Home answers three basic questions:
+
+> **What is happening?**  
+> **What requires my attention?**  
+> **What can I do next?**
+
+This makes Home the bridge between passive information and active coordination.
+
+---
+
+# 3. Main Navigation
+
+The authenticated experience uses a persistent bottom navigation bar.
+
+This provides direct access to the main functional areas of ParchApp.
+
+The navigation is designed so that the user can move between the core coordination tasks without returning through multiple intermediate screens.
+
+The main sections are:
+
+- **Home**
+- **Groups**
+- **Schedule**
+- **Alerts**
+- **History**, when available in the current context
+
+Each section contributes differently to the overall value proposition.
+
+---
+
+# 3.1 Home
+
+### Purpose
+
+Home provides a summary of the user's current coordination context.
+
+### Main Elements
+
+- Current availability status
+- Next free period
+- Next activity
+- Today's plans
+- Compare Availability action
+- Search
+- Profile access
+- Notifications
+
+### Value Provided
+
+Home reduces the time required to understand the user's current planning situation.
+
+It acts as a coordination dashboard rather than only a navigation screen.
+
+---
+
+# 3.2 Schedule Comparison
+
+### Purpose
+
+The Schedule section allows users to compare their availability with selected friends.
+
+The user can:
+
+- select friends,
+- remove friends,
+- define the desired activity duration,
+- change the day,
+- compare schedules,
+- identify mutual free time.
+
+The interface visually distinguishes:
+
+| Information | Representation |
+|---|---|
+| User's own activities | Blue |
+| Friends' unavailable periods | Grey |
+| Mutual free availability | Green |
+
+### Value Provided
+
+This section addresses one of the central problems identified during the project: manually comparing multiple schedules requires unnecessary time and repeated communication.
+
+Instead of asking each participant:
+
+> "When are you free?"
+
+ParchApp calculates the overlap directly.
+
+The feature transforms fragmented availability information into a clear coordination decision.
+
+---
+
+# 3.3 Groups
+
+### Purpose
+
+The Groups section allows users to manage recurring groups of people.
+
+Examples can include:
+
+- study groups,
+- sports groups,
+- friendship groups,
+- project teams.
+
+### Value Provided
+
+Many activities involve the same participants repeatedly.
+
+Without persistent groups, users would have to select the same people every time they organize a new activity.
+
+Groups therefore reduce repetitive coordination effort and make future planning faster.
+
+---
+
+# 3.4 Alerts and Notifications
+
+### Purpose
+
+The Alerts section centralizes relevant changes and pending actions.
+
+Examples include:
+
+- new invitations,
+- activity updates,
+- reminders,
+- pending responses,
+- confirmations.
+
+### Value Provided
+
+One of the problems with coordination through messaging applications is that important decisions become mixed with unrelated conversations.
+
+ParchApp separates coordination-related information into a dedicated space.
+
+This makes it easier for users to understand what requires attention without searching through long conversation threads.
+
+---
+
+# 3.5 Profile
+
+### Purpose
+
+The Profile section centralizes the user's personal information and scheduling preferences.
+
+The user can manage:
+
+- academic profile information,
+- availability,
+- schedule settings,
+- privacy rules,
+- calendar synchronization,
+- groups,
+- application preferences.
+
+### Value Provided
+
+Profile settings allow ParchApp to personalize the coordination experience while giving users control over how their information is used.
+
+This is particularly important for schedule privacy.
+
+ParchApp does not need to expose the complete details of another person's calendar in order to coordinate availability.
+
+---
+
+# 3.6 Search and Discover
+
+### Purpose
+
+The Search / Discover section allows users to explore activities, sessions, groups, and opportunities.
+
+### Value Provided
+
+Schedule coordination answers:
+
+> **When can we meet?**
+
+Discovery can support the next question:
+
+> **What can we do during that time?**
+
+This extends ParchApp from schedule coordination toward activity planning without changing its main coordination purpose.
+
+---
+
+# 3.7 Availability Status
+
+### Purpose
+
+Users can communicate their current availability through contextual states such as:
+
+- Available now
+- In class
+- Deep focus
+- Busy / Personal
+- Commute / Transit
+
+### Value Provided
+
+A calendar does not always represent a person's real willingness to participate at a specific moment.
+
+Availability status adds lightweight contextual information that can complement calendar-based availability.
+
+This allows the application to represent a more realistic coordination context.
+
+---
+
+# 4. From Availability to Activity
+
+The strongest UX flow in the prototype is the transition from schedule comparison to activity creation.
+
+
