@@ -1,4 +1,4 @@
-# ParchApp: Master Product Requirements Document (PRD) & UI/UX Design Specification
+# UI/UX Design Specification
 
 **Product Name:** ParchApp
 **Document Version:** 1.0 Unified Baseline   
