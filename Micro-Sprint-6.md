@@ -294,7 +294,6 @@ The friend list is presented through a contextual selector because displaying ev
 
 This interaction applies the principle of **progressive disclosure**, the full list of friends is only displayed when the user needs to modify the group. Once selected, participants remain visible as compact chips. This allows the user to immediately understand who is currently included in the comparison without keeping the complete friend list open.
 
----
 
 ### 2. Activity Duration
 
@@ -310,7 +309,6 @@ The most frequent options are immediately available, while **Custom** opens an a
 
 A shared free period is only useful when it is long enough for the intended activity. A 30-minute overlap may work for a short coffee meeting but not for a two-hour study session. For this reason, duration is treated as an input to the availability calculation rather than something the user defines after selecting a slot. The predefined duration buttons support recognition rather than recall, instead of asking users to manually enter a time every time, common alternatives can be selected with one tap. At the same time, displaying every possible duration on the main screen would create unnecessary visual complexity. The Custom selector therefore uses progressive disclosure, less common options remain available without overloading the primary interface.
 
----
 
 ### 3. Schedule Comparison
 
@@ -342,7 +340,6 @@ This design provides:
 - **Greater privacy**, by limiting unnecessary calendar information.
 - **Immediate identification of feasible options**, through the green availability areas.
 
----
 
 ### 4. Creating an Activity
 
