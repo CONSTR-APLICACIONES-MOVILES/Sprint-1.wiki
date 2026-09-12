@@ -124,6 +124,8 @@ The hierarchy is intentionally simple so the interface remains readable even on 
 
 ### 4.3 Icons and Images
 ![Icons](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/icons.png)
+<img width="1000" height="150" alt="image" src="https://github.com/user-attachments/assets/d4ec8aed-8b4d-4b4b-ac65-138f1cc55fec" />
+
 
 ParchApp uses a consistent icon language inspired by **Material Symbols**, rendered as **native inline SVG vectors only** (2px uniform stroke, rounded stroke-caps). No external raster dependencies for operational UI icons.
 
