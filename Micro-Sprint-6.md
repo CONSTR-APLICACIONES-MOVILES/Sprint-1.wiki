@@ -166,7 +166,7 @@ The supporting message briefly explains the purpose of the application:
 The screen then presents two clear actions:
 
 
-### 2. New User — Account Creation
+### 2. New User: Account Creation
 
 Selecting **Get started** opens the account creation flow.
 
@@ -182,14 +182,14 @@ The Google option is presented first, while the email form remains available as 
 The objective is to reduce the amount of information the user needs to enter before accessing the application. Using an existing Google account allows users to reuse an identity they already manage instead of creating and remembering another set of credentials.
 
 
-### 4. Returning User — Sign In
+### 4. Returning User: Sign In
 
 Selecting **I already have an account** opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, the users can enter the application as quickly as possible. For this reason, the recognized profile is presented before the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
 
 
 ---
 
-## 2. Home Dashboard — The Central Coordination Hub
+## 2. Home Dashboard: The Central Coordination Hub
 
 After authentication, the user arrives at the **Home dashboard**.
 
@@ -278,7 +278,7 @@ This section addresses one of the central problems identified during the project
 
 The complete flow is:
 
-**Select participants → Define duration → Compare schedules → Identify common availability → Select a suitable slot → Create the activity → Send invitations → Receive confirmation**
+**Select participants -> Define duration -> Compare schedules -> Identify common availability -> Select a suitable slot -> Create the activity -> Send invitations -> Receive confirmation**
 
 
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
@@ -343,9 +343,9 @@ This design provides:
 
 ### 4. Creating an Activity
 
-Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: **Find a time → Select a slot → Create the plan**
+Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: **Find a time -> Select a slot -> Create the plan**
 
-Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison—such as participants, date, and selected time slot—can be reused instead of being entered again.
+Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison such as participants, date, and selected time slot can be reused instead of being entered again.
 
 #### Design rationale
 
