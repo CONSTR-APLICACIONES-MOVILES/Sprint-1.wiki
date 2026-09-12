@@ -1,7 +1,14 @@
-Description 
-[MS6-Activity description.pdf](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/1c2dd8b54746830be9135068f8a07e6c4fc83dab/micro-sprints/MS6/MS6%20activity%20description.pdf)
+# ParchApp: Master Product Requirements Document (PRD) & UI/UX Design Specification
 
-# UI/UX Design
+**Product Name:** ParchApp
+**Document Version:** 1.0 Unified Baseline  
+**Document Status:** Approved & Integrated  
+**Target Viewport:** Mobile First (390px native canvas; iOS & Android Flutter / Web responsive)  
+**Primary Audience:** Higher Education Undergraduate & Graduate Students  
+
+**References:** [MS6 Activity Description PDF](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/1c2dd8b54746830be9135068f8a07e6c4fc83dab/micro-sprints/MS6/MS6%20activity%20description.pdf)
+
+---
 
 ## 1. Value Proposition
 
@@ -20,79 +27,111 @@ Unlike personal calendars, which mainly support individual planning, or messagin
 | Polling tools | Support group voting | Users usually need to manually create the alternatives |
 | **ParchApp** | **Integrated group coordination** | **Connects people, availability, plans, responses, and follow-up in the same experience** |
 
-A second important differentiator is ParchApp's privacy-aware schedule comparison. Users can understand whether their friends are available without needing to see the details of their private calendar events.
+A second important differentiator is ParchApp's **privacy-aware schedule comparison**: users can understand whether their friends are available without needing to see the details of their private calendar events.
+
+> **Design operating principle: Move the user from uncertainty to a coordinated plan with the fewest possible steps.**
 
 ---
 
-# 2. UI/UX Design System
+## 2. Executive Summary & Problem Space
 
-The current prototype follows a **mobile-first approach based on Material Design 3 patterns**.
+### 2.1 Problem Statement
 
-The interface prioritizes clarity, consistency, fast access to the main coordination functions, and explicit system feedback.
+University students navigate irregular, fractured schedules composed of lectures, labs, study pods, shift work, and spontaneous campus social gatherings ("parches"). Existing coordination mechanisms suffer from two major failure modes:
 
-The UX is organized around a simple principle:
+1. **Enterprise Calendar Tools (Google Calendar, Microsoft Outlook):** Rigid and professionalized. Sharing calendars compromises privacy by revealing exact personal appointment titles, or requires awkward permission management.
+2. **Social Messaging Platforms (WhatsApp, Discord, Instagram):** Fast communication but lacking availability consensus algorithms. Organizing even a 3-person study session requires endless message volleys, manual timezone/hour checks, and high drop-off rates before a time is locked.
 
-> **Move the user from uncertainty to a coordinated plan with the fewest possible steps.**
+### 2.2 The ParchApp Solution
+
+**ParchApp** is a privacy-first, social scheduling mobile app designed specifically for student life. It integrates university and personal calendars, automatically masks private event titles while computing mutual free slots, offers duration-based gap matching between classes, and provides real-time RSVP coordination with transparent attendance tracking.
 
 ---
 
-## 2.1 Colour Palette
+## 3. Target Persona & User Journeys
+
+### 3.1 Primary Persona: Alex Valenzuela
+
+- **Demographics:** 21 years old, 6th-semester Systems Engineering student.
+- **Campus Context:** Enrolled in heavy STEM coursework (Linear Algebra, Multivariable Calculus), active across 5 campus groups (Engineering 2026, Roomies Main St, Soccer Club).
+- **Key Needs:**
+  - Fast identification of common gaps between classes without manually polling friends.
+  - Assurance that personal doctor visits, family events, and private appointments stay confidential.
+  - A clear checklist for study session materials and venue logistics (e.g. room location, power outlets, Wi-Fi).
+
+### 3.2 Core User Stories
+
+- **US-01 (Authentication & Onboarding):** As a student, I want to authenticate via Google OAuth or my institutional email (`@university.edu`) so that I can immediately connect with verified classmates.
+- **US-02 (Privacy-Preserved Free Slot Discovery):** As a student, I want to select 1 to 5 classmates and view an aggregated timeline where friends' commitments appear only as anonymized `Busy` blocks, highlighting mutual openings as emerald `Common Free` slots.
+- **US-03 (Smart Duration Filtering):** As a group organizer, I want to filter schedule gaps by meeting length (30m, 45m, 1h, 1.5h, 2h, and a scrollable custom picker) so that I only see mutual slots that accommodate our exact study or lunch goals.
+- **US-04 (Activity Lifecycle & RSVP Tracking):** As an organizer, I want to propose an event (e.g. "Linear Algebra & Calculus Prep"), tag campus logistics (Library Room 3B, 4 power plugs, Eduroam), assign study topic checklists, and track live attendee confirmations (`Confirmed`, `Pending`, `Can't attend`).
+- **US-05 (Group Community Hubs):** As a member of persistent student circles (e.g. "Friday Plans" or "Engineering 2026"), I want a dedicated group overview with featured upcoming plans, member major badges, split confirmation ratios, and historical activity archives.
+- **US-06 (Campus Discovery):** As an active student, I want to search and filter campus study groups, workshops, sports, and hangouts with instant category pills and search filtering.
+
+---
+
+## 4. UI/UX Design System
+
+The prototype follows a **mobile-first approach based on Material Design 3 patterns**. The interface prioritizes clarity, consistency, fast access to the main coordination functions, and explicit system feedback.
+
+### 4.1 Colour Palette
 
 ParchApp uses blue as its main interaction colour, green for positive or available states, and neutral colours for supporting information.
 
-| Role | Colour | Approx. Hex | Usage |
-|---|---|---:|---|
-| Primary | Deep Blue | `#003D9B` | Main buttons, navigation states, selected controls |
-| Primary Accent | Blue | `#0052CC` | Interactive components and emphasis |
-| Availability / Success | Green | `#10B981` | Mutual availability, success states, positive feedback |
-| Light Availability | Light Green | `#E8F8F0` | Common free-time blocks |
-| Background | Soft Neutral | `#F8F9FF` | Main application surface |
-| Cards / Sheets | White | `#FFFFFF` | Forms, cards, panels and modal surfaces |
-| Primary Text | Dark Navy | `#0B1C30` | Headings and important text |
-| Secondary Text | Grey | Neutral grey | Supporting information |
-| Alert / Conflict | Red | Red accent | Notifications, conflicts and attention states |
+| Token | Role | Colour | Approx. Hex | Usage |
+|---|---|---|---|---|
+| Primary | Academic Blue | Blue | `#0047BA` | Main buttons, CTAs, selected navigation states, comparison, activity creation |
+| Primary Deep | Deep Blue | Deep Blue | `#003D9B` | Main interaction colour, emphasized states |
+| Primary Accent | Blue | Blue | `#0052CC` | Interactive components and emphasis |
+| Success / Available | Emerald | Green | `#10B981` | Mutual availability, confirmed attendance, success states |
+| Light Availability | Light Green | Light Green | `#E8F8F0` | Common free-time blocks |
+| Warning / Awaiting | Amber | Amber | `#F59E0B` | Pending responses, upcoming deadlines |
+| Destructive / Busy | Crimson | Red | `#EF4444` | Busy slots, conflict alerts, cancel actions |
+| Neutral Busy | Slate | Grey | `#64748B` | Anonymized unavailable periods |
+| Background | Soft Neutral | Soft Neutral | `#F8F9FF` | Main application surface |
+| Cards / Sheets | White | White | `#FFFFFF` | Forms, cards, panels and modal surfaces |
+| Primary Text | Dark Navy | Dark Navy | `#0B1C30` | Headings and important text |
+| Secondary Text | Grey | Neutral grey | Neutral grey | Supporting information |
 
-### Colour rationale
+**Explicit restriction:** High-intensity yellow backgrounds and accents are strictly prohibited across all surfaces to maintain visual elegance and compliance with accessibility contrast standards.
+
+#### Colour rationale
 
 **Blue** establishes the main visual identity and is used consistently for primary actions such as sign-in, comparison, activity creation, and selected navigation states.
 
 **Green** communicates positive states. In the scheduling interface it identifies common availability, while in confirmation screens it communicates successful actions.
 
-**Grey** is deliberately used for other users' unavailable periods. These blocks remain visually secondary because the user only needs to understand that another person is unavailable, not why.
+**Grey / Slate** is deliberately used for other users' unavailable periods. These blocks remain visually secondary because the user only needs to understand that another person is unavailable, not why.
+
+**Amber** signals pending or awaiting states, and **Crimson** communicates conflicts, busy slots, and cancellation actions.
 
 The design avoids depending exclusively on colour. Text, icons, labels, position, and component state are also used to communicate meaning.
 
----
+### 4.2 Typography (Fonts)
 
-## 2.2 Typography
-
-The prototype uses **Inter** as the main typeface.
+The prototype uses **Inter** as the main typeface (system font stack: `Inter`, `Roboto`, `SF Pro`, `-apple-system`, `sans-serif`).
 
 Inter was selected because it is highly readable on mobile interfaces and provides a clean visual hierarchy for both dense scheduling information and simple onboarding screens.
 
-| UI Element | Typography Treatment |
-|---|---|
-| Main page title | Bold / large |
-| Section title | Semibold |
-| Activity title | Semibold |
-| Body information | Regular |
-| Supporting information | Regular / reduced emphasis |
-| Buttons | Semibold |
-| Status and chips | Medium / Semibold |
+| UI Element | Typography Treatment | Spec |
+|---|---|---|
+| Main page title | Bold / large | 22–24px, Bold (700) |
+| Section title | Semibold | 16–18px, Semi-Bold (600) |
+| Activity title | Semibold | 16px, Semi-Bold (600) |
+| Body information | Regular | 13–15px, Regular (400) |
+| Supporting information | Regular / reduced emphasis | 13px, Regular (400) |
+| Buttons | Semibold | 15px, Semi-Bold (600) |
+| Status and chips | Medium / Semibold | 13px, Medium (500) / Semi-Bold (600) |
 
 The hierarchy is intentionally simple so the interface remains readable even on information-dense screens such as Schedule and Alerts.
 
----
+### 4.3 Icons and Images
 
-## 2.3 Icons and Images
-
-ParchApp uses a consistent icon language inspired by **Material Symbols**.
-
-The prototype includes icons for:
+ParchApp uses a consistent icon language inspired by **Material Symbols**, rendered as **native inline SVG vectors only** (2px uniform stroke, rounded stroke-caps). No external raster dependencies for operational UI icons.
 
 | Area | Examples |
 |---|---|
-| Navigation | Home, Groups, Schedule, Alerts, History |
+| Navigation | Home, Groups, Schedule |
 | Actions | Add, Back, Edit, Search, Settings |
 | Scheduling | Calendar, availability, duration |
 | Status | Confirmation, alert, notification |
@@ -100,9 +139,9 @@ The prototype includes icons for:
 
 Icons are generally combined with labels when their meaning could otherwise be ambiguous.
 
-### Images
+**Brand emblem:** ParchApp 3-layer overlapping rounded calendar mark with high-contrast typography.
 
-Images are intentionally limited to functional content:
+**Images** are intentionally limited to functional content:
 
 | Image type | Purpose |
 |---|---|
@@ -112,22 +151,22 @@ Images are intentionally limited to functional content:
 
 The product does not rely heavily on decorative imagery because the central experience is based on coordination and schedule visualization.
 
+### 4.4 Layout, Overflow, and Touch Target Standards
+
+- **Viewport Standard:** Mobile first (390px viewport width).
+- **Scroll Hierarchy:** Full unconstrained vertical scrolling (`overflow-y: auto`, `min-h-screen`) paired with extensive bottom clearance padding (`pb-28` to `pb-36`) to ensure persistent navigation bars and floating buttons never occlude interactive content.
+- **Touch Targets:** Minimum 44x44px bounding boxes for all interactive buttons, chips, and toggles with tactile feedback (`active:scale-95`).
+- **Localization Standard:** Natural English UI terminology across all production screens.
+
 ---
 
-# 2.4 UI Prototype
-
-
-
-## UX Flow Overview
-
+## 5. UI Prototype & UX Flow Overview
 
 The following UX flow represents the **core structure of ParchApp**. It connects the main product components and shows how the user moves from authentication to the central coordination experience and then to the different functional areas of the application.
 
 The prototype was organized around this flow because the value proposition of ParchApp is not delivered by a single screen or feature. Instead, it emerges from the interaction between several connected components: account access, a central dashboard, schedule comparison, groups, alerts, profile management, and activity discovery.
 
-
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX%20parchapp.png)
-
 
 The navigation model can be understood in three main levels:
 
@@ -139,70 +178,95 @@ Together, these components support the main value proposition of ParchApp: reduc
 
 ---
 
-## 1. Authentication
+## 6. Navigation Patterns
 
+### 6.1 Persistent Bottom Navigation Bar
+
+In accordance with streamlined mobile ergonomics, ParchApp employs an uncluttered **3-destination bottom navigation bar** utilizing native SVG vector geometry (0 raster icons). Alerts are centralized through the persistent notification bell, and History is provided as a per-group activity archive.
+
+```
+┌────────────────────────────────────────────────────────┐
+│                      ParchApp                          │
+│                                                        │
+│                    [Active View]                       │
+│                                                        │
+├────────────────────────────────────────────────────────┤
+│     [  Home]        [    Groups]       [    Schedule]  │
+└────────────────────────────────────────────────────────┘
+```
+
+1. **Home (⌂):** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
+2. **Groups:** Directory of enrolled academic study pods and social circles, with active counts, member tags, and direct chat/schedule shortcuts.
+3. **Schedule:** Interactive multi-friend timeline comparator, duration filter chips, privacy-masked schedule overlays, and modular common free slot detection.
+
+### 6.2 Persistent Top App Bar Utilities
+
+- **Brand Emblem & Wordmark:** Official ParchApp 3-layer overlapping rounded calendar mark with high-contrast typography.
+- **Search Icon Button:** Quick trigger for global activity and peer discovery.
+- **Notification Bell:** Real-time badge indicator for invite requests, status updates, and group RSVP alerts.
+- **User Profile Avatar:** Instant access to university credential settings, schedule privacy rules, and availability status selectors.
+
+### 6.3 Navigation Structure
+
+```
+New user ──► Create account (Google OAuth | email)
+Registered user ──► Sign in (recognized profile fast-path)
+        └──► Home Dashboard ──► Groups | Schedule | Alerts | Profile | Search
+```
+
+---
+
+## 7. Key Screen Registry & Functional Specifications
+
+| Screen ID | Screen Title | Device | Key Functional Requirements & Layout Behavior |
+|---|---|---|---|
+| **SCR-01** | **Welcome & Onboarding** | Mobile (390px) | ParchApp brand emblem, value message ("Find the time you share."), "Continue with Google" account chip selector, email registration fallback, "I already have an account" sign-in path, single-tap entry. |
+| **SCR-02** | **Create Account & Registration** | Mobile (390px) | Full Name, University Email (`@*.edu`), Password, Confirm Password, primary full-width "Continue" CTA (`#0047BA`), inline link to Sign In. Unconstrained vertical scroll (`overflow-y: auto`). |
+| **SCR-03** | **Sign In / Returning User** | Mobile (390px) | Credential input, show/hide password toggle, validation errors inline, direct toggle to registration. |
+| **SCR-04** | **Home Dashboard** | Mobile (390px) | User greeting, Quick Status widget ("Available now", "In Library", "In Class"), "Invite Friends to Sync" card (`parchapp.me/u/...`), Today's Plans stack with confirmation progress, Active Groups carousel, "+ New Activity" FAB, sticky 3-destination bottom bar. |
+| **SCR-05** | **Schedule & Multi-Friend Comparator** | Mobile (390px) | Friend selector pills (`Me`, `Sarah`, `Marcus`), Duration filter row (30m, 45m, 1h, 1.5h, 2h, Custom), scrollable Custom Duration bottom sheet, privacy-masked timeline (friends' events as anonymized `Busy`), emerald green `Common Free` blocks, sticky summary drawer ("4 common slots found"). |
+| **SCR-06** | **Study Session Details** | Mobile (390px) | Subject tag, exam date indicator, campus location card (Central Library 3rd Floor Room 3B), route walking estimator (3 min walk), Eduroam Wi-Fi status, 4 power plugs, interactive study topics checklist (`PENDING` ⇄ `COMPLETED ✓`), live participant roster with attendance statuses (`Confirmed`, `Pending`, `Can't attend`), "Modify Session" & "Cancel Session" action footer. |
+| **SCR-07** | **Group Details ("Friday Plans")** | Desktop/Tablet & Mobile | Featured upcoming plan card with 66% dual-color progress bar, member directory with semester/major tags, historical activity archive ("Afternoon Coffee & Study", "Blitz Soccer Tournament"), "+ Create Activity" bottom trigger. |
+| **SCR-08** | **Activity Created & Confirmed** | Mobile (390px) | Celebratory confirmation state, calendar sync acknowledgement, invite dispatch feedback, "View in Schedule" primary CTA, "Back to Home" secondary shortcut. |
+| **SCR-09** | **Search & Discover** | Mobile (390px) | Interactive category pills (`All`, `Study Groups`, `Workshops`, `Sports & Recreation`, `Campus Hangouts`), live instant search input, event cards with direct `Join Session`, `RSVP`, and peer `Connect` triggers. |
+| **SCR-10** | **Availability Status Modal** | Mobile / Bottom Sheet | Status options: "Available now" (emerald), "In class / Lab" (amber), "In library / Silent" (purple), "Busy / Do not disturb" (rose), "Commuting" (blue). Duration expiration presets (1h, until 6 PM, until tomorrow). |
+
+---
+
+## 8. Functional Sections & UX Flows
+
+### 8.1 Authentication
 
 The authentication flow is the entry point to ParchApp and was designed to minimize the effort required to access the application while clearly separating the needs of new users and returning users.
 
 The flow begins with a simple decision:
 
-**New user → Create account**  
-**Registered user → Sign in**
+**New user -> Create account**  
+**Registered user -> Sign in**
 
-![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-auth.png)
+![ParchApp UX Flow: Authentication](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-auth.png)
 
----
-
-### 1. Welcome Screen
-
-The Welcome screen is the first interaction with ParchApp. Instead of presenting a login form immediately, the interface first communicates the product's main value proposition:
+**Welcome Screen.** The Welcome screen is the first interaction with ParchApp. Instead of presenting a login form immediately, the interface first communicates the product's main value proposition:
 
 > **Find the time you share.**
+> Find when everyone is free, make the plan, and spend less time coordinating.
 
-The supporting message briefly explains the purpose of the application:
+The screen then presents two clear actions: **Get started** (new user) and **I already have an account** (returning user).
 
-> **Find when everyone is free, make the plan, and spend less time coordinating.**
-
-The screen then presents two clear actions:
-
-
-### 2. New User: Account Creation
-
-Selecting **Get started** opens the account creation flow.
-
-ParchApp provides two ways to register:
+**New User: Account Creation.** Selecting **Get started** opens the account creation flow. ParchApp provides two ways to register:
 
 - **Continue with Google**
 - **Create an account using email**
 
-The Google option is presented first, while the email form remains available as an alternative.
+*Design rationale:* The objective is to reduce the amount of information the user needs to enter before accessing the application. Using an existing Google account allows users to reuse an identity they already manage instead of creating and remembering another set of credentials.
 
-#### Design rationale
+**Returning User, Sign In.** Selecting **I already have an account** opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, that profile is presented **before** the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
 
-The objective is to reduce the amount of information the user needs to enter before accessing the application. Using an existing Google account allows users to reuse an identity they already manage instead of creating and remembering another set of credentials.
+### 8.2 Home Dashboard: The Central Coordination Hub
 
+After authentication, the user arrives at the **Home dashboard**. Home is the central point of the application because it concentrates the information and actions that are most relevant for day-to-day coordination.
 
-### 4. Returning User: Sign In
-
-Selecting **I already have an account** opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, the users can enter the application as quickly as possible. For this reason, the recognized profile is presented before the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
-
-
----
-
-## 2. Home Dashboard: The Central Coordination Hub
-
-After authentication, the user arrives at the **Home dashboard**.
-
-Home is the central point of the application because it concentrates the information and actions that are most relevant for day-to-day coordination.
-
-From this screen, the user can quickly understand:
-
-- their current availability,
-- their next free period,
-- their next activity,
-- today's plans,
-- pending alerts,
-- the main actions available.
+From this screen, the user can quickly understand: current availability, their next free period, their next activity, today's plans, pending alerts, and the main actions available.
 
 The dashboard also provides direct access to the most important ParchApp functionality:
 
@@ -210,11 +274,7 @@ The dashboard also provides direct access to the most important ParchApp functio
 
 This is intentionally placed as a highly visible action because availability comparison is one of the core mechanisms through which ParchApp creates value.
 
-### Value Provided
-
-The dashboard reduces navigation effort by bringing the most relevant coordination information into a single place.
-
-Instead of requiring the user to search through several screens before understanding what is happening, Home answers three basic questions:
+**Value Provided.** The dashboard reduces navigation effort by bringing the most relevant coordination information into a single place. Instead of requiring the user to search through several screens, Home answers three basic questions:
 
 > **What is happening?**  
 > **What requires my attention?**  
@@ -222,116 +282,39 @@ Instead of requiring the user to search through several screens before understan
 
 This makes Home the bridge between passive information and active coordination.
 
----
+### 8.3 Schedule Comparison: Core Coordination Flow
 
-# 3. Main Navigation
-
-The authenticated experience uses a persistent bottom navigation bar.
-
-This provides direct access to the main functional areas of ParchApp.
-
-The navigation is designed so that the user can move between the core coordination tasks without returning through multiple intermediate screens.
-
-The main sections are:
-
-- **Home**
-- **Groups**
-- **Schedule**
-- **Alerts**
-- **History**, when available in the current context
-
-Each section contributes differently to the overall value proposition.
-
----
-
-# 3.1 Home
-
-### Purpose
-
-Home provides a summary of the user's current coordination context.
-
-### Main Elements
-
-- Current availability status
-- Next free period
-- Next activity
-- Today's plans
-- Compare Availability action
-- Search
-- Profile access
-- Notifications
-
-### Value Provided
-
-Home reduces the time required to understand the user's current planning situation.
-
-It acts as a coordination dashboard rather than only a navigation screen.
-
----
-
-# 3.2 Schedule Comparison
-
-### Purpose
-
-
-This section addresses one of the central problems identified during the project, which is manually comparing multiple schedules requires unnecessary time and repeated communication. Instead of asking each participant "When are you free?" ParchApp calculates the overlap directly. The feature transforms fragmented availability information into a clear coordination decision.
+This section addresses one of the central problems identified during the project: manually comparing multiple schedules requires unnecessary time and repeated communication. Instead of asking each participant "When are you free?" ParchApp calculates the overlap directly. The feature transforms fragmented availability information into a clear coordination decision.
 
 The complete flow is:
 
 **Select participants -> Define duration -> Compare schedules -> Identify common availability -> Select a suitable slot -> Create the activity -> Send invitations -> Receive confirmation**
 
+![ParchApp UX Flow: Schedule](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
 
-![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
+**1. Participant Selection.** The coordination process begins by defining **who should participate in the activity**. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list**. Users can select multiple friends (1–5 classmates), review the current selection, and remove participants at any moment while the comparison is active.
 
+*Design rationale:* The friend list is presented through a contextual selector because displaying every contact permanently would consume valuable screen space and distract from the schedule, which is the main focus of this view. This interaction applies the principle of **progressive disclosure**: the full list of friends is only displayed when the user needs to modify the group. Once selected, participants remain visible as compact chips so the user can immediately understand who is currently included in the comparison.
 
-### 1. Participant Selection
+**2. Activity Duration.** Before searching for mutual availability, the organizer specifies **how much time the activity requires**:
 
-The coordination process begins by defining **who should participate in the activity**. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list**. Users can select multiple friends, review the current selection, and remove participants at any moment while the comparison is active.
+`30 min` · `45 min` · `1 h` · `1.5 h` · `2 h` · `Custom`
 
-#### Design rationale
+The most frequent options are immediately available, while **Custom** opens a scrollable bottom sheet with more specific durations.
 
-The friend list is presented through a contextual selector because displaying every contact permanently would consume valuable screen space and distract from the schedule, which is the main focus of this view.
+*Design rationale:* A shared free period is only useful when it is long enough for the intended activity. A 30-minute overlap may work for a short coffee meeting but not for a two-hour study session. For this reason, duration is treated as an **input to the availability calculation** rather than something the user defines after selecting a slot. The predefined duration buttons support **recognition rather than recall**: common alternatives can be selected with one tap. At the same time, the Custom selector uses progressive disclosure so less common options remain available without overloading the primary interface.
 
-This interaction applies the principle of **progressive disclosure**, the full list of friends is only displayed when the user needs to modify the group. Once selected, participants remain visible as compact chips. This allows the user to immediately understand who is currently included in the comparison without keeping the complete friend list open.
-
-
-### 2. Activity Duration
-
-Before searching for mutual availability, the organizer specifies **how much time the activity requires**.
-
-The interface provides quick duration options such as:
-
-`30 min` · `45 min` · `1 h` · `2 h` · `Custom`
-
-The most frequent options are immediately available, while **Custom** opens an additional selector containing more specific durations.
-
-#### Design rationale
-
-A shared free period is only useful when it is long enough for the intended activity. A 30-minute overlap may work for a short coffee meeting but not for a two-hour study session. For this reason, duration is treated as an input to the availability calculation rather than something the user defines after selecting a slot. The predefined duration buttons support recognition rather than recall, instead of asking users to manually enter a time every time, common alternatives can be selected with one tap. At the same time, displaying every possible duration on the main screen would create unnecessary visual complexity. The Custom selector therefore uses progressive disclosure, less common options remain available without overloading the primary interface.
-
-
-### 3. Schedule Comparison
-
-After selecting the participants and required duration, ParchApp combines the relevant schedules into a *ingle visual comparison.
-
-The interface uses a deliberately simple visual hierarchy:
+**3. Schedule Comparison.** After selecting the participants and required duration, ParchApp combines the relevant schedules into a single visual comparison. The interface uses a deliberately simple visual hierarchy:
 
 | Schedule information | Visual representation | Purpose |
 |---|---|---|
-| User's own activities | Blue | Display the user's calendar with detail |
-| Friends' unavailable periods | Grey | Indicate that a participant is unavailable |
+| User's own activities | Blue | Display the user's calendar with detail (name, time, location) |
+| Friends' unavailable periods | Grey / Slate | Indicate that a participant is unavailable (anonymized, no event details) |
 | Mutual free periods | Green | Highlight feasible coordination opportunities |
 
 ParchApp also displays different levels of information depending on whose calendar is represented. The user's own activities can contain details such as the activity name, time, and location. Friends' unavailable periods, however, are intentionally simplified and only identify the participant.
 
-#### Design rationale
-
-The purpose of the screen is not to reproduce several complete calendars side by side. Its purpose is to help the organizer answer one question quickly:
-
-> **When can everyone meet?**
-
-Displaying full information from every participant would increase cognitive load and make the calendar harder to scan. ParchApp therefore reduces other users' schedules to the information required for coordination, which are whether they are available or unavailable. The use of three clearly differentiated visual states also allows the organizer to understand the schedule without reading every block individually.
-
+*Design rationale:* The purpose of the screen is not to reproduce several complete calendars side by side. Its purpose is to help the organizer answer one question quickly: **When can everyone meet?** Displaying full information from every participant would increase cognitive load and make the calendar harder to scan. ParchApp therefore reduces other users' schedules to the information required for coordination: whether they are available or unavailable. The use of three clearly differentiated visual states allows the organizer to understand the schedule without reading every block individually.
 
 This design provides:
 
@@ -340,139 +323,56 @@ This design provides:
 - **Greater privacy**, by limiting unnecessary calendar information.
 - **Immediate identification of feasible options**, through the green availability areas.
 
+**4. Creating an Activity.** Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: **Find a time → Select a slot → Create the plan**. Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison—such as participants, date, and selected time slot—can be reused instead of being entered again.
 
-### 4. Creating an Activity
-
-Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: **Find a time -> Select a slot -> Create the plan**
-
-Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison such as participants, date, and selected time slot can be reused instead of being entered again.
-
-#### Design rationale
-
-Finding availability solves only the first part of the coordination problem. The group still needs a concrete proposal. If ParchApp stopped after identifying a common free period, the organizer would still need to move to another tool, recreate the plan, and communicate it manually to the participants. For this reason, activity creation is placed directly after schedule comparison. This reduces the distance between discovering an opportunity and acting on it. The creation interface is also presented contextually so the user does not lose the schedule that produced the recommendation. Information already known by the system is preserved whenever possible. This follows an important UX principle:
+*Design rationale:* Finding availability solves only the first part of the coordination problem. The group still needs a concrete proposal. If ParchApp stopped after identifying a common free period, the organizer would still need to move to another tool, recreate the plan, and communicate it manually to the participants. For this reason, activity creation is placed directly after schedule comparison, reducing the distance between discovering an opportunity and acting on it. This follows an important UX principle:
 
 > **Do not ask users to repeat information that the system already knows.**
 
-After reviewing the activity, the organizer can use **Confirm & Send** to create the plan and notify the selected participants.
+After reviewing the activity, the organizer can use **Confirm & Send** to create the plan and notify the selected participants, ending in the Activity Created & Confirmed state (SCR-08), which includes a celebratory confirmation, calendar sync acknowledgement, and invite dispatch feedback.
 
----
+### 8.4 Groups
 
-# 3.3 Groups
+**Purpose.** The Groups section allows users to manage recurring groups of people:
 
+- study groups
+- sports groups
+- friendship groups
+- project teams
 
-The Groups module was designed to support recurring coordination between people who frequently organize activities together. Instead of treating every activity as an isolated event, ParchApp allows users to maintain persistent groups where members, upcoming plans, participation status, and previous activities remain connected. 
+**Value Provided.** Many activities involve the same participants repeatedly. Without persistent groups, users would have to select the same people every time they organize a new activity. Groups therefore reduce repetitive coordination effort and make future planning faster. Each group provides a dedicated hub with a featured upcoming plan, confirmation progress (e.g. 66% dual-color progress bar), member directory with semester/major tags, and a historical activity archive (e.g. "Afternoon Coffee & Study", "Blitz Soccer Tournament").
 
-![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-groups.png)
+### 8.5 Alerts and Notifications
 
-### 1. Group Overview
+**Purpose.** The Alerts section centralizes relevant changes and pending actions, surfaced through the persistent notification bell with real-time badges. Examples include:
 
-The main Groups screen displays the different groups to which the user belongs.
+- new invitations
+- activity updates
+- reminders
+- pending responses
+- confirmations
 
-#### Design rationale
+**Value Provided.** One of the problems with coordination through messaging applications is that important decisions become mixed with unrelated conversations. ParchApp separates coordination-related information into a dedicated space, making it easier for users to understand what requires attention without searching through long conversation threads.
 
-Users may coordinate with different social circles for different purposes, such as study groups, sports teams, or friendship groups. Displaying each group as a separate card creates a clear visual separation between these coordination contexts. The card intentionally summarizes only the most important information. Users can understand the current state of a group without opening it first.
+### 8.6 Profile
 
+**Purpose.** The Profile section centralizes the user's personal information and scheduling preferences. The user can manage:
 
-### 2. Creating a Group
+- academic profile information
+- availability
+- schedule settings
+- privacy rules
+- calendar synchronization
+- groups
+- application preferences
 
-The create group action is deliberately prominent at the top of the Groups section. The creation flow allows the user to define the group and invite participants through different mechanisms, including:
+**Value Provided.** Profile settings allow ParchApp to personalize the coordination experience while giving users control over how their information is used. This is particularly important for schedule privacy: ParchApp does not need to expose the complete details of another person's calendar in order to coordinate availability.
 
-- Group name
-- Activity date and time
-- Shareable group link
-- QR code
-- Email invitations
+### 8.7 Search and Discover
 
-#### Design rationale
+**Purpose.** The Search / Discover section allows users to explore activities, sessions, groups, and opportunities with instant category pills (`All`, `Study Groups`, `Workshops`, `Sports & Recreation`, `Campus Hangouts`), live search, and direct `Join Session`, `RSVP`, and `Connect` triggers.
 
-Creating a group often involves participants who may not yet be connected inside ParchApp. For this reason, the interface does not rely on only one invitation method. A shareable link provides a fast option for messaging platforms, while email and QR code alternatives support different contexts. This reduces the amount of manual work required from the organizer.
-
-
-### 3. Group Detail
-
-Selecting a group opens a dedicated space containing the information related specifically to that social context. Instead of mixing group information with the rest of the application, the detail screen brings together:
-
-- Current or next activity
-- Activity confirmation progress
-- Pending responses
-- Group members
-- Participation status
-- Recent activities
-- Access to new activity creation
-
-#### Design rationale
-
-A group can generate several activities over time. For this reason, ParchApp treats the group as a persistent coordination space rather than a single event.
-
-
-
-The most relevant activity is positioned prominently near the top of the group detail screen.
-
-
-
----
-
----
-
-# 3.4 Alerts and Notifications
-
-### Purpose
-
-The Alerts section centralizes relevant changes and pending actions.
-
-Examples include:
-
-- new invitations,
-- activity updates,
-- reminders,
-- pending responses,
-- confirmations.
-
-### Value Provided
-
-One of the problems with coordination through messaging applications is that important decisions become mixed with unrelated conversations.
-
-ParchApp separates coordination-related information into a dedicated space.
-
-This makes it easier for users to understand what requires attention without searching through long conversation threads.
-
----
-
-# 3.5 Profile
-
-### Purpose
-
-The Profile section centralizes the user's personal information and scheduling preferences.
-
-The user can manage:
-
-- academic profile information,
-- availability,
-- schedule settings,
-- privacy rules,
-- calendar synchronization,
-- groups,
-- application preferences.
-
-### Value Provided
-
-Profile settings allow ParchApp to personalize the coordination experience while giving users control over how their information is used.
-
-This is particularly important for schedule privacy.
-
-ParchApp does not need to expose the complete details of another person's calendar in order to coordinate availability.
-
----
-
-# 3.6 Search and Discover
-
-### Purpose
-
-The Search / Discover section allows users to explore activities, sessions, groups, and opportunities.
-
-### Value Provided
-
-Schedule coordination answers:
+**Value Provided.** Schedule coordination answers:
 
 > **When can we meet?**
 
@@ -482,32 +382,41 @@ Discovery can support the next question:
 
 This extends ParchApp from schedule coordination toward activity planning without changing its main coordination purpose.
 
----
+### 8.8 Availability Status
 
-# 3.7 Availability Status
+**Purpose.** Users can communicate their current availability through contextual states, shown in a bottom-sheet modal (SCR-10):
 
-### Purpose
+| Status | Visual anchor |
+|---|---|
+| Available now | Emerald |
+| In class / Lab | Amber |
+| In library / Silent | Purple |
+| Busy / Do not disturb | Rose |
+| Commuting | Blue |
 
-Users can communicate their current availability through contextual states such as:
+Each status supports duration expiration presets (1h, until a specific time, until tomorrow).
 
-- Available now
-- In class
-- Deep focus
-- Busy / Personal
-- Commute / Transit
+**Value Provided.** A calendar does not always represent a person's real willingness to participate at a specific moment. Availability status adds lightweight contextual information that can complement calendar-based availability, allowing the application to represent a more realistic coordination context.
 
-### Value Provided
+### 8.9 From Availability to Activity
 
-A calendar does not always represent a person's real willingness to participate at a specific moment.
-
-Availability status adds lightweight contextual information that can complement calendar-based availability.
-
-This allows the application to represent a more realistic coordination context.
+The strongest UX flow in the prototype is the transition from schedule comparison to activity creation. It transforms fragmented availability information into a clear coordination decision and then into a concrete, notified plan in the fewest possible steps.
 
 ---
 
-# 4. From Availability to Activity
+## 9. Engineering Roadmap & Key Performance Indicators (KPIs)
 
-The strongest UX flow in the prototype is the transition from schedule comparison to activity creation.
+### 9.1 Quantitative Success Metrics
+
+1. **Time-to-Plan:** Reduction of group coordination time from >15 minutes (chat group consensus) to under 90 seconds.
+2. **RSVP Velocity:** Greater than 85% RSVP confirmation rate within 4 hours of activity creation.
+3. **Calendar Integration Retention:** >75% of active users maintaining connected two-way calendar sync after 30 days.
+
+### 9.2 Phased Roadmap
+
+- **Phase 1 (Active Milestone):** High-fidelity interactive UI screens, design token stabilization, 3-destination navigation harmonization, and mobile scroll verification.
+- **Phase 2 (Integration & Calendar Sync):** Google Calendar and Microsoft 365 OAuth integrations with client-side privacy hashing for schedule blocks.
+- **Phase 3 (Smart Notification Service):** Webhook-driven push notifications for upcoming plan confirmations, conflict alerts, and friend status updates.
+- **Phase 4 (Campus Indoor Logistics):** Integration of campus building floor plans and indoor walking estimations to library study rooms.
 
 
