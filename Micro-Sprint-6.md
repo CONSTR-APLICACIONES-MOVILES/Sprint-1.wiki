@@ -276,51 +276,149 @@ The complete flow is:
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
 
 
-
 ### 1. Participant Selection
 
-The coordination process begins by defining who should be included in the activity. The user can open the friend selector, choose multiple participants, and modify the selection while the comparison is active.
+The coordination process begins by defining **who should participate in the activity**. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list**. Users can select multiple friends, review the current selection, and remove participants at any moment while the comparison is active.
 
 #### Design rationale
 
-Group participation is not always fixed. An organizer may initially plan with several friends and later decide to continue with a smaller group. For this reason, participant selection remains editable instead of being treated as a one-time configuration step. If a participant is removed, ParchApp recalculates availability using only the remaining users.
+The friend list is presented through a contextual selector because displaying every contact permanently would consume valuable screen space and distract from the schedule, which is the main focus of this view.
+
+This interaction applies the principle of **progressive disclosure**: the full list of friends is only displayed when the user needs to modify the group.
+
+Once selected, participants remain visible as compact chips. This allows the user to immediately understand who is currently included in the comparison without keeping the complete friend list open.
+
+The selection also remains editable because group participation can change during coordination. If the organizer removes or adds someone, ParchApp recalculates the available slots without requiring the entire process to start again.
+
+Therefore, this design provides:
+
+- **Less visual clutter**, since the friend list is hidden until needed.
+- **Clear system status**, because selected participants remain visible.
+- **Flexible coordination**, because participants can be added or removed at any time.
+- **Reduced repetition**, because the comparison is recalculated instead of restarted.
+
+---
 
 ### 2. Activity Duration
 
-Before searching for mutual availability, the user specifies the amount of time required for the activity. The prototype provides quick duration options such as `30 min` · `45 min` · `1 h` · `2 h` · `Custom`
+Before searching for mutual availability, the organizer specifies **how much time the activity requires**.
+
+The interface provides quick duration options such as:
+
+`30 min` · `45 min` · `1 h` · `2 h` · `Custom`
+
+The most frequent options are immediately available, while **Custom** opens an additional selector containing more specific durations.
 
 #### Design rationale
 
-A shared free period is only useful if it is long enough for the intended activity. For example, 30 minutes may be sufficient for a short meeting but not for a two-hour study session. Therefore, ParchApp does not only identify overlapping free time, it identifies overlapping time that satisfies the duration requirement.
+A shared free period is only useful when it is long enough for the intended activity. A 30-minute overlap may work for a short coffee meeting but not for a two-hour study session.
 
-The Custom option allows users to choose durations that are not included among the predefined shortcuts. This gives the scheduling engine more flexibility while keeping the main interface simple.
+For this reason, duration is treated as an input to the availability calculation rather than something the user defines after selecting a slot.
 
+The predefined duration buttons support **recognition rather than recall**: instead of asking users to manually enter a time every time, common alternatives can be selected with one tap.
+
+At the same time, displaying every possible duration on the main screen would create unnecessary visual complexity. The **Custom selector** therefore uses progressive disclosure: less common options remain available without overloading the primary interface.
+
+This design provides:
+
+- **Faster selection** for common activity durations.
+- **More relevant recommendations**, because only slots long enough for the activity are shown.
+- **Flexibility**, through the Custom option.
+- **A cleaner interface**, because uncommon durations are hidden until requested.
+
+The objective is not simply to answer:
+
+> **When are we all free?**
+
+but rather:
+
+> **When are we all free for the amount of time we actually need?**
+
+---
 
 ### 3. Schedule Comparison
 
-After selecting participants and duration, ParchApp compares the relevant schedules in a single visualization. The interface distinguishes the information using a simple visual hierarchy:
+After selecting the participants and required duration, ParchApp combines the relevant schedules into a **single visual comparison**.
+
+The interface uses a deliberately simple visual hierarchy:
 
 | Schedule information | Visual representation | Purpose |
 |---|---|---|
-| User's own activities | Blue | Show the user's calendar with detail |
+| User's own activities | Blue | Display the user's calendar with detail |
 | Friends' unavailable periods | Grey | Indicate that a participant is unavailable |
 | Mutual free periods | Green | Highlight feasible coordination opportunities |
 
-ParchApp intentionally displays different levels of information depending on whose calendar is being viewed. For the current user, blue activity blocks can contain relevant information such as activity or class name, time and additional details. For another participant, the interface only communicates that the person is unavailable.
+ParchApp also displays different levels of information depending on whose calendar is represented.
+
+The user's own activities can contain details such as the activity name, time, and location. Friends' unavailable periods, however, are intentionally simplified and only identify the participant.
 
 #### Design rationale
 
-The research showed that group coordination often requires users to manually compare calendars, screenshots, and messages. This becomes more difficult as more participants are added, however the schedule module consolidates that information into one visual comparison.
+The purpose of the screen is not to reproduce several complete calendars side by side. Its purpose is to help the organizer answer one question quickly:
 
+> **When can everyone meet?**
 
+Displaying full information from every participant would increase cognitive load and make the calendar harder to scan. ParchApp therefore reduces other users' schedules to the information required for coordination: **whether they are available or unavailable**.
+
+The use of three clearly differentiated visual states also allows the organizer to understand the schedule without reading every block individually.
+
+The design therefore follows two principles:
+
+**Visual prioritization:** information directly related to the user's own schedule receives more detail, while supporting information remains visually secondary.
+
+**Privacy by design:** another person's calendar details are unnecessary for the coordination decision and therefore do not need to be exposed.
+
+The green mutual-availability blocks then become the most important result of the comparison. Instead of requiring the organizer to mentally overlap several schedules, ParchApp performs that interpretation and presents the result directly.
+
+This design provides:
+
+- **Lower cognitive load**, because several schedules are consolidated into one view.
+- **Fast visual scanning**, through consistent color roles.
+- **Greater privacy**, by limiting unnecessary calendar information.
+- **Immediate identification of feasible options**, through the green availability areas.
+
+In this way, the calendar becomes a **decision-support interface**, rather than simply another personal calendar.
+
+---
 
 ### 4. Creating an Activity
 
-Once a suitable slot has been selected, the user can directly transform it into an activity. The scheduling flow therefore moves naturally from **Find a time → Select a slot → Create the plan** 
+Once a suitable common slot has been identified, the organizer can immediately transform it into an activity.
+
+The interaction follows a continuous flow:
+
+**Find a time → Select a slot → Create the plan**
+
+Users can start activity creation either from the Schedule action or directly from one of the available recommended slots.
+
+When the activity creation interface opens, information already established during the comparison—such as participants, date, and selected time slot—can be reused instead of being entered again.
 
 #### Design rationale
 
-Finding availability is only one part of coordination, a group also needs a concrete proposal, therefore ParchApp connects availability analysis with activity creation instead of forcing the user to move to another application.
+Finding availability solves only the first part of the coordination problem. The group still needs a concrete proposal.
+
+If ParchApp stopped after identifying a common free period, the organizer would still need to move to another tool, recreate the plan, and communicate it manually to the participants.
+
+For this reason, **activity creation is placed directly after schedule comparison**. This reduces the distance between discovering an opportunity and acting on it.
+
+The creation interface is also presented contextually so the user does not lose the schedule that produced the recommendation. Information already known by the system is preserved whenever possible.
+
+This follows an important UX principle:
+
+> **Do not ask users to repeat information that the system already knows.**
+
+After reviewing the activity, the organizer can use **Confirm & Send** to create the plan and notify the selected participants.
+
+A dedicated success state then confirms that the action was completed.
+
+This design provides:
+
+- **Continuity**, because comparison and planning belong to the same flow.
+- **Less data entry**, by reusing previous decisions.
+- **Lower execution effort**, because users do not need to move to another application.
+- **Clear feedback**, because the system explicitly confirms successful creation.
+
+As a result, ParchApp does not only identify availability. It helps transform that availability into an actual group plan.
 
 
 
