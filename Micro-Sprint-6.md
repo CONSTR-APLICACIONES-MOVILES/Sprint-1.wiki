@@ -178,20 +178,20 @@ Together, these components support the main value proposition of ParchApp: reduc
 
 ---
 
-## 5.1 Authentication
+## 1. Authentication
 
 
 The authentication flow is the entry point to ParchApp and was designed to minimize the effort required to access the application while clearly separating the needs of new users and returning users.
 
 The flow begins with a simple decision:
 
-*New user → Create account*  
-*Registered user → Sign in*
+*New user -> Create account*  
+*Registered user -> Sign in*
 
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-auth.png)
 
 
-### Welcome Screen
+### 1. Welcome Screen
 
 The Welcome screen is the first interaction with ParchApp. Instead of presenting a login form immediately, the interface first communicates the product's main value proposition:
 
@@ -204,7 +204,7 @@ The supporting message briefly explains the purpose of the application:
 The screen then presents two clear actions:
 
 
-### New User — Account Creation
+### 2. New User: Account Creation
 
 Selecting *Get started* opens the account creation flow.
 
@@ -218,14 +218,14 @@ The Google option is presented first, while the email form remains available as 
 The objective is to reduce the amount of information the user needs to enter before accessing the application. Using an existing Google account allows users to reuse an identity they already manage instead of creating and remembering another set of credentials.
 
 
-### Returning User — Sign In
+### 4. Returning User: Sign In
 
 Selecting *I already have an account* opens the returning-user authentication flow. If ParchApp recognizes a previously used profile, the users can enter the application as quickly as possible. For this reason, the recognized profile is presented before the complete login form. Instead of requiring the user to enter the same credentials on every visit, ParchApp provides a direct continuation path. This reduces repeated interaction and makes the authentication experience more efficient.
 
 
 ---
 
-## 5.2 Home Dashboard 
+## 2. Home Dashboard: The Central Coordination Hub
 
 After authentication, the user arrives at the *Home dashboard*.
 
@@ -261,7 +261,7 @@ This makes Home the bridge between passive information and active coordination.
 
 ---
 
-# 5.3 Schedule Comparison
+# 3 Schedule Comparison
 
 ### Purpose
 
@@ -270,13 +270,13 @@ This section addresses one of the central problems identified during the project
 
 The complete flow is:
 
-*Select participants → Define duration → Compare schedules → Identify common availability → Select a suitable slot → Create the activity → Send invitations → Receive confirmation*
+*Select participants -> Define duration -> Compare schedules -> Identify common availability ->> Select a suitable slot -> Create the activity -> Send invitations -> Receive confirmation*
 
 
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-schedule.png)
 
 
-### Participant Selection
+### 1. Participant Selection
 
 The coordination process begins by defining *who should participate in the activity. Instead of permanently displaying the complete friend list on the Schedule screen, ParchApp uses an **Add Friends control that opens a selectable list*. Users can select multiple friends, review the current selection, and remove participants at any moment while the comparison is active.
 
@@ -285,7 +285,7 @@ The friend list is presented through a contextual selector because displaying ev
 This interaction applies the principle of *progressive disclosure*, the full list of friends is only displayed when the user needs to modify the group. Once selected, participants remain visible as compact chips. This allows the user to immediately understand who is currently included in the comparison without keeping the complete friend list open.
 
 
-### Activity Duration
+### 2. Activity Duration
 
 Before searching for mutual availability, the organizer specifies *how much time the activity requires*.
 
@@ -298,7 +298,7 @@ The most frequent options are immediately available, while *Custom* opens an add
 A shared free period is only useful when it is long enough for the intended activity. A 30-minute overlap may work for a short coffee meeting but not for a two-hour study session. For this reason, duration is treated as an input to the availability calculation rather than something the user defines after selecting a slot. The predefined duration buttons support recognition rather than recall, instead of asking users to manually enter a time every time, common alternatives can be selected with one tap. At the same time, displaying every possible duration on the main screen would create unnecessary visual complexity. The Custom selector therefore uses progressive disclosure, less common options remain available without overloading the primary interface.
 
 
-### Schedule Comparison
+### 3. Schedule Comparison
 
 After selecting the participants and required duration, ParchApp combines the relevant schedules into a *ingle visual comparison.
 
@@ -327,11 +327,11 @@ This design provides:
 - *Immediate identification of feasible options*, through the green availability areas.
 
 
-### Creating an Activity
+### 4. Creating an Activity
 
-Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: *Find a time → Select a slot → Create the plan*
+Once a suitable common slot has been identified, the organizer can immediately transform it into an activity. The interaction follows a continuous flow: *Find a time -> Select a slot > Create the plan*
 
-Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison—such as participants, date, and selected time slot—can be reused instead of being entered again.
+Users can start activity creation either from the Schedule action or directly from one of the available recommended slots. When the activity creation interface opens, information already established during the comparison such as participants, date, and selected time slot can be reused instead of being entered again.
 
 #### Design rationale
 
@@ -343,7 +343,7 @@ After reviewing the activity, the organizer can use *Confirm & Send* to create t
 
 ---
 
-# 5.4 Groups
+# 3.3 Groups
 
 
 The **Groups module** was designed to support recurring coordination between people who frequently organize activities together. Instead of treating every activity as an isolated event, ParchApp keeps each group as a persistent coordination space where users can see:
@@ -359,7 +359,7 @@ The **Groups module** was designed to support recurring coordination between peo
 ![ParchApp UX Flow](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS6/UX-groups.png)
 
 
-### Group Overview
+### 1. Group Overview
 
 Each group is displayed as a card with key information such as the group name, members, next activity, and calendar synchronization status. The card format helps users quickly distinguish between different social circles and understand what is happening next without opening every group. This reduces repeated setup because users do not need to select the same participants every time they organize a new activity.
 
@@ -367,9 +367,11 @@ Users can create a group and invite participants through a link, QR code, or ema
 
 Upcoming activities are prioritized at the top because they require more attention, while completed and previous activities remain available as history. This creates a clear information hierarchy, current and future coordination first, past activities second.
 
+Additionally, users can quickly identify the status of each group through visual indicators such as activity levels, upcoming events, participant confirmations, pending responses, and calendar synchronization. This provides an at-a-glance understanding of which groups need attention and helps users prioritize their actions without having to open each group individually.
+
 ---
 
-# 5.5 Alerts and Notifications
+# 3.4 Alerts and Notifications
 
 ### Purpose
 
@@ -393,7 +395,7 @@ This makes it easier for users to understand what requires attention without sea
 
 ---
 
-# 5.6 Profile
+# 3.5 Profile
 
 ### Purpose
 
@@ -419,7 +421,7 @@ ParchApp does not need to expose the complete details of another person's calend
 
 ---
 
-# 5.7 Search and Discover
+# 3.6 Search and Discover
 
 ### Purpose
 
@@ -439,7 +441,7 @@ This extends ParchApp from schedule coordination toward activity planning withou
 
 ---
 
-# 5.8 Availability Status
+# 3.7 Availability Status
 
 ### Purpose
 
@@ -459,7 +461,12 @@ Availability status adds lightweight contextual information that can complement 
 
 This allows the application to represent a more realistic coordination context.
 
+---
 
+# 4. From Availability to Activity
+
+The strongest UX flow in the prototype is the transition from schedule comparison to activity creation.
+---
 
 ---
 
@@ -480,7 +487,7 @@ In accordance with streamlined mobile ergonomics, ParchApp employs an uncluttere
 └────────────────────────────────────────────────────────┘
 ```
 
-1. **Home (⌂):** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
+1. **Home:** Central cockpit. Features the student status indicator ("Available now"), friend calendar sync card, today's active plans stack with countdowns, active groups carousel, and the "+ New Activity" primary FAB.
 2. **Groups:** Directory of enrolled academic study pods and social circles, with active counts, member tags, and direct chat/schedule shortcuts.
 3. **Schedule:** Interactive multi-friend timeline comparator, duration filter chips, privacy-masked schedule overlays, and modular common free slot detection.
 
