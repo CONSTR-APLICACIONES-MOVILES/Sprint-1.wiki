@@ -228,10 +228,6 @@ Selecting *I already have an account* opens the returning-user authentication fl
 
 ---
 
-Aquí tienes la sección **5.2** para tu nueva wiki, sin emojis ni guiones, corta pero completa y en el estilo de tu documento:
-
----
-
 ## 5.2 Home Dashboard: The Central Coordination Hub
 
 <img width="362" height="767" alt="image" src="https://github.com/user-attachments/assets/9af52cf8-fda4-4b1b-8f3d-a604f25cd8ec" />
@@ -566,15 +562,15 @@ Registered user ──► Sign in (recognized profile fast-path)
 
 
 
-## 9. Engineering Roadmap & Key Performance Indicators (KPIs)
+## 8. Engineering Roadmap & Key Performance Indicators (KPIs)
 
-### 9.1 Quantitative Success Metrics
+### 8.1 Quantitative Success Metrics
 
 1. **Time-to-Plan:** Reduction of group coordination time from >15 minutes (chat group consensus) to under 90 seconds.
 2. **RSVP Velocity:** Greater than 85% RSVP confirmation rate within 4 hours of activity creation.
 3. **Calendar Integration Retention:** >75% of active users maintaining connected two-way calendar sync after 30 days.
 
-### 9.2 Phased Roadmap
+### 8.2 Phased Roadmap
 
 - **Phase 1 (Active Milestone):** High-fidelity interactive UI screens, design token stabilization, 3-destination navigation harmonization, and mobile scroll verification.
 - **Phase 2 (Integration & Calendar Sync):** Google Calendar and Microsoft 365 OAuth integrations with client-side privacy hashing for schedule blocks.
