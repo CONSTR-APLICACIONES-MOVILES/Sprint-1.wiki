@@ -1,3 +1,8 @@
+
+The native Flutter implementation of ParchApp can be found in the following repository:
+
+[**Sprint 2 — Flutter UI Development Repository**](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-2.git)
+
 # Smart Features, CAS Features and Native Prototype
 
 ## 1. Value Proposition
