@@ -78,7 +78,7 @@ The native version applies appropriate form controls, validation states and prim
 - Consistent primary actions.
 - Error and validation states.
 
-> Add screenshot of the native Authentication view here.
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/create%20an%20account.png" width="350">
 
 ## View 3 — Authentication - Create an account
 
@@ -212,11 +212,10 @@ The View is responsible for displaying the schedule, participant selection, dura
 
 The scheduling logic is handled outside the View through the use case and availability service, which compare busy periods and calculate the common time slots based on the current context.
 
-> Add screenshot of the native Schedule view here.
-
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/schedule.png" width="350">
 ---
 
-## View 8 — Friend Selection
+## View 9 — Friend Selection
 
 **Implemented by:** [Team member]  
 **Language / Framework:** Flutter / Dart  
@@ -241,46 +240,6 @@ The selected participants represent the current social context. When this contex
 
 ---
 
-## View 9 — Common Availability
 
-**Implemented by:** [Team member]  
-**Language / Framework:** Flutter / Dart  
-**Architectural Pattern:** MVVM
-
-This view presents the time intervals in which all selected participants are available for the requested duration.
-
-Instead of requiring the user to manually interpret multiple schedules, ParchApp transforms the information into actionable alternatives.
-
-**UI/UX concepts applied:**
-- Green semantic feedback for availability.
-- Clear selection states.
-- Action-oriented information.
-- Bottom-sheet interaction.
-
-**Smart feature contribution:**
-
-The available slots are generated from the combination of personal busy blocks, friends' busy blocks and the requested duration.
-
-> Add screenshot of the Common Availability bottom sheet here.
-
----
-
-## View 10 — Schedule Interaction State
-
-**Implemented by:** [Team member]  
-**Language / Framework:** Flutter / Dart  
-**Architectural Pattern:** MVVM
-
-This view demonstrates that the native prototype is not static.
-
-For example, when the user changes the meeting duration from one hour to two hours, ParchApp recalculates which intervals remain valid and immediately updates the interface.
-
-**UI/UX concepts applied:**
-- Dynamic feedback.
-- Selected/unselected states.
-- Reactive interface.
-- Consistent visual hierarchy.
-
-> Add screenshot showing a different duration/day/participant configuration here.
 
 ---
