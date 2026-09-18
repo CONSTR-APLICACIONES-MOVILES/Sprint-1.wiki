@@ -78,7 +78,6 @@ The native version applies appropriate form controls, validation states and prim
 - Consistent primary actions.
 - Error and validation states.
 
-<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/create%20an%20account.png" width="350">
 
 ## View 3 — Authentication - Create an account
 
@@ -99,9 +98,9 @@ The Create an Account view allows new users to register and start using ParchApp
 
 **Architectural implementation:**
 
-
 The View is responsible for displaying the form and capturing user interactions, while the ViewModel manages the registration state, validation results, loading states, and errors.
 
+<img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/create%20an%20account.png" width="350">
 
 ---
 
