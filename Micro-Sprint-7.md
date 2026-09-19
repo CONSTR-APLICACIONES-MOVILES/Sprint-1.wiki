@@ -146,7 +146,8 @@ Rather than duplicating full screens for every secondary interaction, this view 
 
 <img width="662" height="830" alt="HOMESCREEN" src="https://github.com/user-attachments/assets/9b4ecffd-20f4-44b7-9aa0-c37f383a3bce" />
 
-
+### Native Prototype Video Demonstration
+[https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2](https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2)
 ---
 
 ## View 5 - Group Details: Roomies Main St
@@ -172,6 +173,9 @@ To keep the codebase consistent, the "Compare Roommate Schedules" and "Create Ac
 
 <img width="687" height="812" alt="Group Details" src="https://github.com/user-attachments/assets/313b7499-3908-47ad-8a2e-fe1393f3d4c6" />
 
+### Native Prototype Video Demonstration
+[https://www.youtube.com/watch?v=BEzSr44oWNo&list=PLIambY0uc7Io&index=3](https://www.youtube.com/watch?v=BEzSr44oWNo&list=PLIambY0uc7Io&index=3)
+
 ---
 ## View 6 - Create Group
 
@@ -196,6 +200,8 @@ The QR code is rendered as a fully native 6×6 matrix built from `View` cells (n
 
 <img width="677" height="826" alt="Create Group" src="https://github.com/user-attachments/assets/7c08fc58-74fe-41ab-8cf8-9694081200d0" />
 
+### Native Prototype Video Demonstration
+[https://www.youtube.com/watch?v=DW-qVlUaKDI&list=PLIambY0uc7Io&index=4](https://www.youtube.com/watch?v=DW-qVlUaKDI&list=PLIambY0uc7Io&index=4)
 
 ---
 
