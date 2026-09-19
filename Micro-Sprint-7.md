@@ -67,7 +67,7 @@ The native implementation preserves the branding, typography, color palette and 
 
 ---
 
-## View 2 - Authentication - Log In
+## View 2 - Authentication: Log In
 
 **Implemented by:** Juan David Guzmán Casadiego
 
@@ -146,9 +146,7 @@ Rather than duplicating full screens for every secondary interaction, this view 
 
 <img width="662" height="830" alt="HOMESCREEN" src="https://github.com/user-attachments/assets/9b4ecffd-20f4-44b7-9aa0-c37f383a3bce" />
 
-### Native Prototype Video Demonstration
-
-[https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2](https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2)
+### Native Prototype Video Demonstration [https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2](https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2)
 ---
 
 ## View 5 - Group Details: Roomies Main St
