@@ -82,6 +82,10 @@ The native version applies appropriate form controls, validation states and prim
 - Input feedback.
 - Consistent primary actions.
 - Error and validation states.
+### Native Prototype - Video Demonstration
+<a href="https://youtube.com/shorts/vmQSO5ieOyI?feature=share">
+  https://img.youtube.com/vi/vmQSO5ieOyI/maxresdefault.jpg
+</a>
 
 
 ## View 3 - Authentication - Create an account
