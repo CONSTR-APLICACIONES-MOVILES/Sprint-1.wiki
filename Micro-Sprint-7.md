@@ -147,6 +147,7 @@ Rather than duplicating full screens for every secondary interaction, this view 
 <img width="662" height="830" alt="HOMESCREEN" src="https://github.com/user-attachments/assets/9b4ecffd-20f4-44b7-9aa0-c37f383a3bce" />
 
 ### Native Prototype Video Demonstration
+
 [https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2](https://www.youtube.com/watch?v=nhVvQLsZCm0&list=PLIambY0uc7Io&index=2)
 ---
 
@@ -301,7 +302,55 @@ The selected participants represent the current social context. When this contex
 > Add screenshot of the Friend Selection bottom sheet here.
 
 ---
+## View 11 - Activity Created & Confirmed
 
+**Implemented by:** David Alfonso Perez
 
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
+
+**Navigational Pattern:** Terminal/confirmation screen reached via forward navigation from Create Group; offers two exits forward to Schedule, or `finishAffinity()` back to the app root ("Back to Home"), which clears the intermediate stack instead of popping one screen at a time
+
+This is the celebratory confirmation screen shown immediately after an activity is scheduled. It reinforces success with a checkmark badge, restates the created activity's details (category, group, time, location, walking distance), lists invited friends with their individual RSVP state, and exposes secondary utilities (external calendar sync and reminder timing) before offering two clear next steps.
+
+The calendar-sync toggle uses a native `SwitchCompat` (explicitly bypassing Material's automatic `Switch` re-styling, the same fix applied project-wide to `Button`) so its color reliably matches the brand palette instead of Material 3's default seed color. The reminder control cycles through a fixed set of options on tap, and "Copy Invite Link" performs a real clipboard write.
+
+**UI/UX concepts applied:**
+- Success/confirmation feedback pattern (celebratory icon, reassuring copy).
+- Information recap card to close the loop on what the user just created.
+- Social proof via attendee avatars and per-person status pills (Ready / Invited).
+- Fast-share affordances (Copy Link, WhatsApp) for immediate social distribution.
+- Native toggle and cycling-chip controls for secondary settings, kept below the fold of importance.
+- Clear terminal actions (`View in Schedule` as primary, `Back to Home` as secondary).
+
+<img width="682" height="826" alt="Activity confirmed" src="https://github.com/user-attachments/assets/b2c08260-26f7-46c9-8eb5-6be3f8cc5f51" />
+
+### Native Prototype Video Demonstration
+[https://www.youtube.com/watch?v=BI9fPKawRGM&list=PLIambY0uc7Io&index=5](https://www.youtube.com/watch?v=BI9fPKawRGM&list=PLIambY0uc7Io&index=5)
 
 ---
+## View 12 - Set Availability Status
+
+**Implemented by:** David Alfonso Perez
+
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
+
+**Navigational Pattern:** Modal overlay navigation launched as a `BottomSheetDialogFragment` from the Dashboard's profile icon; dismissed in place with no back-stack entry, rather than pushed as a full-screen destination
+
+Unlike most other views, the source mockup for this screen was explicitly designed as a modal bottom sheet (drag handle, rounded top corners, dimmed backdrop over the dashboard), so it was implemented as one rather than as a full Activity — replacing an earlier, full-screen prototype of the same feature.
+
+It presents five mutually-exclusive availability states (Available now, In Class, Deep Focus, Busy/Personal, Commute/In Transit), each with a distinct icon and accent color, a single-selection duration chip group, and an auto-sync toggle tied to the user's institutional schedule, closing with a single confirmation action.
+
+**UI/UX concepts applied:**
+- Single-selection list pattern with an explicit selected-state affordance (colored border, filled background, checkmark).
+- Icon-coded categories for fast visual scanning.
+- Chip-based duration selection reusing the same selected/unselected chip styling used elsewhere in the app.
+- Toggle control for automation, reducing manual upkeep of the status.
+- Lightweight modal (bottom sheet) interaction pattern appropriate for a frequent, low-friction action.
+- Immediate feedback on save (confirmation toast summarizing the chosen status and duration).
+
+<img width="705" height="827" alt="Change availability" src="https://github.com/user-attachments/assets/77da3a42-8d20-4cca-a5a5-f3e4cf058503" />
+### Native Prototype Video Demonstration
+[https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6](https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6)
+
+
+
