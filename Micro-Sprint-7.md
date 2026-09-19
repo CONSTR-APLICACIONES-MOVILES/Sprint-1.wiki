@@ -1,7 +1,7 @@
 
 The native Flutter implementation of ParchApp can be found in the following repository:
 
-[**Sprint 2 — Flutter UI Development Repository**](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-2.git)
+[**Sprint 2 - Flutter UI Development Repository**](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-2.git)
 
 # Smart Features, CAS Features and Native Prototype
 
@@ -15,7 +15,7 @@ The smart features strengthen this value proposition by automatically comparing 
 
 Instead of manually comparing schedules, the user can:
 
-**Select friends → Select a duration → Compare availability → Choose a common slot → Create an activity**
+**Select friends -> Select a duration -> Compare availability -> Choose a common slot -> Create an activity**
 
 This reduces coordination time and cognitive effort.
 
@@ -47,7 +47,7 @@ The team distributed the implementation among its members. Each member was respo
 
 # Implemented Views
 
-## View 1 — Welcome
+## View 1 - Welcome
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -67,7 +67,7 @@ The native implementation preserves the branding, typography, color palette and 
 
 ---
 
-## View 2 — Authentication - Log In
+## View 2 - Authentication - Log In
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -84,7 +84,7 @@ The native version applies appropriate form controls, validation states and prim
 - Error and validation states.
 
 
-## View 3 — Authentication - Create an account
+## View 3 - Authentication - Create an account
 
 **Implemented by:** Gabriel Polania  
 **Language / Framework:** Dart / Flutter  
@@ -109,7 +109,7 @@ The View is responsible for displaying the form and capturing user interactions,
 
 ---
 
-## View 4 — Home
+## View 4 - Home
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -129,7 +129,7 @@ The implementation translates the information hierarchy established in the previ
 
 ---
 
-## View 5 — Groups
+## View 5 - Groups
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -147,7 +147,7 @@ The Groups view supports the social component of ParchApp by allowing users to i
 
 ---
 
-## View 6 — Activity / Activity Details
+## View 6 - Activity / Activity Details
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -167,7 +167,7 @@ The native implementation prioritizes information such as activity details, part
 
 ---
 
-## View 7 — Alerts
+## View 7 - Alerts
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -187,7 +187,7 @@ The implementation uses visual hierarchy and status indicators to help users dis
 
 ---
 
-## View 8 — Schedule
+## View 8 - Schedule
 
 **Implemented by:** Gabriel Polania 
 
@@ -219,7 +219,7 @@ The scheduling logic is handled outside the View through the use case and availa
 <img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/schedule.png" width="350">
 ---
 
-## View 9 — Friend Selection
+## View 9 - Friend Selection
 
 **Implemented by:** [Team member]  
 **Language / Framework:** Flutter / Dart  
