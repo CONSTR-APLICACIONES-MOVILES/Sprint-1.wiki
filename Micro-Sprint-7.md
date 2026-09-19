@@ -50,7 +50,9 @@ The team distributed the implementation among its members. Each member was respo
 ## View 1 - Welcome
 
 **Implemented by:** Gabriel Enrique Rodríguez Pinto
+
 **Language / Framework:** Dart / Flutter
+
 **Architectural Pattern:** Presentation-only view within the application’s layered architecture. This screen does not require its own ViewModel because it only displays introductory content and navigates to account creation or sign-in.
 
 The Welcome view introduces the ParchApp identity and provides the first entry point into the application.
@@ -222,7 +224,7 @@ The native implementation prioritizes information such as activity details, part
 - Participant visualization.
 - Contextual actions.
 
-> Add screenshot of the native Activity view here.
+[MS7 - ActivityDetails](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/9cfe510d52e8c8f0b078f3f6eff4b12b844dd844/micro-sprints/MS7/AlertsParchApp.png)
 
 ---
 
