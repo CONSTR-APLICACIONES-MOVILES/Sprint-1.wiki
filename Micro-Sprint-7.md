@@ -209,7 +209,9 @@ The QR code is rendered as a fully native 6×6 matrix built from `View` cells (n
 ## View 7 - Activity / Activity Details
 
 **Implemented by:** Gabriel Enrique Rodríguez Pinto
+
 **Language / Framework:** Dart / Flutter
+
 **Architectural Pattern:** MVVM with presentation, domain and data layers, domain use cases and an injected repository.
 
 Detail screen opened from Home or Alerts, with back navigation, bottom navigation and modal bottom sheets. 
@@ -224,14 +226,16 @@ The native implementation prioritizes information such as activity details, part
 - Participant visualization.
 - Contextual actions.
 
-![MS7 - ActivityDetails](micro-sprints/MS7/ActivityDetails.png)
+![MS7-ActivityDetails](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/ActivityDetails.png)
 
 ---
 
 ## View 8 - Alerts
 
 **Implemented by:** Gabriel Enrique Rodríguez Pinto
+
 **Language / Framework:** Dart / Flutter
+
 **Architectural Pattern:** MVVM with presentation, domain and data layers, domain use cases and an injected repository.
 
 It has a bottom navigation, contextual modal bottom sheets and navigation to the linked study-session detail.
