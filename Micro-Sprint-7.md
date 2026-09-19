@@ -391,6 +391,7 @@ Architectural implementation:
 
 The State holds the complete list plus the active filter and exposes the visible subset as a derived getter, so filtering never discards data and the chip counts stay accurate. The ViewModel delegates RSVP confirmation and drop-in to the use case, where the rules are enforced: a group that does not track confirmations cannot receive an RSVP, and a full roster cannot grow. The five card variants differ in content and available actions, so the action set is modeled as a domain enum consumed by an exhaustive switch instead of duplicating layouts. The card widget receives only the entity, a busy flag and one action callback, with no knowledge of the ViewModel.
 
+![Profile view](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/active_groups.png)
 ---
 
 ## Architectural Pattern Implemented in Android Java
