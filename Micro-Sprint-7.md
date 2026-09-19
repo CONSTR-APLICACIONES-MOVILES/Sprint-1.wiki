@@ -314,7 +314,7 @@ Architectural implementation:
 
 The View renders the profile and captures interactions, while the ViewModel manages the current user, loading states, updates and errors. Business rules live in the use case: an empty name or program is rejected, and a redundant availability change is refused. Availability is modeled as a domain enum, so its label and semantic color resolve in one place. Editing applies copyWith on an immutable entity, and two independent flags distinguish the initial load from a subsequent update, so changing availability never blanks the screen. Log Out navigates to Welcome replacing the stack.
 
-> Add screenshot of the Friend Selection bottom sheet here.
+https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/profile_view.png
 
 ---
 ## View 11 - Activity Created & Confirmed
