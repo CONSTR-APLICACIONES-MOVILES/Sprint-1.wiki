@@ -70,8 +70,10 @@ The native implementation preserves the branding, typography, color palette and 
 ## View 2 - Authentication - Log In
 
 **Implemented by:** Juan David Guzmán Casadiego
+
 **Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
-**Architectural Pattern:** Single-Activity, imperative View-based (`MainActivity` acts as controller; XML layout as View — no ViewModel/Presenter layer)
+
+**Navigational Pattern:** Root entry point forward-only stack navigation (`startActivity`) into the Home Dashboard; no back destination since this is the app's launcher screen
 
 The Sign In view is the entry point of ParchApp. It reproduces the high-fidelity mockup delivered in the design sprint: the brand emblem, a "continue as" card for returning/verified users, a Google authentication option, and a traditional email/password form.
 
@@ -86,7 +88,7 @@ The native implementation reuses `AppCompatButton` for every action element (ins
 - Alternate authentication pathway (Google) placed above the manual form to reduce friction.
 - Typography and spacing consistent with the rest of the app.
 
-### Native Prototype - Video Demonstration
+### Native Prototype Video Demonstration
 <a href="https://youtube.com/shorts/vmQSO5ieOyI?feature=share">
   https://img.youtube.com/vi/vmQSO5ieOyI/maxresdefault.jpg
 </a>
@@ -117,41 +119,55 @@ The View is responsible for displaying the form and capturing user interactions,
 
 ---
 
-## View 4 - Home
+## View 4 - Home Dashboard (Scrollable)
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Juan David Guzmán Casadiego
 
-The Home view works as the main entry point to the user's activities and relevant information.
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
 
-The implementation translates the information hierarchy established in the previous prototype into native reusable components.
+**Navigational Pattern:** Hub screen with persistent bottom tab navigation (Home / Groups / Schedule) plus modal overlay navigation seven secondary tasks open as `BottomSheetDialogFragment` on top of the dashboard instead of pushing new full-screen Activities
+
+The Home Dashboard is the app's central hub. Its content area (greeting, invite card, live status card, today's plans, active groups) sits inside a `ScrollView` that scrolls independently from the fixed header, the floating "New Activity" button and the bottom navigation bar matching the "Scrollable" behavior specified in the original mockup.
+
+Rather than duplicating full screens for every secondary interaction, this view introduced the pattern followed by the rest of the app: quick actions (editing availability, viewing the calendar, comparing group availability, viewing plan details, viewing group details, listing all groups, creating an activity) open as native bottom sheets over the dimmed dashboard, keeping the user's context visible and avoiding a full navigation stack.
 
 **UI/UX concepts applied:**
-- Information hierarchy.
-- Cards and reusable components.
-- Main navigation.
-- Clear primary and secondary information.
+- Information hierarchy across cards (greeting → live status → today's plans -> groups).
+- Progressive disclosure via bottom sheets instead of full-screen navigation for secondary tasks.
+- Live status indicators (pulsing "Live Sync" pill, RSVP state chips, voting progress bar).
+- Card-based content grouping with consistent corner radius, elevation and spacing.
+- Overlapping avatar stack to communicate group participation at a glance.
+- Floating Action Button (FAB) for the single most important creation action.
+- Persistent bottom navigation independent from the scrollable content.
+- Real functionality behind decorative elements (example, "Copy Link" writes to the system clipboard).
+
 
 > Add screenshot of the native Home view here.
 
 ---
 
-## View 5 - Groups
+## View 5 - Group Details: Roomies Main St
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Tatiana Perez Suancha
 
-The Groups view supports the social component of ParchApp by allowing users to identify and access the groups with which they organize activities.
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
+
+**Navigational Pattern:** Pushed onto the back stack from the Dashboard (`startActivity`, reversible with the system Back button / in-app "Back" affordance); reuses the Dashboard's existing modal overlays (`CompareAvailabilitySheet`, `CreateActivitySheet`) rather than introducing new ones
+
+This view presents a group's shared context: a hero banner summarizing synchronization status and tonight's common free time, the next confirmed group plan with an RSVP completion bar, a live roster of roommates with their current location/status, a set of quick coordination actions, and a recent activity log.
+
+To keep the codebase consistent, the "Compare Roommate Schedules" and "Create Activity / Plan" actions do not open new screens, they reuse the exact same bottom sheets already built for the Home Dashboard, demonstrating componentization across different parent screens.
 
 **UI/UX concepts applied:**
-- Avatars and social identification.
-- Cards and list patterns.
-- Consistent navigation.
-- Clear grouping of information.
+- Social presence indicators (live green dot per roommate, checkmark badge for "confirmed/synced").
+- Data visualization through a linear RSVP progress bar.
+- Component reuse across flows for visual and behavioral consistency.
+- Color coded initials avatars as a lightweight identity system (no network image loading required).
+- Role signaling (a "LEADER" badge distinguishing the group organizer).
+- Quick-action grid for the most frequent group tasks (Propose Plan, Sync Schedules, House Chat).
+- Chronological activity feed for social accountability/history.
 
-> Add screenshot of the native Groups view here.
+> Add screenshot of the native Group Details view here.
 
 ---
 
