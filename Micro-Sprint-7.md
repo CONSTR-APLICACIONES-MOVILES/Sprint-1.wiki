@@ -88,6 +88,9 @@ The native implementation reuses `AppCompatButton` for every action element (ins
 - Alternate authentication pathway (Google) placed above the manual form to reduce friction.
 - Typography and spacing consistent with the rest of the app.
 
+<img width="691" height="832" alt="log-in" src="https://github.com/user-attachments/assets/4a18ee3b-2560-46ac-b88a-db12511bafc2" />
+
+
 ### Native Prototype Video Demonstration
 <a href="https://youtube.com/shorts/vmQSO5ieOyI?feature=share">
   https://img.youtube.com/vi/vmQSO5ieOyI/maxresdefault.jpg
@@ -141,8 +144,8 @@ Rather than duplicating full screens for every secondary interaction, this view 
 - Persistent bottom navigation independent from the scrollable content.
 - Real functionality behind decorative elements (example, "Copy Link" writes to the system clipboard).
 
+<img width="662" height="830" alt="HOMESCREEN" src="https://github.com/user-attachments/assets/9b4ecffd-20f4-44b7-9aa0-c37f383a3bce" />
 
-> Add screenshot of the native Home view here.
 
 ---
 
@@ -167,7 +170,7 @@ To keep the codebase consistent, the "Compare Roommate Schedules" and "Create Ac
 - Quick-action grid for the most frequent group tasks (Propose Plan, Sync Schedules, House Chat).
 - Chronological activity feed for social accountability/history.
 
-> Add screenshot of the native Group Details view here.
+<img width="687" height="812" alt="Group Details" src="https://github.com/user-attachments/assets/313b7499-3908-47ad-8a2e-fe1393f3d4c6" />
 
 ---
 ## View 6 - Create Group
@@ -191,7 +194,8 @@ The QR code is rendered as a fully native 6×6 matrix built from `View` cells (n
 - Clear primary/secondary/tertiary action hierarchy (`Create Group` vs. `Cancel`).
 - Consistent iconography for date, time, link, and mail affordances.
 
-> Add screenshot of the native Create Group view here.
+<img width="677" height="826" alt="Create Group" src="https://github.com/user-attachments/assets/7c08fc58-74fe-41ab-8cf8-9694081200d0" />
+
 
 ---
 
