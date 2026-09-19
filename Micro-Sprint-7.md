@@ -65,7 +65,7 @@ The native implementation preserves the branding, typography, color palette and 
 - Primary call-to-action.
 - Consistent typography and spacing.
 
-![MS7 - WelcomeScreenParchApp](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/WelcomeParchApp.png)
+![MS7-WelcomeScreenParchApp](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/WelcomeParchApp.png)
 
 ---
 
@@ -224,7 +224,7 @@ The native implementation prioritizes information such as activity details, part
 - Participant visualization.
 - Contextual actions.
 
-[MS7 - ActivityDetails](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/9cfe510d52e8c8f0b078f3f6eff4b12b844dd844/micro-sprints/MS7/AlertsParchApp.png)
+![MS7 - ActivityDetails](micro-sprints/MS7/ActivityDetails.png)
 
 ---
 
@@ -246,8 +246,7 @@ The implementation uses visual hierarchy and status indicators to help users dis
 - Icons.
 - Scannable list structure.
 
-> Add screenshot of the native Alerts view here.
-
+![MS7-AlertsParchApp](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/9cfe510d52e8c8f0b078f3f6eff4b12b844dd844/micro-sprints/MS7/AlertsParchApp.png)
 ---
 
 ## View 9 - Schedule
