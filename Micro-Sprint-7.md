@@ -349,6 +349,7 @@ It presents five mutually-exclusive availability states (Available now, In Class
 - Immediate feedback on save (confirmation toast summarizing the chosen status and duration).
 
 <img width="705" height="827" alt="Change availability" src="https://github.com/user-attachments/assets/77da3a42-8d20-4cca-a5a5-f3e4cf058503" />
+
 ### Native Prototype Video Demonstration
 [https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6](https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6)
 
