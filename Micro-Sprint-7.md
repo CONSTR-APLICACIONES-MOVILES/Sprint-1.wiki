@@ -334,7 +334,7 @@ The calendar-sync toggle uses a native `SwitchCompat` (explicitly bypassing Mate
 
 **Navigational Pattern:** Modal overlay navigation launched as a `BottomSheetDialogFragment` from the Dashboard's profile icon; dismissed in place with no back-stack entry, rather than pushed as a full-screen destination
 
-Unlike most other views, the source mockup for this screen was explicitly designed as a modal bottom sheet (drag handle, rounded top corners, dimmed backdrop over the dashboard), so it was implemented as one rather than as a full Activity — replacing an earlier, full-screen prototype of the same feature.
+Unlike most other views, the source mockup for this screen was explicitly designed as a modal bottom sheet (drag handle, rounded top corners, dimmed backdrop over the dashboard), so it was implemented as one rather than as a full Activity replacing an earlier, full-screen prototype of the same feature.
 
 It presents five mutually-exclusive availability states (Available now, In Class, Deep Focus, Busy/Personal, Commute/In Transit), each with a distinct icon and accent color, a single-selection duration chip group, and an auto-sync toggle tied to the user's institutional schedule, closing with a single confirmation action.
 
