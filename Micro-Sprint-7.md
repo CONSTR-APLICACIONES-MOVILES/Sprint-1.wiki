@@ -49,9 +49,9 @@ The team distributed the implementation among its members. Each member was respo
 
 ## View 1 - Welcome
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Gabriel Enrique Rodríguez Pinto
+**Language / Framework:** Dart / Flutter
+**Architectural Pattern:** Presentation-only view within the application’s layered architecture. This screen does not require its own ViewModel because it only displays introductory content and navigates to account creation or sign-in.
 
 The Welcome view introduces the ParchApp identity and provides the first entry point into the application.
 
@@ -206,9 +206,11 @@ The QR code is rendered as a fully native 6×6 matrix built from `View` cells (n
 
 ## View 7 - Activity / Activity Details
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Gabriel Enrique Rodríguez Pinto
+**Language / Framework:** Dart / Flutter
+**Architectural Pattern:** MVVM with presentation, domain and data layers, domain use cases and an injected repository.
+
+Detail screen opened from Home or Alerts, with back navigation, bottom navigation and modal bottom sheets. 
 
 The Activity view presents the relevant information required for users to understand and participate in a plan.
 
@@ -226,9 +228,11 @@ The native implementation prioritizes information such as activity details, part
 
 ## View 8 - Alerts
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Gabriel Enrique Rodríguez Pinto
+**Language / Framework:** Dart / Flutter
+**Architectural Pattern:** MVVM with presentation, domain and data layers, domain use cases and an injected repository.
+
+It has a bottom navigation, contextual modal bottom sheets and navigation to the linked study-session detail.
 
 The Alerts view communicates changes and relevant events related to the user's activities.
 
