@@ -170,8 +170,32 @@ To keep the codebase consistent, the "Compare Roommate Schedules" and "Create Ac
 > Add screenshot of the native Group Details view here.
 
 ---
+## View 6 - Create Group
 
-## View 6 - Activity / Activity Details
+**Implemented by:** Tatiana Perez Suancha
+
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
+
+**Navigational Pattern:** Linear/wizard-style forward navigation pushed from Group Details ("Propose Plan"), advancing forward to Activity Created on submit, with an explicit "Cancel"/system Back path returning to the previous screen
+
+This view implements the group creation flow as a full-screen form: group name, activity date/time, three complementary invitation methods (shareable link, on-demand QR code, and email with dynamic chips), and a live list of pending invitations with per-person status.
+
+The QR code is rendered as a fully native 6×6 matrix built from `View` cells (no external QR-generation library), toggled with a "Show QR code" affordance to keep the form short by default. Email invitations are added as dismissible chips built at runtime, and the invite link uses the real Android clipboard API rather than a placeholder action.
+
+**UI/UX concepts applied:**
+- Structured form design with clear required-field marking (`Group Name *`).
+- Progressive disclosure (collapsible QR block) to avoid overwhelming the user.
+- Multiple invitation modalities (link, QR, email) to fit different social contexts.
+- Dynamic chip pattern for building a list of invitees.
+- Status pills differentiating "Pending" from "Not on ParchApp yet" invitees.
+- Clear primary/secondary/tertiary action hierarchy (`Create Group` vs. `Cancel`).
+- Consistent iconography for date, time, link, and mail affordances.
+
+> Add screenshot of the native Create Group view here.
+
+---
+
+## View 7 - Activity / Activity Details
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -191,7 +215,7 @@ The native implementation prioritizes information such as activity details, part
 
 ---
 
-## View 7 - Alerts
+## View 8 - Alerts
 
 **Implemented by:** [Team member]  
 **Language / Framework:** [Language / Framework]  
@@ -211,7 +235,7 @@ The implementation uses visual hierarchy and status indicators to help users dis
 
 ---
 
-## View 8 - Schedule
+## View 9 - Schedule
 
 **Implemented by:** Gabriel Polania 
 
@@ -243,7 +267,7 @@ The scheduling logic is handled outside the View through the use case and availa
 <img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/schedule.png" width="350">
 ---
 
-## View 9 - Friend Selection
+## View 10 - Friend Selection
 
 **Implemented by:** [Team member]  
 **Language / Framework:** Flutter / Dart  
