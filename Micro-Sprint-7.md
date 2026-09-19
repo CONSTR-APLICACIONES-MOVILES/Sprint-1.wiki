@@ -69,19 +69,23 @@ The native implementation preserves the branding, typography, color palette and 
 
 ## View 2 - Authentication - Log In
 
-**Implemented by:** [Team member]  
-**Language / Framework:** [Language / Framework]  
-**Architectural Pattern:** [Pattern]
+**Implemented by:** Juan David Guzmán Casadiego
+**Language / Framework:** Java / Android SDK (native, AppCompat + Material Components)
+**Architectural Pattern:** Single-Activity, imperative View-based (`MainActivity` acts as controller; XML layout as View — no ViewModel/Presenter layer)
 
-The Authentication view provides access to the application while maintaining the same visual language as the Welcome experience.
+The Sign In view is the entry point of ParchApp. It reproduces the high-fidelity mockup delivered in the design sprint: the brand emblem, a "continue as" card for returning/verified users, a Google authentication option, and a traditional email/password form.
 
-The native version applies appropriate form controls, validation states and primary/secondary actions.
+The native implementation reuses `AppCompatButton` for every action element (instead of the default Material auto-styled `Button`) to guarantee the exact brand color (`#003D9B`) is respected across light and dark environments, and a custom vector asset (`ic_google.xml`) reproduces Google's four-color logo without pulling in a third-party auth SDK.
 
 **UI/UX concepts applied:**
-- Form hierarchy.
-- Input feedback.
-- Consistent primary actions.
-- Error and validation states.
+- Brand identity and consistent color system.
+- Visual hierarchy between the "quick continue" path and the manual credentials form.
+- Primary vs. secondary call-to-action distinction (`Continue as Alex` vs. `Sign in` vs. `Create one`).
+- Verified-user trust signal (badge next to the profile name).
+- Form input affordances (hints, password masking, forgot-password shortcut).
+- Alternate authentication pathway (Google) placed above the manual form to reduce friction.
+- Typography and spacing consistent with the rest of the app.
+
 ### Native Prototype - Video Demonstration
 <a href="https://youtube.com/shorts/vmQSO5ieOyI?feature=share">
   https://img.youtube.com/vi/vmQSO5ieOyI/maxresdefault.jpg
