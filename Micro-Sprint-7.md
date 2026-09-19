@@ -63,7 +63,7 @@ The native implementation preserves the branding, typography, color palette and 
 - Primary call-to-action.
 - Consistent typography and spacing.
 
-[MS7 - WelcomeScreenParchApp](micro-sprints/MS7/WelcomeParchApp.png)
+[MS7 - WelcomeScreenParchApp](https://github.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/blob/main/micro-sprints/MS7/WelcomeParchApp.png)
 
 ---
 
