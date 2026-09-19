@@ -297,7 +297,7 @@ Language / Framework: Dart / Flutter
 
 Architectural Pattern: MVVM with presentation, domain and data layers, domain use cases and an injected repository.
 
-Reachable from the Profile destination in the bottom navigation bar and from the avatar in the Home header, with a back affordance that adapts to the entry path.
+Reachable from the Profile destination in the bottom navigation bar.
 
 The Profile view presents the user's university account: identity and verification, current availability, academic data and participation statistics. It is also the entry point for changing availability and editing profile data.
 
