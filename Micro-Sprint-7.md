@@ -392,6 +392,36 @@ Architectural implementation:
 The State holds the complete list plus the active filter and exposes the visible subset as a derived getter, so filtering never discards data and the chip counts stay accurate. The ViewModel delegates RSVP confirmation and drop-in to the use case, where the rules are enforced: a group that does not track confirmations cannot receive an RSVP, and a full roster cannot grow. The five card variants differ in content and available actions, so the action set is modeled as a domain enum consumed by an exhaustive switch instead of duplicating layouts. The card widget receives only the entity, a busy flag and one action callback, with no knowledge of the ViewModel.
 
 ---
+
+## Architectural Pattern Implemented in Android Java
+
+### Android Java: MVC adapted to Android
+
+**Language / Framework:** Java / Android SDK  
+**Architectural Pattern:** Model–View–Controller (MVC adapted to Android)
+
+The Android Java implementation follows an MVC-inspired architecture adapted to the Android framework.
+
+The **Model** layer contains the application's data objects and session information, including `UserProfile` and `UserSession`.
+
+The **View** layer is represented by the XML layout files located in `app/src/main/res/layout`. These files define the visual structure of the login, dashboard, group details, group creation, activity confirmation, and availability screens.
+
+The **Controller** layer is implemented by Android Activities and `BottomSheetDialogFragment` components. Classes such as `MainActivity`, `DashboardActivity`, `GroupDetailActivity`, and `CreateGroupActivity` receive user interactions, update the interface, and coordinate navigation between screens.
+
+The implementation also uses callback interfaces as an Observer-style communication mechanism. For example, `QuickStatusSheet.Listener` sends updated availability data back to `DashboardActivity`, while `AllGroupsSheet.Listener` notifies the dashboard when a group is selected.
+
+This pattern was selected because it is simple and suitable for the native prototype stage. It separates the visual XML resources from the Android navigation and interaction logic while allowing reusable bottom-sheet components to handle secondary actions.
+
+**Examples in the codebase:**
+
+- Model: `UserProfile.java`, `UserSession.java`
+- Views: `activity_main.xml`, `activity_dashboard.xml`, `sheet_quick_status.xml`
+- Controllers: `MainActivity.java`, `DashboardActivity.java`, `GroupDetailActivity.java`
+- Callback communication: `QuickStatusSheet.Listener`, `AllGroupsSheet.Listener`
+- Reusable components: `BottomSheetDialogFragment` subclasses
+
+---
+
 ### Native Prototype Video Demonstration
 [https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6](https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6)
 
