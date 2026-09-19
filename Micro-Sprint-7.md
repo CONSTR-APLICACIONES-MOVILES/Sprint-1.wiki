@@ -289,26 +289,30 @@ The scheduling logic is handled outside the View through the use case and availa
 <img src="https://raw.githubusercontent.com/CONSTR-APLICACIONES-MOVILES/Sprint-1/main/micro-sprints/MS7/schedule.png" width="350">
 ---
 
-## View 10 - Friend Selection
+## View 10 - Profile
 
-**Implemented by:** [Team member]  
-**Language / Framework:** Flutter / Dart  
-**Architectural Pattern:** MVVM
+Implemented by: Jhon Gerardo Vega
 
-The Friend Selection view is presented as a bottom sheet so users can modify the participants without leaving the Schedule context.
+Language / Framework: Dart / Flutter
 
-Selecting or removing a participant updates the comparison and recalculates the available slots.
+Architectural Pattern: MVVM with presentation, domain and data layers, domain use cases and an injected repository.
 
-**UI/UX concepts applied:**
-- Modal bottom sheet.
-- Avatars.
-- Selection states.
-- Checkboxes.
-- Context-preserving interaction.
+Reachable from the Profile destination in the bottom navigation bar and from the avatar in the Home header, with a back affordance that adapts to the entry path.
 
-**CAS contribution:**
+The Profile view presents the user's university account: identity and verification, current availability, academic data and participation statistics. It is also the entry point for changing availability and editing profile data.
 
-The selected participants represent the current social context. When this context changes, the scheduling results also change.
+UI/UX concepts applied:
+
+Verified-account trust signal.
+Availability pill with inline "Change" action.
+Statistics cards.
+Grouped list sections with consistent iconography.
+Confirmation dialog for Log Out.
+Pull-to-refresh and SnackBar feedback.
+
+Architectural implementation:
+
+The View renders the profile and captures interactions, while the ViewModel manages the current user, loading states, updates and errors. Business rules live in the use case: an empty name or program is rejected, and a redundant availability change is refused. Availability is modeled as a domain enum, so its label and semantic color resolve in one place. Editing applies copyWith on an immutable entity, and two independent flags distinguish the initial load from a subsequent update, so changing availability never blanks the screen. Log Out navigates to Welcome replacing the stack.
 
 > Add screenshot of the Friend Selection bottom sheet here.
 
@@ -361,6 +365,33 @@ It presents five mutually-exclusive availability states (Available now, In Class
 
 <img width="705" height="827" alt="Change availability" src="https://github.com/user-attachments/assets/77da3a42-8d20-4cca-a5a5-f3e4cf058503" />
 
+---
+## View 13 - Active Groups
+
+Implemented by: Jhon Gerardo Vega
+
+Language / Framework: Dart / Flutter
+
+Architectural Pattern: MVVM with presentation, domain and data layers, domain use cases and an injected repository.
+
+Pushed onto the back stack from the Groups destination, reversible with the system Back button.
+
+The Active Groups view lists every group the user belongs to. Each card carries the group's category, membership summary, a live status band, the next shared commitment and two contextual actions, so the user can act without opening a detail screen.
+
+UI/UX concepts applied:
+
+Category filter chips with live counts.
+Status band with semantic color and state tag (LIVE, MATCH!, Voting Open).
+Linear progress visualization for roster confirmation.
+Primary/secondary action hierarchy per card.
+Category-coded iconography.
+Empty state for filters with no results.
+
+Architectural implementation:
+
+The State holds the complete list plus the active filter and exposes the visible subset as a derived getter, so filtering never discards data and the chip counts stay accurate. The ViewModel delegates RSVP confirmation and drop-in to the use case, where the rules are enforced: a group that does not track confirmations cannot receive an RSVP, and a full roster cannot grow. The five card variants differ in content and available actions, so the action set is modeled as a domain enum consumed by an exhaustive switch instead of duplicating layouts. The card widget receives only the entity, a busy flag and one action callback, with no knowledge of the ViewModel.
+
+---
 ### Native Prototype Video Demonstration
 [https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6](https://www.youtube.com/watch?v=9dqUKZO2lmU&list=PLIambY0uc7Io&index=6)
 
