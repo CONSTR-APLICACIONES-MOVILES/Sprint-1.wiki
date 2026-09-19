@@ -63,7 +63,7 @@ The native implementation preserves the branding, typography, color palette and 
 - Primary call-to-action.
 - Consistent typography and spacing.
 
-> Add screenshot of the native Welcome view here.
+[MS7 - WelcomeScreenParchApp](micro-sprints/MS7/WelcomeParchApp.png)
 
 ---
 
